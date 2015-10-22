@@ -1,4 +1,4 @@
-###### Tags: _publication VIATRA2_
+﻿###### Tags: _publication VIATRA2_ todo
 
 Design space exploration (DSE) aims at searching through various models representing different design candidates to support activities like configuration design of critical systems or automated maintenance of IT systems. In model-driven engineering, DSE is applied to find instance models that are (i) reachable from an initial model with a sequence of transformation rules and (ii) satisfy a set of structural and numerical constraints.
 
