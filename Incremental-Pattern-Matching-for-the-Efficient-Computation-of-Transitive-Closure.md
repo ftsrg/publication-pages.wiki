@@ -97,7 +97,7 @@ The following table shows the results of the first experiment series. In these 
 
 The following figure shows the results of the second experiment series. For each model size on the horizontal axis, we have displayed the average number of SCCs in the model, and on the logarithmic vertical axis the total simulation execution times in case of the three solutions.
 
-![](https://github.com/FTSRG/publication-pages/wiki/chart_2.png
+![](https://github.com/FTSRG/publication-pages/wiki/chart_2.png)
  
 **Attachment:** 
 
