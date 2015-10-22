@@ -1,4 +1,4 @@
-######_publication VIATRA2_
+###### Tags: _publication VIATRA2_
 
 Design space exploration (DSE) aims at searching through various models representing different design candidates to support activities like configuration design of critical systems or automated maintenance of IT systems. In model-driven engineering, DSE is applied to find instance models that are (i) reachable from an initial model with a sequence of transformation rules and (ii) satisfy a set of structural and numerical constraints.
 
@@ -35,19 +35,19 @@ We have developed an extension for the DSE framework to generate quick fixes for
 Since exhaustive exploration of the design space is infeasible for large models, the traversal is often guided by hints, derived by system analysis, to prioritize the next states to traverse (selection criteria) and to avoid searching unpromising states (cut-off criteria). In our ASE 2011 paper, we define an exploration approach where selection and cut-off criteria are defined using dependency analysis of transformation rules and an algebraic abstraction (details about the criteria and evaluation algorithm was published in our PNGT 2010 paper).
 
 * https://viatra.inf.mit.bme.hu/svn/experimental/trunk/dseExtensions/
- * org.cs3.svf.bundle
-  * includes Condor dependency analyzer
- * org.eclipse.viatra2.dse.guided.graph
-  * EMF-based dependency graph definition and handling
- * org.eclipse.viatra2.dse.guided
-  * Exploration strategies, criteria definition and evaluation, extended search tree
-  * Requires CPLEX for ILP solving (strategies guided, petrionly, petripriority)
- * org.eclipse.viatra2.dse.application
-   * Application for easy testing
-   * TransformationApplication handles invocation from command line
-    * see displayHelp() for usage
-   * TransformationApplicationRuntime handles running as Eclipse application
-    * specify parameters in getSolvers, getDomains, getProblems
+  * org.cs3.svf.bundle
+    * includes Condor dependency analyzer
+  * org.eclipse.viatra2.dse.guided.graph
+    * EMF-based dependency graph definition and handling
+  * org.eclipse.viatra2.dse.guided
+    * Exploration strategies, criteria definition and evaluation, extended search tree
+    * Requires CPLEX for ILP solving (strategies guided, petrionly, petripriority)
+  * org.eclipse.viatra2.dse.application
+    * Application for easy testing
+    * TransformationApplication handles invocation from command line
+      * see displayHelp() for usage
+    * TransformationApplicationRuntime handles running as Eclipse application
+      * specify parameters in getSolvers, getDomains, getProblems
 
 ### Example models
 
