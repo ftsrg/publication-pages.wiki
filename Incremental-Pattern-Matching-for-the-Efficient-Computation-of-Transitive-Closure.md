@@ -1,4 +1,4 @@
-######_publication rete stochastic simulation transitive closure VIATRA2_
+######Tags: _publication rete stochastic simulation transitive closure VIATRA2_
 
 
 ### Introduction
@@ -29,9 +29,9 @@ Download the following source plug-ins:
 * Distributions folder: contains all the necessary xml files to configure the simulation
 * ioA: log files will be placed here during simulation
 * snet_generator.vtcl is used to generate sample models for measurements. Three parameters are used for a generation:
-* NSCC: number of SCCs in the initial configuration
-* NSn: number of super nodes in an SCC in the initial configuration
-* NCl: number of client nodes connected to every super node in an SCC
+  * NSCC: number of SCCs in the initial configuration
+  * NSn: number of super nodes in an SCC in the initial configuration
+  * NCl: number of client nodes connected to every super node in an SCC
 * snet_simplified_gen.vpml: VIATRA2 model space file which contains the meta and instance models. You must specify the path of your StructNet plug-in within your workspace under
 * root.StoSimPars.ioPath (for example C:\Users\Default\runtime-stochsim\StructNet).
 * snetRules_reduced_optimized.vtcl: conatins the patterns used for the VoIP case study.
@@ -92,10 +92,10 @@ Notes on the Excel file:
 
 
 The following table shows the results of the first experiment series. In these measurements we compared the performance of the IncSCC, DRED and local search algorithms. For each value of addLink, we have displayed (i) the values of the probes (as well as the number of strongly connected components) averaged over an entire simulation run; (ii) for each of the three solutions the total execution time and, in case of the incremental algorithms, (iii) the time spent initializing and updating the transitive closure node (expressed as a percentage of total time).
-
+![](https://github.com/FTSRG/publication-pages/wiki/chart_1.png)
 
 The following figure shows the results of the second experiment series. For each model size on the horizontal axis, we have displayed the average number of SCCs in the model, and on the logarithmic vertical axis the total simulation execution times in case of the three solutions.
-
+![](https://github.com/FTSRG/publication-pages/wiki/chart_2.png
  
 **Attachment:** 
 
