@@ -13,7 +13,9 @@ The tool includes an animation controller with a graphical interface and underly
 ###The execution trace controller graphical view
 
 The graphical view can be used to load an existing execution trace model, navigate in the trace forwards and backwards. It is possible to reset the trace to the beginning and enable fast stepping (for jumping through 5 steps at a time instead of one). Finally, continuous animation can be started and stopped.
+
 ![Chttps://github.com/FTSRG/publication-pages/wiki/From Bpel to SAL/controller.png]
+
 Trace controller
 Trace controller view
 Note that the controller works by invoking the underlying model transformation framework and the model space changes during the animation. The model space can be saved for in a separate file so the models may be examined with the VIATRA2 graphical user interface or an earlier animation can be resumed.
