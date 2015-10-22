@@ -1,14 +1,19 @@
-publication VIATRA2
-Authors: Ábel Hegedüs, István Ráth, Dániel Varró
+######Tags: _publication VIATRA2_
+
+**Authors:** Ábel Hegedüs, István Ráth, Dániel Varró
+
 In the proposed SEFM Tool demo we proposed the presentation of an end-to-end back-annotation tool including an execution trace metamodel and a technique for replaying a simulation run according to the persisted execution trace model.1
-Implementation details
+
+### Implementation details
 
 Here, some further details along with screenshots of the tool are presented. The tool is implemented in Java and the VIATRA2 model transformation framework.
 The execution trace models are stored in the model space of the VIATRA2 framework along with the trace manipulator transformation. The framework can be accessed from the Eclipse environment through graphical user interface and through native Java code as well. Our tool uses a model controller which invokes the VIATRA2 framework and assembles the parameters for the execution trace manipulation transformation.
 The tool includes an animation controller with a graphical interface and underlying program code. Here, the high-level trace manipulation operators are visible as buttons of the graphical view. We used execution traces of BPEL business processes and extended the Eclipse BPEL Designer to animate the processes. Click on the images to view the full sized version.
-The execution trace controller graphical view
+
+###The execution trace controller graphical view
 
 The graphical view can be used to load an existing execution trace model, navigate in the trace forwards and backwards. It is possible to reset the trace to the beginning and enable fast stepping (for jumping through 5 steps at a time instead of one). Finally, continuous animation can be started and stopped.
+![Chttps://github.com/FTSRG/publication-pages/wiki/From Bpel to SAL/controller.png]
 Trace controller
 Trace controller view
 Note that the controller works by invoking the underlying model transformation framework and the model space changes during the animation. The model space can be saved for in a separate file so the models may be examined with the VIATRA2 graphical user interface or an earlier animation can be resumed.
