@@ -53,7 +53,7 @@ Fast stepping - Step 10
 
 Instead of clicking on the "Step Forward" button over and over again, the execution can be animated continuously with our implementation. The animation steps forward in the trace with a given time interval as long as the trace lasts. Currently, the animation keeps playing as long as it remains enabled, starting from the beginning after the trace is finished.
 
-![](https://github.com/FTSRG/publication-pages/wiki/FromBpel/fanimate state.png)
+![](https://github.com/FTSRG/publication-pages/wiki/FromBpel/animate state.png)
 
 Continuous animation
 
@@ -85,4 +85,5 @@ Model transformation fragment
 
 The complete implementation and any related details are available on request. Please do not hesitate to ask.
 Footnotes:
+
 1. This work was partially supported by the SENSORIA (IST-3-016004) European project and the CertiMoT project.
