@@ -78,9 +78,9 @@ The results can be categorized into three different types:
 To understand the results better, we also compared the average model slice and trace sizes to the corresponding minimum and maximum size:
 
 
-         |            |Model Slice Size | | | | Trace Size 
----------|------------|-----------------|-|-|-|-------------
-Net Size | Iterations | Min. | Avg. | Max.    | Min. | Avg. |Max. 
+         |            |Model Slice Size |  |  | Trace Size |  |  |
+---------|------------|-----------------|--|--|------------|--|--|
+Net Size | Iterations | Min. | Avg. | Max.    | Min. | Avg. | Max. 
 10	10	4	11	21	22	26,7	33
 100	39	44	44	44	44	44
 1000	44	44	44	44	44	44
