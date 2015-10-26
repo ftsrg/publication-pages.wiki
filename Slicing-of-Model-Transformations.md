@@ -19,7 +19,9 @@ In the following, we will evaluate the model slices wrt. different nets and exec
 
 To generate the various sized Petri nets of the test cases we used six reduction operations (in the inverse direction to increase the size of the net) which are described in~\cite{Murata89} as means to preserve safety and liveness properties of the net. The size of the generated nets were controlled by the number of operation usage. We generated five different Petri nets by executing the operators 10, 100, 1000, 10000 and 100000 times respectively.
 
+
 The following table describes the size of the generated Petri net models:
+
 
 Size	Places	Transitions	Tokens
 10	7	11	10
@@ -39,6 +41,7 @@ For each test case we measured the number of transformation program statements, 
 Our measurements presented that the program slices of the execution were independent of the input models: in each case, 14 program statements were executed repeatedly from the 26 statements present in the trace; and the trace used all statements from the transformation program. Similarly, the 14 statements always used 5 variables of the 14 present in the trace (and the transformation program).
 
 In case of model slices for each net size and execution length the average model coverage is listed in the following table:
+
 
 Net Size	Iterations	Ignored	Model Coverage
 Count	% (Total)	% (Effective)
@@ -66,9 +69,13 @@ Count	% (Total)	% (Effective)
 The results can be categorized into three different types:
 
 1. if the number of fired transitions is much larger than the net size (e.g. executing 1000 firing iterations on a net consisting of 10 elements), typically all places and transitions are covered both by the trace and the slice. Such elements are represented by high model coverage (over 90%).
-1. if the number of fired transitions is much lower than the net size (e.g. executing 10 iterations on net with 10000 elements), typically all firing operations are independent from each other, making the case non-representative.
-1. Otherwise, the coverage may vary largely because of the non-deterministic nature of the simulation.
+2. if the number of fired transitions is much lower than the net size (e.g. executing 10 iterations on net with 10000 elements), typically all firing operations are independent from each other, making the case non-representative.
+3. Otherwise, the coverage may vary largely because of the non-deterministic nature of the simulation.
+
+
 To understand the results better, we also compared the average model slice and trace sizes to the corresponding minimum and maximum size:
+
+
  	 	Model Slice Size	Trace Size
 Net Size	Iterations	Min.	Avg.	Max.	Min.	Avg.	Max.
 10	10	4	11	21	22	26,7	33
