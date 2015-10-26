@@ -14,27 +14,33 @@ The tool includes an animation controller with a graphical interface and underly
 
 The graphical view can be used to load an existing execution trace model, navigate in the trace forwards and backwards. It is possible to reset the trace to the beginning and enable fast stepping (for jumping through 5 steps at a time instead of one). Finally, continuous animation can be started and stopped.
 
-![](https://github.com/FTSRG/publication-pages/wiki/FromBpelL/controller.png)
+![](https://github.com/FTSRG/publication-pages/wiki/FromBpel/controller.png)
 
-Trace controller
-Trace controller view
+**Trace controller view**
+
 Note that the controller works by invoking the underlying model transformation framework and the model space changes during the animation. The model space can be saved for in a separate file so the models may be examined with the VIATRA2 graphical user interface or an earlier animation can be resumed.
 The business process execution animation
 
 After the execution trace is loaded, the business process animation is set in the initial state. The "Step Forward" button can be used for navigating forwards in the trace and the "Step back" button becomes active if there is an earlier step.
+
+![](https://github.com/FTSRG/publication-pages/wiki/FromBpel/initial state.png)
+
 Animation Initial State
-Animation Initial State
+
+![](https://github.com/FTSRG/publication-pages/wiki/FromBpel/3rd step state.png)
+
 Animation Middle State
-Animation Middle State
+
 Fast stepping
 
 With the "Fast stepping" button enabled, longer execution traces can be easier navigated as the "Step Forward" and "Step Backward" functions move 5 steps in the trace instead of one.
+
 Fast stepping - Step 0
-Fast stepping - Step 0
+
 Fast stepping - Step 5
-Fast stepping - Step 5
+
 Fast stepping - Step 10
-Fast stepping - Step 10
+
 Continuous animation
 
 Instead of clicking on the "Step Forward" button over and over again, the execution can be animated continuously with our implementation. The animation steps forward in the trace with a given time interval as long as the trace lasts. Currently, the animation keeps playing as long as it remains enabled, starting from the beginning after the trace is finished.
