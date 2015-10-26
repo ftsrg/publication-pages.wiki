@@ -94,6 +94,6 @@ This video illustrates how the proposed layout algorithm reacts to changes in th
 
 **Footnotes:**
 
-1. This work was partially supported by the [SecureChange European project (ICT-FET-231101)](http://www.securechange.eu/) and the CERTIMOT project.
-2. Sensoria project: D8.3.a: [Requirements modeling and analysis of selected scenarios Finance Case Study](http://www.pst.informatik.uni-muenchen.de/projekte/Sensoria/del_24/D8.3.a.pdf)
-3. [Viatra2](http://www.eclipse.org/viatra/) Model Transformation Framework
+1. This work was partially supported by the <a href="http://www.securechange.eu/" target="_blank">SecureChange European project (ICT-FET-231101)</a> and the CERTIMOT project.
+2. Sensoria project: D8.3.a: <a href="hhttp://www.pst.informatik.uni-muenchen.de/projekte/Sensoria/del_24/D8.3.a.pdf" target="_blank">Requirements modeling and analysis of selected scenarios Finance Case Study</a>
+3. <a href="http://www.eclipse.org/viatra/" target="_blank">Viatra2</a> Model Transformation Framework
