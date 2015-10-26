@@ -28,19 +28,19 @@ When using a generic, three-column grid as a layout algorithm, the result is not
 This issue can be fixed by replacing the column-selector part of the layout algorithm with a check of the element type: source elements get in the first column, target elements to the third column and reference elements to the middle one. This way the resulting graph looks better.
 
 
-![](https://github.com/FTSRG/publication-pages/wiki/Visualization/bpel_process_simple.png)
+![](https://github.com/FTSRG/publication-pages/wiki/Visualization/process_simple_radial.png)
 
 Radial layout - Simple BPEL model
 
-
+![](https://github.com/FTSRG/publication-pages/wiki/Visualization/process_simple_grid.png)
  
 Generic grid layout - Simple BPEL model
  
-
+![](https://github.com/FTSRG/publication-pages/wiki/Visualization/process_simple_ordered.png)
 
 Ordered grid layout - Simple BPEL model
 
-
+![](https://github.com/FTSRG/publication-pages/wiki/Visualization/pprocess_simple_dsl.png)
 
 Domain-specific layout - Simple BPEL model
 
