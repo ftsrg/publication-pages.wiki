@@ -1,7 +1,9 @@
 ######_Tags: publication VIATRA2_
 
 **Authors**: Ábel Hegedüs, Zoltán Ujhelyi, Ákos Horváth, István Ráth
+
 In the GraBaTs 2010 article Visualization of Traceability Models with Domain-specific Layouting1 we introduced a method for creating a usable graphical representation for traceability models. In the paper we used a verification transformation as a case study, and detailed the possibilities of creating a visualization of the traceability models of the transformation. This webpage displays the results of the visualization.
+
 The core visualization component can be downloaded from the Viatra2 update site, and additional features for visualization presets of the BPEL and Ecore examples are available as well.
 
  
@@ -13,15 +15,11 @@ As demonstration of our visualization result we use two BPEL models as a source 
 
 ###The traceability models of the simple BPEL workflow
 
+Our simple workflow is the description of a format checker: first it receives an element in Rec1, decides whether if its correct, and if it is, it executes the fill output task, otherwise the transform task, then sends back the reply.
 
+![](https://github.com/FTSRG/publication-pages/wiki/Visualization/bpel_process_simple.png)
 
 A simple layout algorithm.
-
-
-The simple BPEL model
-
-
-Our simple workflow is the description of a format checker: first it receives an element in Rec1, decides whether if its correct, and if it is, it executes the fill output task, otherwise the transform task, then sends back the reply.
 
 To illustrate the need for the domain-specific layout algorithm, the first two images display the traceability models visualized using generic layout algorithms. The first uses a radial algorithm, that displays the nodes in concentric circles. This way the inner circle consists of the reference model. It is important to note, that the outer circle constains the elements of the source and target models mixed.
 
@@ -30,39 +28,55 @@ When using a generic, three-column grid as a layout algorithm, the result is not
 This issue can be fixed by replacing the column-selector part of the layout algorithm with a check of the element type: source elements get in the first column, target elements to the third column and reference elements to the middle one. This way the resulting graph looks better.
 
 
- Radial layout of the traceability model generated from the simple BPEL model
+![](https://github.com/FTSRG/publication-pages/wiki/Visualization/bpel_process_simple.png)
+
 Radial layout - Simple BPEL model
- Generic grid layout of the traceability model generated from the simple BPEL model
+
+
+ 
 Generic grid layout - Simple BPEL model
- Ordered grid layout of the traceability model generated from the simple BPEL model
+ 
+
+
 Ordered grid layout - Simple BPEL model
- DSL of the traceability model generated from the simple BPEL model
+
+
+
 Domain-specific layout - Simple BPEL model
 
 
-The Traceability Models of the Credit Process BPEL workflow
+###The Traceability Models of the Credit Process BPEL workflow
 
 The credit process workflow from the Sensoria project describes a credit request process in BPEL. We used this process as a running example for generating the traceability model, and then visualizing it.
 
 
- High level overview of the credit process BPEL workflow
 Credit process - Overview
- The first part of the credit process BPEL workflow
+ 
+
+
 Credit process - Part 1/3
- The second part of the credit process BPEL workflow
+
+
+
 Credit process - Part 2/3
- The third part of the credit process BPEL workflow
+ 
+
+
 Credit process - Part 3/3
 
 
 When using the radial layout on the larger BPEL model, opposed to the somewhat usable model of the simple workflow it becomes hardly usable at all, as the nodes are overlapping, and we get two concentric circle of nodes. On the other hand our domain-specific layout scales much better: although the resulting graph needs more space then available on a typical display, it only needs vertical scrolling, and remains clear-cut.
 
 
- Radial layout of the traceability model generated from the Credit Process
+ 
 Radial layout - Credit Process
- DSL of the traceability model generated from the credit process
+
+
+
 Domain-specific layout - Credit Process (part 1/2)
- DSL of the traceability model generated from the credit process
+
+
+
 Domain-specific layout - Credit Process (part 2/2)
 
 
@@ -75,11 +89,16 @@ The case study asked for transformations, that could generate Genmodels from Eco
 A very similar solution can be used for the visualization of the traceability model in this case as in the the previous one, except only two columns are used for the source and target models. If the three-column layout is required, the connecting relations can be showed as nodes instead of arcs (as seen in the third image).
 
 
- An Ecore diagram of the source model
+ 
 The Ecore diagram of the Source model
- The visualization of the traceability model of the Ecore to Genmodel case study
+
+
+
+
 Visualization of the Ecore to Genmodel traceability model
- The visualization of the traceability model of the Ecore to Genmodel case study, visualizing the relations as nodes
+
+
+
 Visualization of the Ecore to Genmodel traceability model with relations as nodes
 
 
