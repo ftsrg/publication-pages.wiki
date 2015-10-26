@@ -40,9 +40,10 @@ Generic grid layout - Simple BPEL model
 
 Ordered grid layout - Simple BPEL model
 
-![](https://github.com/FTSRG/publication-pages/wiki/Visualization/pprocess_simple_dsl.png)
+![](https://github.com/FTSRG/publication-pages/wiki/Visualization/process_simple_dsl.png)
 
 Domain-specific layout - Simple BPEL model
+
 
 
 ###The Traceability Models of the Credit Process BPEL workflow
@@ -50,17 +51,19 @@ Domain-specific layout - Simple BPEL model
 The credit process workflow from the Sensoria project describes a credit request process in BPEL. We used this process as a running example for generating the traceability model, and then visualizing it.
 
 
+![](https://github.com/FTSRG/publication-pages/wiki/Visualization/creditprocess_bpel.png)
+
 Credit process - Overview
  
-
+![](https://github.com/FTSRG/publication-pages/wiki/Visualization/creditprocess_bpel_sub1.png)
 
 Credit process - Part 1/3
 
-
+![](https://github.com/FTSRG/publication-pages/wiki/Visualization/creditprocess_bpel_sub2.png)
 
 Credit process - Part 2/3
  
-
+![](https://github.com/FTSRG/publication-pages/wiki/Visualization/creditprocess_bpel_sub3.png)
 
 Credit process - Part 3/3
 
@@ -68,14 +71,15 @@ Credit process - Part 3/3
 When using the radial layout on the larger BPEL model, opposed to the somewhat usable model of the simple workflow it becomes hardly usable at all, as the nodes are overlapping, and we get two concentric circle of nodes. On the other hand our domain-specific layout scales much better: although the resulting graph needs more space then available on a typical display, it only needs vertical scrolling, and remains clear-cut.
 
 
+![](https://github.com/FTSRG/publication-pages/wiki/Visualization/refmodel_radial.png)
  
 Radial layout - Credit Process
 
-
+![](https://github.com/FTSRG/publication-pages/wiki/Visualization/refmodel_dsl.png)
 
 Domain-specific layout - Credit Process (part 1/2)
 
-
+![](https://github.com/FTSRG/publication-pages/wiki/Visualization/refmodel_dsl2.png)
 
 Domain-specific layout - Credit Process (part 2/2)
 
