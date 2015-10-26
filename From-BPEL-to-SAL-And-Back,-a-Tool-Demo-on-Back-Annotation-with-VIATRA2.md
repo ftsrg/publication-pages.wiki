@@ -14,7 +14,7 @@ The tool includes an animation controller with a graphical interface and underly
 
 The graphical view can be used to load an existing execution trace model, navigate in the trace forwards and backwards. It is possible to reset the trace to the beginning and enable fast stepping (for jumping through 5 steps at a time instead of one). Finally, continuous animation can be started and stopped.
 
-![Chttps://github.com/FTSRG/publication-pages/wiki/From Bpel to SAL/controller.png]
+![](https://github.com/FTSRG/publication-pages/wiki/FromBpelL/controller.png)
 
 Trace controller
 Trace controller view
