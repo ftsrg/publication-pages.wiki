@@ -23,12 +23,13 @@ To generate the various sized Petri nets of the test cases we used six reduction
 The following table describes the size of the generated Petri net models:
 
 
-Size	Places	Transitions	Tokens
-10	7	11	10
-100	80	83	18
-1000	744	770	15
-10000	7532	7525	17
-100000	75098	75177	93
+Size | Places | Transitions | Tokens
+-------|--------|-------------|-------
+10 | 7 | 11 | 10
+100 | 80 | 83 | 18
+1000 | 744  | 770  | 15
+10000 | 7532 | 7525 | 17
+100000 | 75098 | 75177 | 93
 
 For each Petri net we created execution traces for sequences of 10, 100, 1000 and 10000 firings. We selected the token model element created by the addToken GT rule in the last firing as the slicing criteria together with the GT rule itself.
 
@@ -43,8 +44,9 @@ Our measurements presented that the program slices of the execution were indepen
 In case of model slices for each net size and execution length the average model coverage is listed in the following table:
 
 
-Net Size	Iterations	Ignored	Model Coverage
-Count	% (Total)	% (Effective)
+Net Size | Iterations | Ignored | Model Coverage |  |              |
+---------|------------|---------|-------|-----------|--------------
+         |            |         | Count | % (Total) | % (Effective)
 10	10	0%	11	25,5%	41,9%
 100	0%	44	98,9%	98,9%
 1000	0%	44	100,0%	100,0%
