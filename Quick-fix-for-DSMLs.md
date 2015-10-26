@@ -1,4 +1,4 @@
-######_Tagpublication VIATRA2_
+######_Tags: publication VIATRA2_
 
 
 **Authors**: Ábel Hegedüs, Ákos Horváth, István Ráth, Moisés Castelo Branco and Dániel Varró
