@@ -68,7 +68,7 @@ Net Size | Iterations | Ignored | Model Coverage |  |              |
       |1000 | 0% | 113 | 0,1% | 3,6%
       |10000 | 0% | 578 | 0,1% | 5,3%
 
-![](https://github.com/FTSRG/publication-pages/wiki/Slicing/T2.pdf)
+![](https://github.com/FTSRG/publication-pages/wiki/Slicing/T2.png)
 
 The results can be categorized into three different types:
 
