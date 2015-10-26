@@ -93,15 +93,15 @@ The case study asked for transformations, that could generate Genmodels from Eco
 A very similar solution can be used for the visualization of the traceability model in this case as in the the previous one, except only two columns are used for the source and target models. If the three-column layout is required, the connecting relations can be showed as nodes instead of arcs (as seen in the third image).
 
 
+![](https://github.com/FTSRG/publication-pages/wiki/Visualization/school_ecore.png)
  
 The Ecore diagram of the Source model
 
-
-
+![](https://github.com/FTSRG/publication-pages/wiki/Visualization/ecore2genmodel.png)
 
 Visualization of the Ecore to Genmodel traceability model
 
-
+![](https://github.com/FTSRG/publication-pages/wiki/Visualization/ecore-arcs.png)
 
 Visualization of the Ecore to Genmodel traceability model with relations as nodes
 
