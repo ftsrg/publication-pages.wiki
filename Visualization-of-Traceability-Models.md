@@ -88,9 +88,14 @@ Visualization of the Ecore to Genmodel traceability model with relations as node
 
 This video shows the basic concepts of our solution. The layout algorithm has been updated a bit since the recording, but the basic conceptions still hold.
 
+https://www.youtube.com/watch?feature=player_embedded&v=-14NafPduiY
+
+
 **Change Handling**
 
 This video illustrates how the proposed layout algorithm reacts to changes in the model space.
+
+https://www.youtube.com/watch?feature=player_embedded&v=RR2SenFt2ag
 
 **Footnotes:**
 
