@@ -78,24 +78,290 @@ The results can be categorized into three different types:
 To understand the results better, we also compared the average model slice and trace sizes to the corresponding minimum and maximum size:
 
 
-         |            |Model Slice Size |  |  | Trace Size |  |  |
----------|------------|-----------------|--|--|------------|--|--|
-Net Size | Iterations | Min. | Avg. | Max.    | Min. | Avg. | Max. 
-10	10	4	11	21	22	26,7	33
-100	39	44	44	44	44	44
-1000	44	44	44	44	44	44
-10000	44	44	44	44	44	44
-100	100	34	73	133	234	280	316
-1000	375	393	406	389	402	406
-10000	406	406	406	406	406	406
-1000	100	12	27	98	202	258	302
-1000	15	253	742	538	1108	1598
-10000	716	3093	3500	3027	3486	3600
-10000	100	28	58	105	297	357	479
-1000	255	478	636	1806	2467	3149
-10000	781	1212	1670	6313	7227	8208
-100000	1000	61	113	162	2850	3099	3312
-10000	50	578	982	9754	10799	12476
+<table cellpadding="1" cellspacing="1">
+<thead>
+<tr>
+<th scope="row">
+				&nbsp;</th>
+<th scope="col">
+				&nbsp;</th>
+<th colspan="3" rowspan="1" scope="col">
+				Model Slice Size</th>
+<th colspan="3" rowspan="1" scope="col">
+				Trace Size</th>
+</tr>
+<tr>
+<th scope="row">
+				Net Size</th>
+<th scope="col">
+				Iterations</th>
+<th scope="col">
+				Min.</th>
+<th scope="col">
+				Avg.</th>
+<th scope="col">
+				Max.</th>
+<th scope="col">
+				Min.</th>
+<th scope="col">
+				Avg.</th>
+<th scope="col">
+				Max.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th colspan="1" rowspan="4" scope="row">
+				10</th>
+<th>
+				10</th>
+<td class="rteright" style="text-align: center;">
+				4</td>
+<td class="rteright" style="text-align: center;">
+				11</td>
+<td class="rteright" style="text-align: center;">
+				21</td>
+<td class="rteright" style="text-align: center;">
+				22</td>
+<td class="rteright" style="text-align: center;">
+				26,7</td>
+<td class="rteright" style="text-align: center;">
+				33</td>
+</tr>
+<tr>
+<th>
+				100</th>
+<td class="rteright" style="text-align: center;">
+				39</td>
+<td class="rteright" style="text-align: center;">
+				44</td>
+<td class="rteright" style="text-align: center;">
+				44</td>
+<td class="rteright" style="text-align: center;">
+				44</td>
+<td class="rteright" style="text-align: center;">
+				44</td>
+<td class="rteright" style="text-align: center;">
+				44</td>
+</tr>
+<tr>
+<th>
+				1000</th>
+<td class="rteright" style="text-align: center;">
+				44</td>
+<td class="rteright" style="text-align: center;">
+				44</td>
+<td class="rteright" style="text-align: center;">
+				44</td>
+<td class="rteright" style="text-align: center;">
+				44</td>
+<td class="rteright" style="text-align: center;">
+				44</td>
+<td class="rteright" style="text-align: center;">
+				44</td>
+</tr>
+<tr>
+<th>
+				10000</th>
+<td class="rteright" style="text-align: center;">
+				44</td>
+<td class="rteright" style="text-align: center;">
+				44</td>
+<td class="rteright" style="text-align: center;">
+				44</td>
+<td class="rteright" style="text-align: center;">
+				44</td>
+<td class="rteright" style="text-align: center;">
+				44</td>
+<td class="rteright" style="text-align: center;">
+				44</td>
+</tr>
+<tr>
+<th colspan="1" rowspan="3" scope="row">
+				100</th>
+<th>
+				100</th>
+<td class="rteright" style="text-align: center;">
+				34</td>
+<td class="rteright" style="text-align: center;">
+				73</td>
+<td class="rteright" style="text-align: center;">
+				133</td>
+<td class="rteright" style="text-align: center;">
+				234</td>
+<td class="rteright" style="text-align: center;">
+				280</td>
+<td class="rteright" style="text-align: center;">
+				316</td>
+</tr>
+<tr>
+<th>
+				1000</th>
+<td class="rteright" style="text-align: center;">
+				375</td>
+<td class="rteright" style="text-align: center;">
+				393</td>
+<td class="rteright" style="text-align: center;">
+				406</td>
+<td class="rteright" style="text-align: center;">
+				389</td>
+<td class="rteright" style="text-align: center;">
+				402</td>
+<td class="rteright" style="text-align: center;">
+				406</td>
+</tr>
+<tr>
+<th>
+				10000</th>
+<td class="rteright" style="text-align: center;">
+				406</td>
+<td class="rteright" style="text-align: center;">
+				406</td>
+<td class="rteright" style="text-align: center;">
+				406</td>
+<td class="rteright" style="text-align: center;">
+				406</td>
+<td class="rteright" style="text-align: center;">
+				406</td>
+<td class="rteright" style="text-align: center;">
+				406</td>
+</tr>
+<tr>
+<th colspan="1" rowspan="3" scope="row">
+				1000</th>
+<th>
+				100</th>
+<td class="rteright" style="text-align: center;">
+				12</td>
+<td class="rteright" style="text-align: center;">
+				27</td>
+<td class="rteright" style="text-align: center;">
+				98</td>
+<td class="rteright" style="text-align: center;">
+				202</td>
+<td class="rteright" style="text-align: center;">
+				258</td>
+<td class="rteright" style="text-align: center;">
+				302</td>
+</tr>
+<tr>
+<th>
+				1000</th>
+<td class="rteright" style="text-align: center;">
+				15</td>
+<td class="rteright" style="text-align: center;">
+				253</td>
+<td style="text-align: center;">
+				742</td>
+<td style="text-align: center;">
+				538</td>
+<td style="text-align: center;">
+				1108</td>
+<td class="rteright" style="text-align: center;">
+				1598</td>
+</tr>
+<tr>
+<th>
+				10000</th>
+<td style="text-align: center;">
+				716</td>
+<td class="rteright" style="text-align: center;">
+				3093</td>
+<td style="text-align: center;">
+				3500</td>
+<td style="text-align: center;">
+				3027</td>
+<td style="text-align: center;">
+				3486</td>
+<td class="rteright" style="text-align: center;">
+				3600</td>
+</tr>
+<tr>
+<th colspan="1" rowspan="3" scope="row">
+				10000</th>
+<th>
+				100</th>
+<td style="text-align: center;">
+				28</td>
+<td class="rteright" style="text-align: center;">
+				58</td>
+<td style="text-align: center;">
+				105</td>
+<td style="text-align: center;">
+				297</td>
+<td style="text-align: center;">
+				357</td>
+<td class="rteright" style="text-align: center;">
+				479</td>
+</tr>
+<tr>
+<th scope="row">
+				1000</th>
+<td style="text-align: center; white-space: nowrap;">
+				255</td>
+<td class="rteright" style="text-align: center;">
+				478</td>
+<td style="text-align: center;">
+				636</td>
+<td style="text-align: center;">
+				1806</td>
+<td style="text-align: center;">
+				2467</td>
+<td class="rteright" style="text-align: center;">
+				3149</td>
+</tr>
+<tr>
+<th scope="row">
+				10000</th>
+<td style="text-align: center;">
+				781</td>
+<td class="rteright" style="text-align: center;">
+				1212</td>
+<td style="text-align: center;">
+				1670</td>
+<td style="text-align: center;">
+				6313</td>
+<td style="text-align: center;">
+				7227</td>
+<td class="rteright" style="text-align: center;">
+				8208</td>
+</tr>
+<tr>
+<th colspan="1" rowspan="2" scope="row">
+				100000</th>
+<th>
+				1000</th>
+<td style="text-align: center;">
+				61</td>
+<td class="rteright" style="text-align: center;">
+				113</td>
+<td style="text-align: center;">
+				162</td>
+<td style="text-align: center;">
+				2850</td>
+<td style="text-align: center;">
+				3099</td>
+<td class="rteright" style="text-align: center;">
+				3312</td>
+</tr>
+<tr>
+<th>
+				10000</th>
+<td style="text-align: center;">
+				50</td>
+<td class="rteright" style="text-align: center;">
+				578</td>
+<td style="text-align: center;">
+				982</td>
+<td style="text-align: center;">
+				9754</td>
+<td style="text-align: center;">
+				10799</td>
+<td class="rteright" style="text-align: center;">
+				12476</td>
+</tr>
+</tbody>
+</table>
 
 It can be seen that the minimum and maximum trace size is close to each other in case of each model. However, the model slice size changes greatly wrt. the execution (more specifically the slicing criteria): although most slices were close to the average, we always found a slices that are either smaller or larger than the average calculated.
 
