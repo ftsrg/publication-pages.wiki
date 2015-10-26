@@ -68,6 +68,8 @@ Net Size | Iterations | Ignored | Model Coverage |  |              |
       |1000 | 0% | 113 | 0,1% | 3,6%
       |10000 | 0% | 578 | 0,1% | 5,3%
 
+![](https://github.com/FTSRG/publication-pages/wiki/Slicing/T2.pdf)
+
 The results can be categorized into three different types:
 
 1. if the number of fired transitions is much larger than the net size (e.g. executing 1000 firing iterations on a net consisting of 10 elements), typically all places and transitions are covered both by the trace and the slice. Such elements are represented by high model coverage (over 90%).
