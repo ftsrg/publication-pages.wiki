@@ -16,7 +16,7 @@ The graphical view can be used to load an existing execution trace model, naviga
 
 ![](https://github.com/FTSRG/publication-pages/wiki/FromBpel/controller.png)
 
-**Trace controller view**
+Trace controller view
 
 Note that the controller works by invoking the underlying model transformation framework and the model space changes during the animation. The model space can be saved for in a separate file so the models may be examined with the VIATRA2 graphical user interface or an earlier animation can be resumed.
 The business process execution animation
@@ -31,34 +31,58 @@ Animation Initial State
 
 Animation Middle State
 
-Fast stepping
+
+**Fast stepping**
 
 With the "Fast stepping" button enabled, longer execution traces can be easier navigated as the "Step Forward" and "Step Backward" functions move 5 steps in the trace instead of one.
 
+![](https://github.com/FTSRG/publication-pages/wiki/FromBpel/fast step 0.png)
+
 Fast stepping - Step 0
+
+![](https://github.com/FTSRG/publication-pages/wiki/FromBpel/fast step 5.png)
 
 Fast stepping - Step 5
 
+![](https://github.com/FTSRG/publication-pages/wiki/FromBpel/fast step 10.png)
+
 Fast stepping - Step 10
 
-Continuous animation
+
+**Continuous animation**
 
 Instead of clicking on the "Step Forward" button over and over again, the execution can be animated continuously with our implementation. The animation steps forward in the trace with a given time interval as long as the trace lasts. Currently, the animation keeps playing as long as it remains enabled, starting from the beginning after the trace is finished.
+
+![](https://github.com/FTSRG/publication-pages/wiki/FromBpel/fanimate state.png)
+
 Continuous animation
-Continuous animation
-The execution trace controller code fragment
+
+
+### The execution trace controller code fragment
 
 The below code fragment is from the implementation of the trace controller view. The "modelC" is the reference to the model controller. The return value signals whether the trace had another step or if the trace is ended. This is required fto correctly display the current step index.
-Animation controller
+
+![](https://github.com/FTSRG/publication-pages/wiki/FromBpel/AnimController.png)
+
 Animation controller class
-Transformation framework
+
+
+### Transformation framework
 
 The VIATRA2 model space can be viewed using the user interface of the model transformation framework as well. The execution trace and the dynamic model are both visible in the tree structure of the model space.
+
+![](https://github.com/FTSRG/publication-pages/wiki/FromBpel/modelspace.png)
+
 Model space
-Model space
+
+
 The trace manipulation transformation contains the required graph patterns and transformation rules for navigating through trace models and synchronozing the dynamic model with the current state of the trace. Here, a fragment from this transformation is shown which handles the first part of forward stepping (searching for the current step in the trace).
+
+![](https://github.com/FTSRG/publication-pages/wiki/FromBpel/transformation.png)
+
 Model transformation fragment
-Model transformation fragment
+
+
 The complete implementation and any related details are available on request. Please do not hesitate to ask.
 Footnotes:
-This work was partially supported by the SENSORIA (IST-3-016004) European project and the CertiMoT project.
+1. This work was partially supported by the SENSORIA (IST-3-016004) European project and the CertiMoT project.
