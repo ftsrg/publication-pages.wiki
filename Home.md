@@ -11,3 +11,8 @@
 [Slicing of Model Transformations](https://github.com/FTSRG/publication-pages/wiki/Slicing-of-Model-Transformations)
 
 [Visualization of Traceability Models](https://github.com/FTSRG/publication-pages/wiki/Visualization-of-Traceability-Models)
+
+
+####EMF-IncQuery
+
+Extended Program Query Evaluation
