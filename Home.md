@@ -1,4 +1,4 @@
-### VIATRA2
+#### VIATRA2
 
 [From BPEL to SAL And Back, a Tool Demo on Back Annotation with VIATRA2](https://github.com/FTSRG/publication-pages/wiki/From-BPEL-to-SAL-And-Back,-a-Tool-Demo-on-Back-Annotation-with-VIATRA2)
 
