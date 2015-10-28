@@ -29,5 +29,5 @@ The complexity of the queries over the different aproaches behave similarly for 
 
 ###Additional Evaluation Diagrams
 
-Detailed diagrams were created for showing the load and search times and the memory usage of the various approaches on the different models. All the different diagrams are attached in an archive.
+Detailed diagrams were created for showing the load and search times and the memory usage of the various approaches on the different models. [All the different diagrams are attached in an archive.](https://github.com/FTSRG/publication-pages/wiki/Extended/its-journal-upload.zip)
 
