@@ -134,11 +134,14 @@ A prototype partial implementation of the proposed transformation is available a
 
 The attached [TrainBenchmark zip archive](https://github.com/FTSRG/publication-pages/wiki/Graph/trainbenchmark.zip) contains Eclipse project exports of the case study metamodel and instance models, benchmark implementations in the various tools, and the benchmark driver code. The code was largely the work of Benedek Izsó (except for the addition of OCL2IQ content), reused for this paper.
 The additional download contains a replacement for the hu.bme.mit.Train.constraintCheck.incQuery.0.6 project, in order to run the OCL2IQ generated graph patterns in EMF-IncQuery instead of the original hand-written ones (EIQ), which was the original purpose of this project in the Train Benchmark.
-Acknowledgement
+
+
+###Acknowledgement
 
 This work was partially supported by the European Union and the State of Hungary, co-financed by the European Social Fund in the framework of TÁMOP 4.2.4. A/-11-1-2012-0001 ‘National Excellence Program’, and by the CERTIMOT (ERC\_HU-09-01-2010-0003) and EU FP7 MONDO (ICT-2013.1.2) projects.
 
-Attachment: 
+
+**Attachment:** 
 
 [trainbenchmark.zip](https://github.com/FTSRG/publication-pages/wiki/Graph/trainbenchmark.zip)
 
