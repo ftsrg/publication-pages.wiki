@@ -17,4 +17,6 @@
 
 [Extended Program Query Evaluation](https://github.com/FTSRG/publication-pages/wiki/Extended-Program-Query-Evaluation)
 
-Graph patterns from OCL: a performance evaluation
+[Graph patterns from OCL: a performance evaluation](https://github.com/FTSRG/publication-pages/wiki/Graph-patterns-from-OCL,-a-performance-evaluation)
+
+Benchmarking query technologies in EMF based model-validation scenarios
