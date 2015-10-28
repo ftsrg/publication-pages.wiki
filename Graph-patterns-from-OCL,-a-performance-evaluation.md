@@ -55,7 +55,7 @@ Several high-level requirements can be specified that must hold for any valid in
 </tr>
 <tr>
 <td style="width:96px">Graphical graph pattern</td>
-<td style="width:756px"><img alt="" src="https://github.com/FTSRG/publication-pages/wiki/GraphOD_SignalNeighbor.png" style="height:296px; width:643px"></td>
+<td style="width:756px"><img alt="" src="https://github.com/FTSRG/publication-pages/wiki/Graph/OD_SignalNeighbor.png" style="height:296px; width:643px"></td>
 </tr>
 <tr>
 <td style="width:96px">Graph pattern</td>
