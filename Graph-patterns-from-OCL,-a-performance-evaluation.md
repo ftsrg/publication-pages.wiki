@@ -20,8 +20,8 @@ The [Train Benchmark](http://incquery.net/publications/trainbenchmark-scp) defin
 
 The procedure of mapping OCL expressions to graph patterns has been presented in the MODELS'14 paper [Translating OCL to Graph Patterns](https://inf.mit.bme.hu/research/publications/translating-ocl-graph-patterns). Due to restrictions on paper length, not all OCL elements could be discussed in the paper; complete treatment of the OCL Standard Library is available in this extended on-line version:
 
-*[Gábor Bergmann: Translating OCL to Graph Patterns - EXTENDED VERSION](https://incquery.net/sites/incquery.net/files/attachments/models2014-ocl2iq-extended-version1.pdf)
-**Extended version of the MODELS 2014 paper, containing an appendix with complete coverage of the built-in OCL operations (OCL Standard Library) defined in the [OMG OCL Standard 2.4.](http://www.omg.org/spec/OCL/2.4/)
+* [Gábor Bergmann: Translating OCL to Graph Patterns - EXTENDED VERSION](https://github.com/FTSRG/publication-pages/wiki/Graph/models2014-ocl2iq-extended-version1.pdf)
+  * Extended version of the MODELS 2014 paper, containing an appendix with complete coverage of the built-in OCL operations (OCL Standard Library) defined in the [OMG OCL Standard 2.4.](http://www.omg.org/spec/OCL/2.4/)
 
 
 ###Case study
@@ -538,4 +538,4 @@ The additional download contains a replacement for the hu.bme.mit.Train.constrai
 
 [trainbenchmark-ocl2iq.zip](https://github.com/FTSRG/publication-pages/wiki/Graph/trainbenchmark-ocl2iq.zip)
 
-[MODELS 2014 paper with Extended Appendix](https://github.com/FTSRG/publication-pages/wiki/Graph/MODELS 2014 paper with Extended Appendix)
+[MODELS 2014 paper with Extended Appendix](https://github.com/FTSRG/publication-pages/wiki/Graph/models2014-ocl2iq-extended-version1.pdf)
