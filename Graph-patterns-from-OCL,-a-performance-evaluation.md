@@ -145,7 +145,7 @@ Several high-level requirements can be specified that must hold for any valid in
 
 The model generator instantiates the metamodel and generates EMF instance models, with size ranging from a few thousand elements (nodes and edges) up to approx. 14*109. The generator randomly introduced faulty element configurations into the model (with low percent). The distribution of nodes belonging to a type and outgoing degree of typed edges are depicted in the following diagram:
 
-
+![](https://github.com/FTSRG/publication-pages/wiki/Graph/instanceCharacteristic8.png)
 
 The current measurements were restricted to four instance model sizes, with respectively 113K, 213K, 435K and 867K model elements. All tools were evaluated on at least two different model sizes, allowing for extrapolation of scalability.
 
@@ -194,11 +194,305 @@ Dell Latitude E5420 Laptop, Intel Core i5-2430M @ 2.4Ghz CPU, 16GB of DDR3-1066/
 
 **UserScenario measurements**
 
-
+<table border="1" cellpadding="1" cellspacing="1">
+<tbody>
+<tr>
+<th colspan="2" rowspan="1" scope="row"><em><u>UserScenario</u></em></th>
+<th colspan="4" rowspan="1" scope="col">Performance on instance models</th>
+</tr>
+<tr>
+<th colspan="2" rowspan="1" scope="row">Model size (#of nodes+edges)</th>
+<td class="rteright">113K</td>
+<td class="rteright">213K</td>
+<td class="rteright">435K</td>
+<td class="rteright">867K</td>
+</tr>
+<tr>
+<th colspan="1" rowspan="3" scope="row">Java</th>
+<td>Batch Validation Time [ms]</td>
+<td class="rteright">39 335</td>
+<td class="rteright">169 867</td>
+<td class="rteright">&nbsp;</td>
+<td class="rteright">&nbsp;</td>
+</tr>
+<tr>
+<td>Continuous Validation Time [ms]</td>
+<td class="rteright">36 248</td>
+<td class="rteright">167 891</td>
+<td class="rteright">&nbsp;</td>
+<td class="rteright">&nbsp;</td>
+</tr>
+<tr>
+<td>Memory Footprint [kB]</td>
+<td class="rteright">11 558</td>
+<td class="rteright">14 009</td>
+<td class="rteright">&nbsp;</td>
+<td class="rteright">&nbsp;</td>
+</tr>
+<tr>
+<th colspan="1" rowspan="3" scope="row">OCL</th>
+<td>Batch Validation Time [ms]</td>
+<td class="rteright">11 116</td>
+<td class="rteright">36 157</td>
+<td class="rteright">&nbsp;</td>
+<td class="rteright">&nbsp;</td>
+</tr>
+<tr>
+<td>Continuous Validation Time [ms]</td>
+<td class="rteright">7 050</td>
+<td class="rteright">32 237</td>
+<td class="rteright">&nbsp;</td>
+<td class="rteright">&nbsp;</td>
+</tr>
+<tr>
+<td>Memory Footprint [kB]</td>
+<td class="rteright">9 129</td>
+<td class="rteright">15 304</td>
+<td class="rteright">&nbsp;</td>
+<td class="rteright">&nbsp;</td>
+</tr>
+<tr>
+<th colspan="1" rowspan="3" scope="row">OCL-CG</th>
+<td>Batch Validation Time [ms]</td>
+<td class="rteright">33 160</td>
+<td class="rteright">126 461</td>
+<td class="rteright">&nbsp;</td>
+<td class="rteright">&nbsp;</td>
+</tr>
+<tr>
+<td>Continuous Validation Time [ms]</td>
+<td class="rteright">30 204</td>
+<td class="rteright">126 723</td>
+<td class="rteright">&nbsp;</td>
+<td class="rteright">&nbsp;</td>
+</tr>
+<tr>
+<td>Memory Footprint [kB]</td>
+<td class="rteright">12 148</td>
+<td class="rteright">17 755</td>
+<td class="rteright">&nbsp;</td>
+<td class="rteright">&nbsp;</td>
+</tr>
+<tr>
+<th colspan="1" rowspan="3" scope="row">OCL-IA</th>
+<td>Batch Validation Time [ms]</td>
+<td class="rteright">12 578</td>
+<td class="rteright">36 444</td>
+<td class="rteright">&nbsp;</td>
+<td class="rteright">&nbsp;</td>
+</tr>
+<tr>
+<td>Continuous Validation Time [ms]</td>
+<td class="rteright">58 675</td>
+<td class="rteright">331 523</td>
+<td class="rteright">&nbsp;</td>
+<td class="rteright">&nbsp;</td>
+</tr>
+<tr>
+<td>Memory Footprint [kB]</td>
+<td class="rteright">15 864</td>
+<td class="rteright">26 073</td>
+<td class="rteright">&nbsp;</td>
+<td class="rteright">&nbsp;</td>
+</tr>
+<tr>
+<th colspan="1" rowspan="3" scope="row">EMF-IncQuery</th>
+<td>Batch Validation Time [ms]</td>
+<td class="rteright">4 635</td>
+<td class="rteright">6 142</td>
+<td class="rteright">4 491</td>
+<td class="rteright">11 466</td>
+</tr>
+<tr>
+<td>Continuous Validation Time [ms]</td>
+<td class="rteright">2</td>
+<td class="rteright">2</td>
+<td class="rteright">1</td>
+<td class="rteright">1</td>
+</tr>
+<tr>
+<td>Memory Footprint [kB]</td>
+<td class="rteright">55 993</td>
+<td class="rteright">
+<p>108 435</p>
+</td>
+<td class="rteright">196 051</td>
+<td class="rteright">392 522</td>
+</tr>
+<tr>
+<th colspan="1" rowspan="3" scope="row">OCL2IQ</th>
+<td>Batch Validation Time [ms]</td>
+<td class="rteright">4 904</td>
+<td class="rteright">6 205</td>
+<td class="rteright">4 373</td>
+<td class="rteright">10 485</td>
+</tr>
+<tr>
+<td>Continuous Validation Time [ms]</td>
+<td class="rteright">2</td>
+<td class="rteright">1</td>
+<td class="rteright">1</td>
+<td class="rteright">1</td>
+</tr>
+<tr>
+<td>Memory Footprint [kB]</td>
+<td class="rteright">58 193</td>
+<td class="rteright">118 319</td>
+<td class="rteright">207 120</td>
+<td class="rteright">412 347</td>
+</tr>
+</tbody>
+</table>
 
 **ModelXFormScenario measurements**
 
-
+<table border="1" cellpadding="1" cellspacing="1">
+<tbody>
+<tr>
+<th colspan="2" rowspan="1" scope="row"><em><u>ModelXFormScenario</u></em></th>
+<th colspan="4" rowspan="1" scope="col">Performance on instance models</th>
+</tr>
+<tr>
+<th colspan="2" rowspan="1" scope="row">Model size (#of nodes+edges)</th>
+<td class="rteright">113K</td>
+<td class="rteright">213K</td>
+<td class="rteright">435K</td>
+<td class="rteright">867K</td>
+</tr>
+<tr>
+<th colspan="1" rowspan="3" scope="row">Java</th>
+<td>Batch Validation Time [ms]</td>
+<td class="rteright">37 916</td>
+<td class="rteright">135 652</td>
+<td class="rteright">&nbsp;</td>
+<td class="rteright">&nbsp;</td>
+</tr>
+<tr>
+<td>Continuous Validation Time [ms]</td>
+<td class="rteright">35 516</td>
+<td class="rteright">134 468</td>
+<td class="rteright">&nbsp;</td>
+<td class="rteright">&nbsp;</td>
+</tr>
+<tr>
+<td>Memory Footprint [kB]</td>
+<td class="rteright">12 031</td>
+<td class="rteright">16 672</td>
+<td class="rteright">&nbsp;</td>
+<td class="rteright">&nbsp;</td>
+</tr>
+<tr>
+<th colspan="1" rowspan="3" scope="row">OCL</th>
+<td>Batch Validation Time [ms]</td>
+<td class="rteright">12 973</td>
+<td class="rteright">33 164</td>
+<td class="rteright">&nbsp;</td>
+<td class="rteright">&nbsp;</td>
+</tr>
+<tr>
+<td>Continuous Validation Time [ms]</td>
+<td class="rteright">6 391</td>
+<td class="rteright">29 199</td>
+<td class="rteright">&nbsp;</td>
+<td class="rteright">&nbsp;</td>
+</tr>
+<tr>
+<td>Memory Footprint [kB]</td>
+<td class="rteright">9 087</td>
+<td class="rteright">14 020</td>
+<td class="rteright">&nbsp;</td>
+<td class="rteright">&nbsp;</td>
+</tr>
+<tr>
+<th colspan="1" rowspan="3" scope="row">OCL-CG</th>
+<td>Batch Validation Time [ms]</td>
+<td class="rteright">33 659</td>
+<td class="rteright">114 238</td>
+<td class="rteright">&nbsp;</td>
+<td class="rteright">&nbsp;</td>
+</tr>
+<tr>
+<td>Continuous Validation Time [ms]</td>
+<td class="rteright">29 031</td>
+<td class="rteright">100 660</td>
+<td class="rteright">&nbsp;</td>
+<td class="rteright">&nbsp;</td>
+</tr>
+<tr>
+<td>Memory Footprint [kB]</td>
+<td class="rteright">12 110</td>
+<td class="rteright">17 039</td>
+<td class="rteright">&nbsp;</td>
+<td class="rteright">&nbsp;</td>
+</tr>
+<tr>
+<th colspan="1" rowspan="3" scope="row">OCL-IA</th>
+<td>Batch Validation Time [ms]</td>
+<td class="rteright">13 111</td>
+<td class="rteright">36 487</td>
+<td class="rteright">145 875</td>
+<td class="rteright">741 238</td>
+</tr>
+<tr>
+<td>Continuous Validation Time [ms]</td>
+<td class="rteright">64</td>
+<td class="rteright">64</td>
+<td class="rteright">48</td>
+<td class="rteright">61</td>
+</tr>
+<tr>
+<td>Memory Footprint [kB]</td>
+<td class="rteright">12 820</td>
+<td class="rteright">20 108</td>
+<td class="rteright">36 127</td>
+<td class="rteright">67 042</td>
+</tr>
+<tr>
+<th colspan="1" rowspan="3" scope="row">EMF-IncQuery</th>
+<td>Batch Validation Time [ms]</td>
+<td class="rteright">5 439</td>
+<td class="rteright">1 949</td>
+<td class="rteright">4 377</td>
+<td class="rteright">11 772</td>
+</tr>
+<tr>
+<td>Continuous Validation Time [ms]</td>
+<td class="rteright">6</td>
+<td class="rteright">5</td>
+<td class="rteright">4</td>
+<td class="rteright">4</td>
+</tr>
+<tr>
+<td>Memory Footprint [kB]</td>
+<td class="rteright">55 251</td>
+<td class="rteright">102 274</td>
+<td class="rteright">198 060</td>
+<td class="rteright">386 982</td>
+</tr>
+<tr>
+<th colspan="1" rowspan="3" scope="row">OCL2IQ</th>
+<td>Batch Validation Time [ms]</td>
+<td class="rteright">5 268</td>
+<td class="rteright">2 570</td>
+<td class="rteright">3 562</td>
+<td class="rteright">9 197</td>
+</tr>
+<tr>
+<td>Continuous Validation Time [ms]</td>
+<td class="rteright">22</td>
+<td class="rteright">21</td>
+<td class="rteright">18</td>
+<td class="rteright">12</td>
+</tr>
+<tr>
+<td>Memory Footprint [kB]</td>
+<td class="rteright">55 684</td>
+<td class="rteright">101 024</td>
+<td class="rteright">201 437</td>
+<td class="rteright">399 356</td>
+</tr>
+</tbody>
+</table>
 
 **Analysis**
 
