@@ -15,4 +15,4 @@
 
 ####EMF-IncQuery
 
-Extended Program Query Evaluation
+[Extended Program Query Evaluation](https://github.com/FTSRG/publication-pages/wiki/Extended-Program-Query-Evaluation)
