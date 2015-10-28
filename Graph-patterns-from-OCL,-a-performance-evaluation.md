@@ -34,7 +34,7 @@ The benchmark uses a domain-specific model of a railway system that contains mos
 
 The metamodel is defined as an EMF metamodel:
 
-
+![](https://github.com/FTSRG/publication-pages/wiki/Graph/TrainMM.jpg)
 
 A train _route_ can be defined by a set of _sensors_ between two neighboring _signals_. The state of a _signal_ can be _stop_ (when it is red), go (when it is green) or _failure_. Sensors are associated with _track elements_, which can be a track _segment_ or a _switch_. The status of a switch can be _left_, _right_, _straight_ or _failure_. A route can have associated _switch positions_, which describe the required state of a switch belonging to the route. Different route definitions can specify different states for a specific switch.
 
@@ -43,6 +43,103 @@ A train _route_ can be defined by a set of _sensors_ between two neighboring _si
 
 Several high-level requirements can be specified that must hold for any valid instance models of a train system. The queries of  constraints return the set of constraint violating elements. The current benchmark evaluation is restricted in scope to **SignalNeighbor**, which is the most complex of Train Benchmark constraints.
 
+<table border="1" cellpadding="1" cellspacing="1" style="height:111px; width:835px">
+<tbody>
+<tr>
+<td style="width:96px">Name</td>
+<td style="width:756px">SignalNeighbor</td>
+</tr>
+<tr>
+<td style="width:96px">Textual description</td>
+<td style="width:756px">A route is incorrect, if it has a signal, and a sensor connected to another sensor by two track element, but there is no other route that connects the same signal and the other sensor. This pattern checks for the absence of cycles, so the efficiency of join is tested. One-way navigable references are also present in the constraint, so the efficient evaluation of these are also tested.</td>
+</tr>
+<tr>
+<td style="width:96px">Graphical graph pattern</td>
+<td style="width:756px"><img alt="" src="/sites/incquery.net/files/publications/models11/4q/OD_SignalNeighbor.png" style="height:296px; width:643px"></td>
+</tr>
+<tr>
+<td style="width:96px">Graph pattern</td>
+<td style="width:756px">pattern signalNeighbor(R1) =<br>
+			{<br>
+			&nbsp;&nbsp; &nbsp;find exitSignalSensor(SigA, R1, Sen1A);<br>
+			&nbsp;&nbsp; &nbsp;find connectingSensors(Sen1A, Sen2A);<br>
+			&nbsp;&nbsp; &nbsp;find rDefinition(R3A, Sen2A);<br>
+			&nbsp;&nbsp; &nbsp;R3A != R1;<br>
+			&nbsp;&nbsp; &nbsp;neg find entrySignalSensor(SigA, _R2A, Sen2A);<br>
+			}<br>
+			&nbsp;&nbsp; &nbsp;<br>
+			pattern exitSignalSensor(Sig, R1, Sen1) =<br>
+			{<br>
+			&nbsp;&nbsp; &nbsp;find exitSignal(R1, Sig);<br>
+			&nbsp;&nbsp; &nbsp;find rDefinition(R1, Sen1);<br>
+			}<br>
+			&nbsp;&nbsp; &nbsp;<br>
+			pattern entrySignalSensor(Sig, R2, Sen2) =<br>
+			{<br>
+			&nbsp;&nbsp; &nbsp;find entrySignal(R2, Sig);<br>
+			&nbsp;&nbsp; &nbsp;find rDefinition(R2, Sen2);<br>
+			}<br>
+			&nbsp;&nbsp; &nbsp;<br>
+			pattern entrySignal(R, Sig) =<br>
+			{<br>
+			&nbsp;&nbsp; &nbsp;Route(R);<br>
+			&nbsp;&nbsp; &nbsp;Signal(Sig);<br>
+			&nbsp;&nbsp; &nbsp;Route.Route_entry(R, Sig);<br>
+			}
+<p>			pattern exitSignal(R, Sig) =<br>
+			{<br>
+			&nbsp;&nbsp; &nbsp;Route(R);<br>
+			&nbsp;&nbsp; &nbsp;Signal(Sig);<br>
+			&nbsp;&nbsp; &nbsp;Route.Route_exit(R, Sig);<br>
+			}<br>
+			&nbsp;&nbsp; &nbsp;<br>
+			pattern rDefinition(R, Sen) =<br>
+			{<br>
+			&nbsp;&nbsp; &nbsp;Route(R);<br>
+			&nbsp;&nbsp; &nbsp;Sensor(Sen);<br>
+			&nbsp;&nbsp; &nbsp;Route.Route_routeDefinition(R, Sen);<br>
+			}<br>
+			&nbsp;&nbsp; &nbsp;<br>
+			pattern connectingSensors(Sen1, Sen2) =<br>
+			{<br>
+			&nbsp;&nbsp; &nbsp;find sensorTrackelement(Sen1, Te1);<br>
+			&nbsp;&nbsp; &nbsp;find sensorTrackelement(Sen2, Te2);<br>
+			&nbsp;&nbsp; &nbsp;find trackelementConnected(Te1, Te2);<br>
+			}<br>
+			&nbsp;&nbsp; &nbsp;<br>
+			pattern trackelementConnected(Te1, Te2) =<br>
+			{<br>
+			&nbsp;&nbsp; &nbsp;Trackelement(Te1);<br>
+			&nbsp;&nbsp; &nbsp;Trackelement(Te2);<br>
+			&nbsp;&nbsp; &nbsp;Trackelement.TrackElement_connectsTo(Te1, Te2);<br>
+			}<br>
+			&nbsp;&nbsp; &nbsp;<br>
+			&nbsp;&nbsp; &nbsp;<br>
+			pattern sensorTrackelement(Sen, Te) =<br>
+			{<br>
+			&nbsp;&nbsp; &nbsp;Sensor(Sen);<br>
+			&nbsp;&nbsp; &nbsp;Trackelement(Te);<br>
+			&nbsp;&nbsp; &nbsp;Sensor.Sensor_trackElement(Sen, Te);<br>
+			}</p></td>
+</tr>
+<tr>
+<td style="width:96px">OCL query</td>
+<td style="width:756px">context Route:<br>
+			oclIsKindOf(Route) and self.Route_exit-&gt;exists(signal |<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; self.Route_routeDefinition.Sensor_trackElement.TrackElement_connectsTo.TrackElement_sensor-&gt;exists(sen2 |<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Route.allInstances()-&gt;exists(route2X |<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (route2X &lt;&gt; self) and route2X.Route_routeDefinition-&gt;includes(sen2)<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; )<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; and not (<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Route.allInstances()-&gt;exists(route2 |<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; route2.Route_routeDefinition-&gt;includes(sen2) and route2.Route_entry = signal<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; )<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; )<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; )<br>
+			)</td>
+</tr>
+</tbody>
+</table>
 
 **Instance model generation**
 
