@@ -2843,4 +2843,4 @@ In order to compare the approaches, we calculated the total time required to exe
 3. The runtime of the analysis itself using generic model query implementations is orders of magnitude faster than manually optimized visitor queries.
 
 **Attachment:** 
- application/zip iconRaw measurement results
+[Raw measurement results](https://github.com/FTSRG/publication-pages/wiki/Program/csmr14-measures.zip)
