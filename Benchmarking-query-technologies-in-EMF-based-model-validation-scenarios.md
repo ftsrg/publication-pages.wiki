@@ -343,35 +343,31 @@ The raw results can be downloaded here, while the diagrams are presented below.
 
 **On-the-fly revalidation**
 
+**SwitchSensor**
+
 ![](https://github.com/FTSRG/publication-pages/wiki/Benchmarking/ttrainBenchmark_User_SumInc_SwitchSensor.png)
 
-**SwitchSensor**
+**PosLength**
 
 ![](https://github.com/FTSRG/publication-pages/wiki/Benchmarking/trainBenchmark_User_SumInc_PosLength.png)
 
-**PosLength**
+**RouteSensor**
 
 ![](https://github.com/FTSRG/publication-pages/wiki/Benchmarking/trainBenchmark_User_SumInc_RouteSensor.png)
 
-**RouteSensor**
+**SignalNeighbor**
 
 ![](https://github.com/FTSRG/publication-pages/wiki/Benchmarking/trainBenchmark_User_SumInc_SignalNeighbor.png)
 
-**SignalNeighbor**
-
-![](https://github.com/FTSRG/publication-pages/wiki/Benchmarking/trainBenchmark_User_Memory_SwitchSensor.png)
-
 **Memory overhead**
-
-![](https://github.com/FTSRG/publication-pages/wiki/Benchmarking/trainBenchmark_User_Memory_PosLength.png)
 
 **SwitchSensor**
 
-![](https://github.com/FTSRG/publication-pages/wiki/Benchmarking/trainBenchmark_User_Memory_RouteSensor.png)
+![](https://github.com/FTSRG/publication-pages/wiki/Benchmarking/trainBenchmark_User_Memory_SwitchSensor.png)
 
 **PosLength**
 
-![](https://github.com/FTSRG/publication-pages/wiki/Benchmarking/trainBenchmark_User_Memory_RouteSensor.png)
+![](https://github.com/FTSRG/publication-pages/wiki/Benchmarking/trainBenchmark_User_Memory_PosLength.png)
 
 **RouteSensor**
 
