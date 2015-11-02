@@ -19,4 +19,4 @@
 
 [Graph patterns from OCL: a performance evaluation](https://github.com/FTSRG/publication-pages/wiki/Graph-patterns-from-OCL,-a-performance-evaluation)
 
-Benchmarking query technologies in EMF based model-validation scenarios
+[Benchmarking query technologies in EMF based model-validation scenarios](https://github.com/FTSRG/publication-pages/wiki/Benchmarking-query-technologies-in-EMF-based-model-validation-scenarios)
