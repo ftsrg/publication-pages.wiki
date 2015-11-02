@@ -29,7 +29,43 @@ Several high-level requirements can be specified that must hold for any valid in
 
 **Requirement 1**
 
-
+<table border="1" cellpadding="1" cellspacing="1" style="height:445px; width:832px">
+<tbody>
+<tr>
+<td>Name</td>
+<td>SwitchSensor</td>
+</tr>
+<tr>
+<td>Textual description</td>
+<td>Every switch must have at least one sensor connected to it.</td>
+</tr>
+<tr>
+<td>Graphical graph pattern</td>
+<td><img alt="" src="/https://github.com/FTSRG/publication-pages/wiki/Benchmarking/OD_SwitchSensor.png" style="height:171px; width:181px"></td>
+</tr>
+<tr>
+<td>Graph pattern</td>
+<td>
+<p>pattern switchSensor(Individual) = {<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Switch(Individual);<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; neg find hasSensor(Individual);<br>
+			}</p>
+<p>			pattern hasSensor(Trackelement) = {<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Trackelement(Trackelement);<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Sensor(Target);<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Trackelement.TrackElement_sensor(Trackelement, Target);<br>
+			}</p>
+</td>
+</tr>
+<tr>
+<td>OCL query</td>
+<td>
+<p>context Switch:<br>
+			oclIsKindOf(Switch) and self.TrackElement_sensor-&gt;isEmpty()</p>
+</td>
+</tr>
+</tbody>
+</table>
 
 **Requirement 2**
 
