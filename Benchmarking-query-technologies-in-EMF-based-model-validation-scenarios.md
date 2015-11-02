@@ -74,73 +74,80 @@ In the scenario defined by the benchmark a developer is assumed to sit in front 
 **Measurement environment**
 
 The exact versions of the used software tools and parameters of the measurement hardware are shown in the following list.
-*Measured tools
-  *EMF-IncQuery 0.7.1.20130704131
-  *Eclipse OCL 3.3.0.v20130610-1317
-  *OCL Impact Analysis 3.2.100.v20130520-1527
-*Environment
-  *Eclipse: Kepler
-  *Java version 1.6
-  *Ubuntu precise 64 bit
-*Hardware
-  *CPU: Intel(R) Xeon(R) CPU L5420 @2.50 GHz
-  *32 GB RAM
+* Measured tools
+  * [EMF-IncQuery](http://www.eclipse.org/incquery/) 0.7.1.20130704131
+  * [Eclipse OCL ](http://www.eclipse.org/modeling/mdt/?project=ocl)3.3.0.v20130610-1317
+  * [OCL Impact Analysis](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.ocl.doc%2Fhelp%2FImpactAnalyzer.html) 3.2.100.v20130520-1527
+* Environment
+  * [Eclipse: Kepler](http://www.eclipse.org/)
+  * Java version 1.6
+  * [Ubuntu](http://www.ubuntu.com/) precise 64 bit
+* Hardware
+  * CPU: Intel(R) Xeon(R) CPU L5420 @2.50 GHz
+  * 32 GB RAM
 
 **Measurement procedure**
 
 The benchmark procedure is implemented as Java applications (or Eclipse Application where necessary). The binaries are independent (i.e.: jar-s are not included which are not dependencies), and the tests are executed in different JVMs in a fully automated way.
+
 To reproduce our measurement please follow these steps:
-Setup the 64 bit Linux environment with Java and Eclipse Kepler
-Checkout the metamodel project into an Eclipse workspace from SVN:
-hu.bme.mit.Train
-In a runtime Eclipse (where the metamodel plug-in is loaded) checkout the benchmark projects from SVN:
-hu.bme.mit.Train.common
-hu.bme.mit.Train.constraintCheck
-hu.bme.mit.Train.constraintCheck.eoclia
-hu.bme.mit.Train.constraintCheck.incQuery.0.6
-hu.bme.mit.Train.constraintCheck.incQuery.0.6.patterns
-hu.bme.mit.Train.constraintCheck.mdtocl
-Checkout the instance model project holder from SVN:
-hu.bme.mit.Train.InstanceModels
-In the RuntimeConstants.java file of the hu.bme.mit.Train.common project set workspacePath to point to the workspace containing the hu.bme.mit.Train.InstanceModel project.
-Instance models can be generated automatically with the generator, but it is easier (and recommended) to simply download the previously generated EMFinstance models. After unzipping, there must be a file named e.g.: hu.bme.mit.Train.InstanceModels/models/testBig_XForm_1.concept.
-Testcases must be exported to runnable JAR files (Eclipse OCL and the Impact Analyser) or as Eclipse products (for EMF-IncQuery).
-The whole benchmark can be run utomatically with the help of scripts in hu.bme.mit.Train.tests.nativ . (scripts/runTestsSep.sh for the runnable JARs and runTestsSep.Prod.sh for Eclipse Applications.)
-Measurement results
+
+1. Setup the 64 bit Linux environment with Java and Eclipse Kepler
+2. Checkout the metamodel project into an Eclipse workspace from SVN:
+  * hu.bme.mit.Train
+3. In a runtime Eclipse (where the metamodel plug-in is loaded) checkout the benchmark projects from SVN:
+  * hu.bme.mit.Train.common
+  * hu.bme.mit.Train.constraintCheck
+  * hu.bme.mit.Train.constraintCheck.eoclia
+  * hu.bme.mit.Train.constraintCheck.incQuery.0.6
+  * hu.bme.mit.Train.constraintCheck.incQuery.0.6.patterns
+  * hu.bme.mit.Train.constraintCheck.mdtocl
+4. Checkout the instance model project holder from SVN:
+  * hu.bme.mit.Train.InstanceModels
+5. In the RuntimeConstants.java file of the hu.bme.mit.Train.common project set workspacePath to point to the workspace containing the hu.bme.mit.Train.InstanceModel project.
+6. Instance models can be generated automatically with the generator, but it is easier (and recommended) to simply download the previously generated EMFinstance models. After unzipping, there must be a file named e.g.: hu.bme.mit.Train.InstanceModels/models/testBig_XForm_1.concept.
+7. Testcases must be exported to runnable JAR files (Eclipse OCL and the Impact Analyser) or as Eclipse products (for EMF-IncQuery).
+8. The whole benchmark can be run utomatically with the help of scripts in hu.bme.mit.Train.tests.nativ . (scripts/runTestsSep.sh for the runnable JARs and runTestsSep.Prod.sh for Eclipse Applications.)
+
+
+###Measurement results
 
 As the exact tasks done by a tool (independently from the actual API calls) can happen in one phase or in another, two wall clock times were measured, which hopefully results in a more fair comparison:
-Batch validation: is the sum of the read and first check phase.
-Incremental validation: is the sum of all edits and re-checks (checks excluding the first one).
-Memory usage: heap memory usage measured at the end of the execution.
+* **Batch validation:** is the sum of the read and first check phase.
+* **Incremental validation:** is the sum of all edits and re-checks (checks excluding the first one).
+* **Memory usage:** heap memory usage measured at the end of the execution.
+
 The raw results can be downloaded here, while the diagrams are presented below.
-Batch validation
 
-SwitchSensor
 
-PosLength
+###Batch validation
 
-RouteSensor
+**SwitchSensor**
 
-SignalNeighbor
+**PosLength**
 
-On-the-fly revalidation
+**RouteSensor**
 
-SwitchSensor
+**SignalNeighbor**
 
-PosLength
+**On-the-fly revalidation**
 
-RouteSensor
+**SwitchSensor**
 
-SignalNeighbor
+**PosLength**
 
-Memory overhead
+**RouteSensor**
 
-SwitchSensor
+**SignalNeighbor**
 
-PosLength
+**Memory overhead**
 
-RouteSensor
+**SwitchSensor**
 
-SignalNeighbor
+**PosLength**
+
+**RouteSensor**
+
+**SignalNeighbor**
 
 
