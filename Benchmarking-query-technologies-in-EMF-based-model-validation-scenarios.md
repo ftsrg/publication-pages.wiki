@@ -345,7 +345,7 @@ The raw results can be downloaded here, while the diagrams are presented below.
 
 **SwitchSensor**
 
-![](https://github.com/FTSRG/publication-pages/wiki/Benchmarking/ttrainBenchmark_User_SumInc_SwitchSensor.png)
+![](https://github.com/FTSRG/publication-pages/wiki/Benchmarking/trainBenchmark_User_SumInc_SwitchSensor.png)
 
 **PosLength**
 
