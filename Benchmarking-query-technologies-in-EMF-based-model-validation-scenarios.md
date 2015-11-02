@@ -69,16 +69,183 @@ Several high-level requirements can be specified that must hold for any valid in
 
 **Requirement 2**
 
-
+<table border="1" cellpadding="1" cellspacing="1" style="height:245px; width:834px">
+<tbody>
+<tr>
+<td>Name</td>
+<td>PosLength</td>
+</tr>
+<tr>
+<td>Textual description</td>
+<td>A segment must have positive length.</td>
+</tr>
+<tr>
+<td>Graphical graph pattern</td>
+<td><img alt="" src="https://github.com/FTSRG/publication-pages/wiki/Benchmarking/4q/OD_PosLength.jpg" style="height:65px; width:179px"></td>
+</tr>
+<tr>
+<td>Graph Pattern</td>
+<td>pattern posLength(Source, Target) = {<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Segment(Source);<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Segment.Segment_length(Source, Target);<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; check((Target as Integer) &lt;= 0);<br>
+			}</td>
+</tr>
+<tr>
+<td>OCL query</td>
+<td>
+<p>context Segment:<br>
+			oclIsKindOf(Segment) and Segment_length &lt;= 0</p>
+</td>
+</tr>
+</tbody>
+</table>
 
 **Requirement 3**
 
-
+<table border="1" cellpadding="1" cellspacing="1" style="height:505px; width:835px">
+<tbody>
+<tr>
+<td>Name</td>
+<td>RouteSensor</td>
+</tr>
+<tr>
+<td>Textual description</td>
+<td>All sensors that are associated with a switch that belongs to a route must also be associated directly with the same route.</td>
+</tr>
+<tr>
+<td>Graphical graph pattern</td>
+<td><img alt="" src="https://github.com/FTSRG/publication-pages/wiki/Benchmarking/OD_RouteSensor.png" style="height:129px; width:626px"></td>
+</tr>
+<tr>
+<td>Graph pattern</td>
+<td>pattern routeSensor(Sen, Sw, Sp, R) = {<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Route(R);<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; SwitchPosition(Sp);<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Switch(Sw);<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Sensor(Sen);<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Route.Route_switchPosition(R, Sp);<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; SwitchPosition.SwitchPosition_switch(Sp, Sw);<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Trackelement.TrackElement_sensor(Sw, Sen);<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; neg find head(Sen, R); &nbsp;<br>
+			}
+<p>			pattern head(Sen, R) = {<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Route.Route_routeDefinition(R, Sen);<br>
+			}</p></td>
+</tr>
+<tr>
+<td>OCL query</td>
+<td>
+<p>context Sensor:<br>
+			oclIsKindOf(Sensor) and not self.Sensor_trackElement-&gt;forAll(te|<br>
+			&nbsp;&nbsp; te.oclIsKindOf(Switch) implies te.oclAsType(Switch).Switch_switchPosition-&gt;forAll(sp|<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; sp.SwitchPosition_route.Route_routeDefinition-&gt;includes(self)))</p>
+</td>
+</tr>
+</tbody>
+</table>
 
 **Requirement 4**
 
-
-
+<table border="1" cellpadding="1" cellspacing="1" style="height:111px; width:835px">
+<tbody>
+<tr>
+<td style="width:96px">Name</td>
+<td style="width:756px">SignalNeighbor</td>
+</tr>
+<tr>
+<td style="width:96px">Textual description</td>
+<td style="width:756px">A route is incorrect, if it has a signal, and a sensor connected to another sensor by two track element, but there is no other route that connects the same signal and the other sensor. This pattern checks for the absence of cycles, so the efficiency of join is tested. One-way navigable references are also present in the constraint, so the efficient evaluation of these are also tested.</td>
+</tr>
+<tr>
+<td style="width:96px">Graphical graph pattern</td>
+<td style="width:756px"><img alt="" src="https://github.com/FTSRG/publication-pages/wiki/Benchmarking/OD_SignalNeighbor.png" style="height:296px; width:643px"></td>
+</tr>
+<tr>
+<td style="width:96px">Graph pattern</td>
+<td style="width:756px">pattern signalNeighbor(R1) =<br>
+			{<br>
+			&nbsp;&nbsp; &nbsp;find exitSignalSensor(SigA, R1, Sen1A);<br>
+			&nbsp;&nbsp; &nbsp;find connectingSensors(Sen1A, Sen2A);<br>
+			&nbsp;&nbsp; &nbsp;find rDefinition(R3A, Sen2A);<br>
+			&nbsp;&nbsp; &nbsp;R3A != R1;<br>
+			&nbsp;&nbsp; &nbsp;neg find entrySignalSensor(SigA, _R2A, Sen2A);<br>
+			}<br>
+			&nbsp;&nbsp; &nbsp;<br>
+			pattern exitSignalSensor(Sig, R1, Sen1) =<br>
+			{<br>
+			&nbsp;&nbsp; &nbsp;find exitSignal(R1, Sig);<br>
+			&nbsp;&nbsp; &nbsp;find rDefinition(R1, Sen1);<br>
+			}<br>
+			&nbsp;&nbsp; &nbsp;<br>
+			pattern entrySignalSensor(Sig, R2, Sen2) =<br>
+			{<br>
+			&nbsp;&nbsp; &nbsp;find entrySignal(R2, Sig);<br>
+			&nbsp;&nbsp; &nbsp;find rDefinition(R2, Sen2);<br>
+			}<br>
+			&nbsp;&nbsp; &nbsp;<br>
+			pattern entrySignal(R, Sig) =<br>
+			{<br>
+			&nbsp;&nbsp; &nbsp;Route(R);<br>
+			&nbsp;&nbsp; &nbsp;Signal(Sig);<br>
+			&nbsp;&nbsp; &nbsp;Route.Route_entry(R, Sig);<br>
+			}
+<p>			pattern exitSignal(R, Sig) =<br>
+			{<br>
+			&nbsp;&nbsp; &nbsp;Route(R);<br>
+			&nbsp;&nbsp; &nbsp;Signal(Sig);<br>
+			&nbsp;&nbsp; &nbsp;Route.Route_exit(R, Sig);<br>
+			}<br>
+			&nbsp;&nbsp; &nbsp;<br>
+			pattern rDefinition(R, Sen) =<br>
+			{<br>
+			&nbsp;&nbsp; &nbsp;Route(R);<br>
+			&nbsp;&nbsp; &nbsp;Sensor(Sen);<br>
+			&nbsp;&nbsp; &nbsp;Route.Route_routeDefinition(R, Sen);<br>
+			}<br>
+			&nbsp;&nbsp; &nbsp;<br>
+			pattern connectingSensors(Sen1, Sen2) =<br>
+			{<br>
+			&nbsp;&nbsp; &nbsp;find sensorTrackelement(Sen1, Te1);<br>
+			&nbsp;&nbsp; &nbsp;find sensorTrackelement(Sen2, Te2);<br>
+			&nbsp;&nbsp; &nbsp;find trackelementConnected(Te1, Te2);<br>
+			}<br>
+			&nbsp;&nbsp; &nbsp;<br>
+			pattern trackelementConnected(Te1, Te2) =<br>
+			{<br>
+			&nbsp;&nbsp; &nbsp;Trackelement(Te1);<br>
+			&nbsp;&nbsp; &nbsp;Trackelement(Te2);<br>
+			&nbsp;&nbsp; &nbsp;Trackelement.TrackElement_connectsTo(Te1, Te2);<br>
+			}<br>
+			&nbsp;&nbsp; &nbsp;<br>
+			&nbsp;&nbsp; &nbsp;<br>
+			pattern sensorTrackelement(Sen, Te) =<br>
+			{<br>
+			&nbsp;&nbsp; &nbsp;Sensor(Sen);<br>
+			&nbsp;&nbsp; &nbsp;Trackelement(Te);<br>
+			&nbsp;&nbsp; &nbsp;Sensor.Sensor_trackElement(Sen, Te);<br>
+			}</p></td>
+</tr>
+<tr>
+<td style="width:96px">OCL query</td>
+<td style="width:756px">context Route:<br>
+			oclIsKindOf(Route) and self.Route_exit-&gt;exists(signal |<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; self.Route_routeDefinition.Sensor_trackElement.TrackElement_connectsTo.TrackElement_sensor-&gt;exists(sen2 |<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Route.allInstances()-&gt;exists(route2X |<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (route2X &lt;&gt; self) and route2X.Route_routeDefinition-&gt;includes(sen2)<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; )<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; and not (<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Route.allInstances()-&gt;exists(route2 |<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; route2.Route_routeDefinition-&gt;includes(sen2) and route2.Route_entry = signal<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; )<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; )<br>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; )<br>
+			)</td>
+</tr>
+</tbody>
+</table>
 
 **Instance model generation**
 
