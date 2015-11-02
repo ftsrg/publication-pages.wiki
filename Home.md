@@ -21,4 +21,5 @@
 
 [Benchmarking query technologies in EMF based model-validation scenarios](https://github.com/FTSRG/publication-pages/wiki/Benchmarking-query-technologies-in-EMF-based-model-validation-scenarios)
 
-Program Query Evaluation
+[Program Query Evaluation](https://github.com/FTSRG/publication-pages/wiki/Program-Query-Evaluation)
+
