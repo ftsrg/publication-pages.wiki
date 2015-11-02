@@ -29,8 +29,7 @@ Apart from the submitted paper for the ACM/IEEE 16th International Conference on
 Our own measurements were executed on Win 8 64 bit.
 
 
-**Attachment: **
+**Attachment:**
 
 DSL2SMT_TechReport_v3.pdf
-
 test cases.zip
