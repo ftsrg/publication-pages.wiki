@@ -31,6 +31,6 @@ Our own measurements were executed on Win 8 64 bit.
 
 **Attachment:**
 
-DSL2SMT_TechReport_v3.pdf
+[DSL2SMT_TechReport_v3.pdf](https://github.com/FTSRG/publication-pages/wiki/Validation/DSL2SMT_TechReport_v3.pdf)
 
-test cases.zip
+[test cases.zip](https://github.com/FTSRG/publication-pages/wiki/Validation/test cases.zip)
