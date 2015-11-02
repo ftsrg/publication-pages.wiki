@@ -1,15 +1,23 @@
 ######_Tags:benchmarking EMF-IncQuery publication_
 
 Model Driven Development systems exploit the benefit of instance model validation and model transformation. Ever-growing model sizes used for example in critical embedded systems development require more and more efficient tools. The most time consuming step during model validation or model transformation is the model query step. This benchmark aims to measure batch style query and incremental style query performance of existing EMF based tools. 
-Authors: Benedek Izsó, Zoltán Szatmári, István Ráth, Ákos Horváth, Gábor Bergmann and Dániel Varró
-This benchmark page was created to supplement the article: EMF-IncQuery: An Integrated Development Environment for Live Model Queries
-For extended preliminary performance benchmark results see this page.
-Case Study Overview
+
+**Authors:** [Benedek Izsó](https://www.inf.mit.bme.hu/members/izso), [Zoltán Szatmári](https://www.inf.mit.bme.hu/members/szatmari), [István Ráth](https://www.inf.mit.bme.hu/members/rath), [Ákos Horváth](http://viatra.inf.mit.bme.hu/publications/trainbenchmark-scp), [Gábor Bergmann](https://www.inf.mit.bme.hu/en/members/bergmann) and [Dániel Varró](https://www.inf.mit.bme.hu/members/varro)
+This benchmark page was created to supplement the article: [EMF-IncQuery: An Integrated Development Environment for Live Model Queries](https://github.com/FTSRG/publication-pages/wiki/A Demonstration of the EMF-IncQuery Development Environment)
+
+For extended preliminary performance benchmark results see [this page](https://github.com/FTSRG/publication-pages/wiki/Efficient Instance-level Model Validation by Incremental Query Techniques - preliminary).
+
+
+###Case Study Overview
 
 The benchmark uses a domain-specific model of a railway system that contains most typical class diagram constructs. This metamodel will be instantiated, and concepts of the metamodel can be used in queries.
-Metamodel
+
+
+**Metamodel**
 
 The metamodel is defined as an EMF metamodel:
+
+![](https://github.com/FTSRG/publication-pages/wiki/Bechmarking/TrainMM.jpg)
 
 A train route can be defined by a set of sensors between two neighboring signals. The state of a signal can be stop (when it is red), go (when it is green) or failure. Sensors are associated with track elements, which can be a track segment or a switch. The status of a switch can be left, right, straight or failure. A route can have associated switch positions, which describe the required state of a switch belonging to the route. Different route definitions can specify different states for a specific switch.
 Constraints
