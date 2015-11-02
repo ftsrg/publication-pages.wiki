@@ -375,5 +375,5 @@ The raw results can be downloaded here, while the diagrams are presented below.
 
 **SignalNeighbor**
 
-![](https://github.com/FTSRG/publication-pages/wiki/trainBenchmark_User_Memory_SignalNeighbor.png)
+![](https://github.com/FTSRG/publication-pages/wiki/Benchmarking/trainBenchmark_User_Memory_SignalNeighbor.png)
 
