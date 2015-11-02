@@ -17,7 +17,7 @@ The benchmark uses a domain-specific model of a railway system that contains mos
 
 The metamodel is defined as an EMF metamodel:
 
-![](https://github.com/FTSRG/publication-pages/wiki/Bechmarking/TrainMM.jpg)
+![](https://github.com/FTSRG/publication-pages/wiki/Benchmarking/TrainMM.jpg)
 
 A train _route_ can be defined by a set of _sensors_ between two neighboring _signals_. The state of a _signal_ can be _stop_ (when it is red), _go_ (when it is green) or _failure_. Sensors are associated with _track elements_, which can be a track _segment_ or a _switch_. The status of a switch can be _left_, _right_, _straight_ or _failure_. A route can have associated _switch positions_, which describe the required state of a switch belonging to the route. Different route definitions can specify different states for a specific switch.
 
@@ -81,7 +81,7 @@ Several high-level requirements can be specified that must hold for any valid in
 </tr>
 <tr>
 <td>Graphical graph pattern</td>
-<td><img alt="" src="https://github.com/FTSRG/publication-pages/wiki/Benchmarking/4q/OD_PosLength.jpg" style="height:65px; width:179px"></td>
+<td><img alt="" src="https://github.com/FTSRG/publication-pages/wiki/Benchmarking/OD_PosLength.jpg" style="height:65px; width:179px"></td>
 </tr>
 <tr>
 <td>Graph Pattern</td>
@@ -327,30 +327,57 @@ The raw results can be downloaded here, while the diagrams are presented below.
 
 **SwitchSensor**
 
+![](https://github.com/FTSRG/publication-pages/wiki/Benchmarking/trainBenchmark_User_BatchValid_SwitchSensor.png)
+
 **PosLength**
+
+![](https://github.com/FTSRG/publication-pages/wiki/Benchmarking/trainBenchmark_User_BatchValid_PosLength.png)
 
 **RouteSensor**
 
+![](https://github.com/FTSRG/publication-pages/wiki/Benchmarking/trainBenchmark_User_BatchValid_RouteSensor.png)
+
 **SignalNeighbor**
+
+![](https://github.com/FTSRG/publication-pages/wiki/Benchmarking/trainBenchmark_User_BatchValid_SignalNeighbor.png)
 
 **On-the-fly revalidation**
 
+![](https://github.com/FTSRG/publication-pages/wiki/Benchmarking/ttrainBenchmark_User_SumInc_SwitchSensor.png)
+
 **SwitchSensor**
+
+![](https://github.com/FTSRG/publication-pages/wiki/Benchmarking/trainBenchmark_User_SumInc_PosLength.png)
 
 **PosLength**
 
+![](https://github.com/FTSRG/publication-pages/wiki/Benchmarking/trainBenchmark_User_SumInc_RouteSensor.png)
+
 **RouteSensor**
 
+![](https://github.com/FTSRG/publication-pages/wiki/Benchmarking/trainBenchmark_User_SumInc_SignalNeighbor.png)
+
 **SignalNeighbor**
+
+![](https://github.com/FTSRG/publication-pages/wiki/Benchmarking/trainBenchmark_User_Memory_SwitchSensor.png)
 
 **Memory overhead**
 
+![](https://github.com/FTSRG/publication-pages/wiki/Benchmarking/trainBenchmark_User_Memory_PosLength.png)
+
 **SwitchSensor**
+
+![](https://github.com/FTSRG/publication-pages/wiki/Benchmarking/trainBenchmark_User_Memory_RouteSensor.png)
 
 **PosLength**
 
+![](https://github.com/FTSRG/publication-pages/wiki/Benchmarking/trainBenchmark_User_Memory_RouteSensor.png)
+
 **RouteSensor**
+
+![](https://github.com/FTSRG/publication-pages/wiki/Benchmarking/trainBenchmark_User_Memory_RouteSensor.png)
 
 **SignalNeighbor**
 
+![](https://github.com/FTSRG/publication-pages/wiki/trainBenchmark_User_Memory_SignalNeighbor.png)
 
