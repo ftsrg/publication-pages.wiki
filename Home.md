@@ -23,3 +23,4 @@
 
 [Program Query Evaluation](https://github.com/FTSRG/publication-pages/wiki/Program-Query-Evaluation)
 
+Validation of Derived Features and Well-Formedness Constraints in DSLs
