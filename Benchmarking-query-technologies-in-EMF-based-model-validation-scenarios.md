@@ -19,50 +19,74 @@ The metamodel is defined as an EMF metamodel:
 
 ![](https://github.com/FTSRG/publication-pages/wiki/Bechmarking/TrainMM.jpg)
 
-A train route can be defined by a set of sensors between two neighboring signals. The state of a signal can be stop (when it is red), go (when it is green) or failure. Sensors are associated with track elements, which can be a track segment or a switch. The status of a switch can be left, right, straight or failure. A route can have associated switch positions, which describe the required state of a switch belonging to the route. Different route definitions can specify different states for a specific switch.
-Constraints
+A train _route_ can be defined by a set of _sensors_ between two neighboring _signals_. The state of a _signal_ can be _stop_ (when it is red), _go_ (when it is green) or _failure_. Sensors are associated with _track elements_, which can be a track _segment_ or a _switch_. The status of a switch can be _left_, _right_, _straight_ or _failure_. A route can have associated _switch positions_, which describe the required state of a switch belonging to the route. Different route definitions can specify different states for a specific switch.
 
-Several high-level requirements can be specified that must hold for any valid instance models of a train system. The queries of the following constraints must return constraint violating elements.
-Requirement 1
-Requirement 2
-Requirement 3
-Requirement 4
 
-Instance model generation
+**Constraints**
+
+Several high-level requirements can be specified that must hold for any valid instance models of a train system. The queries of the following constraints must return constraint _violating_ elements.
+
+
+**Requirement 1**
+
+
+
+**Requirement 2**
+
+
+
+**Requirement 3**
+
+
+
+**Requirement 4**
+
+
+
+
+**Instance model generation**
 
 The model generator instantiates the metamodel and generates EMF instance models, with size ranging from a few thousand elements (nodes and edges) up to approx. 14*109. The generator randomly introduced faulty element configurations into the model (with low percent). The distribution of nodes belonging to a type and outgoing degree of typed edges are depicted in the following diagram:
 
 
 
-Benchmark description
+###Benchmark description
 
 The benchmark simulates a typical model validation scenario in a model-driven system development process where small and local modifications are applied to large models (i.e. the knowledge base changes), and well-formedness constraints are continuously re-evaluated to check the correctness of the result model and highlight design flaws for engineers. A benchmark scenario is built up from well defined phases.
-Phases:
 
-Read: In the first phase, the previously generated instance model is loaded from hard drive to memory. This includes parsing of the input, as well as initializing data structures of the tool. The latter can consume minimal time for a tool that performs only local search, but for incremental tools indexes or in-memory caches are initialized.
-Check, re-check: In the check phases the instance model is queried for invalid elements. This can be as simple as reading the results from cache, or the model can be traversed based on some index. Theoretically, cache or index building can be deferred from the read phase to the check phase, but it depends on the actual tool implementation. To the end of this phase, erroneous objects must be available in a list.
-Modify: In the first part of this phase, elements to be modified are selected. This is not measured, since it involves tool-dependent queries, and query performance is measured in the check phase in a more systematic way. The time of the second part is recorded, which consists only of instance model edit operations, like modifying objects, or deleting relations.
+
+**Phases:**
+
+* **Read:** In the first phase, the previously generated instance model is loaded from hard drive to memory. This includes parsing of the input, as well as initializing data structures of the tool. The latter can consume minimal time for a tool that performs only local search, but for incremental tools indexes or in-memory caches are initialized.
+* **Check, re-check:** In the check phases the instance model is queried for invalid elements. This can be as simple as reading the results from cache, or the model can be traversed based on some index. Theoretically, cache or index building can be deferred from the read phase to the check phase, but it depends on the actual tool implementation. To the end of this phase, erroneous objects must be available in a list.
+* **Modify:** In the first part of this phase, elements to be modified are selected. This is not measured, since it involves tool-dependent queries, and query performance is measured in the check phase in a more systematic way. The time of the second part is recorded, which consists only of instance model _**edit operations**_, like modifying objects, or deleting relations.
+
 During the benchmark, the time of each phase is measured using nanotime precision which does not mean nanotime accuracy, this is why the highest resolution is 1 ms in the presented diagrams.
-Scenario:
+
+
+**Scenario:**
 
 In the scenario defined by the benchmark a developer is assumed to sit in front of a model editor. The user first reads the model from file. Next a check is performed, reporting low number of constraint violating elements (0.06% of model elements for the RouteSensor case), so it can be understood and resolved by a human using the editor. During the modification the user always performs 100 random edits (fixed low constant) which increases the number of erroneous elements. These edits modifies only some elements of the model, and does not add or remove modules containing multiple instance model elements. Every edit is immediatelly followed by a re-check.
-Technical details
 
-Measurement environment
+
+###Technical details
+
+**Measurement environment**
 
 The exact versions of the used software tools and parameters of the measurement hardware are shown in the following list.
-Measured tools
-EMF-IncQuery 0.7.1.20130704131
-Eclipse OCL 3.3.0.v20130610-1317
-OCL Impact Analysis 3.2.100.v20130520-1527
-Environment
-Eclipse: Kepler
-Java version 1.6
-Ubuntu precise 64 bit
-Hardware
-CPU: Intel(R) Xeon(R) CPU L5420 @2.50 GHz
-32 GB RAM
-Measurement procedure
+*Measured tools
+  *EMF-IncQuery 0.7.1.20130704131
+  *Eclipse OCL 3.3.0.v20130610-1317
+  *OCL Impact Analysis 3.2.100.v20130520-1527
+*Environment
+  *Eclipse: Kepler
+  *Java version 1.6
+  *Ubuntu precise 64 bit
+*Hardware
+  *CPU: Intel(R) Xeon(R) CPU L5420 @2.50 GHz
+  *32 GB RAM
+
+**Measurement procedure**
 
 The benchmark procedure is implemented as Java applications (or Eclipse Application where necessary). The binaries are independent (i.e.: jar-s are not included which are not dependencies), and the tests are executed in different JVMs in a fully automated way.
 To reproduce our measurement please follow these steps:
