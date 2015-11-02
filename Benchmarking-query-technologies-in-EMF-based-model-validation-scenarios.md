@@ -41,7 +41,7 @@ Several high-level requirements can be specified that must hold for any valid in
 </tr>
 <tr>
 <td>Graphical graph pattern</td>
-<td><img alt="" src="/https://github.com/FTSRG/publication-pages/wiki/Benchmarking/OD_SwitchSensor.png" style="height:171px; width:181px"></td>
+<td><img alt="" src="https://github.com/FTSRG/publication-pages/wiki/Benchmarking/OD_SwitchSensor.png" style="height:171px; width:181px"></td>
 </tr>
 <tr>
 <td>Graph pattern</td>
