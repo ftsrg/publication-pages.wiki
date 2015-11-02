@@ -11,12 +11,12 @@ As model-driven tools are frequently used in critical systems design to detect c
 We aim to validate DSL tools by proposing an automated mapping from their high-level specification to
 the state-of-the-art Z3 SMT-solver. We assume that DSL tools are specified by their respective EMF metamodels extended with derived features and well-formedness constraints captured (and implemented) by graph queries within the EMF-IncQuery framework. We define a validation process, which gradually investigates derived features and well-formedness constraints to pinpoint inconsistency, ambiguity or incompleteness issues. Additionally, We identify constraints and derived features which can be mapped to effectively propositional logic formula, which are a decidable fragment of first order logic with effective reasoning support. Moreover, we provide several approximations for constraints which lie outside of this fragment to enable formal analysis of a practically relevant set of constraints.
 
-The main innovation of our approach is to provide: a combined validation of metamodels, derived features and well-formedness constraints  defined by an advanced graph query language (instead of OCL) using approximations to cover complex query features
+The main innovation of our approach is to provide: a **combined validation** of metamodels, derived features and well-formedness constraints  defined by an **advanced graph query language** (instead of OCL) using approximations to cover complex query features
 
 
 ###Additional material
 
-Apart from the submitted paper for the ACM/IEEE 16th International Conference on Model Driven Engineering Languages and Systems, you can find two separate artifact uploaded to the current page. The DSL2SMT_TechReport describes how the actual mapping rules are defined between the DSL captured as a combination of EMF metamodel and  derived features and well-formedness constraints specified by EMF-IncQuery graph patterns. The mapping is defined specifically for the Z3 SM solver. Additionally,  in order to be able to reevaluate the case study presented in the submited paper the test case.zip contains all twelve generated SMT input files for the Z3 solver.
+Apart from the submitted paper for the ACM/IEEE 16th International Conference on Model Driven Engineering Languages and Systems, you can find two separate artifact uploaded to the current page. The _DSL2SMT_TechReport_ describes how the actual mapping rules are defined between the DSL captured as a combination of EMF metamodel and  derived features and well-formedness constraints specified by EMF-IncQuery graph patterns. The mapping is defined specifically for the Z3 SM solver. Additionally,  in order to be able to reevaluate the case study presented in the submited paper the test case.zip contains all twelve generated SMT input files for the Z3 solver.
 
 
 **Executing the Case-Study**
