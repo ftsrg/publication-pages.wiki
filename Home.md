@@ -25,3 +25,11 @@
 [Validation of Derived Features and Well-Formedness Constraints in DSLs](https://github.com/FTSRG/publication-pages/wiki/Validation-of-Derived-Features-and-Well-Formedness-Constraints-in-DSLs)
 
 #### Train Benchmark
+
+[[Benchmarking query technologies in EMF based model-validation scenarios]]
+
+[[A Benchmark Evaluation of Metrics for Graph Query Performance Prediction]]
+
+[[Efficient Instance-level Model Validation by Incremental Query Techniques]]
+
+[[IncQuery-D: Incremental Graph Search in the Cloud]]
