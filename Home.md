@@ -24,7 +24,7 @@
 
 [Validation of Derived Features and Well-Formedness Constraints in DSLs](https://github.com/FTSRG/publication-pages/wiki/Validation-of-Derived-Features-and-Well-Formedness-Constraints-in-DSLs)
 
-A Demonstration of the EMF-IncQuery Development Environment
+[A Demonstration of the EMF-IncQuery Development Environment](https://github.com/FTSRG/publication-pages/wiki/A-Demonstration-of-the-EMF-IncQuery-Development-Environment)
 
 #### Train Benchmark
 
