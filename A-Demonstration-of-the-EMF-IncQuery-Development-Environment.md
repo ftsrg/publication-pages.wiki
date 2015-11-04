@@ -19,7 +19,7 @@ To evaluate the example of the paper (and EMF-IncQuery in general), the followin
 
 For reproducibility, a composite update site has been created from all dependency and EMF-IncQuery code base for the following address: http://viatra.inf.mit.bme.hu/update/incquery-estdemo
 
-However, in general we recommend following the steps of the Getting Started with EMF-IncQuery guide for installation.
+However, in general we recommend following the steps of the [Getting Started with EMF-IncQuery guide](http://viatra.inf.mit.bme.hu/node/107) for installation.
 
 
 ###Obtaining the Source Code for EMF-IncQuery
