@@ -39,20 +39,191 @@ The **operation** metamodel defines checklists which are connected to processes 
 * System model
   * Job.**tasks** (refers to the Task in a Process model with the id included in the stored **taskIds**) and **info** (refers to an info that is contained by a checklist entry that refers this Job). Note that the definition of the Job.**info** soft link uses an other soft link (Data.**jobs**).
 
-
+<table class="highlight tab-size js-file-line-container" data-tab-size="8">
+      <tbody><tr>
+        <td id="file-jobfeatures-L1" class="blob-num js-line-number" data-line-number="1"></td>
+        <td id="file-jobfeatures-LC1" class="blob-code blob-code-inner js-file-line">@QueryBasedFeature(feature = "tasks")</td>
+      </tr>
+      <tr>
+        <td id="file-jobfeatures-L2" class="blob-num js-line-number" data-line-number="2"></td>
+        <td id="file-jobfeatures-LC2" class="blob-code blob-code-inner js-file-line">pattern JobTaskCorrespondence(Job : Job, Task : Task) = {</td>
+      </tr>
+      <tr>
+        <td id="file-jobfeatures-L3" class="blob-num js-line-number" data-line-number="3"></td>
+        <td id="file-jobfeatures-LC3" class="blob-code blob-code-inner js-file-line"> Job.taskIds(Job,TaskId);</td>
+      </tr>
+      <tr>
+        <td id="file-jobfeatures-L4" class="blob-num js-line-number" data-line-number="4"></td>
+        <td id="file-jobfeatures-LC4" class="blob-code blob-code-inner js-file-line"> Task.id(Task,TaskId);</td>
+      </tr>
+      <tr>
+        <td id="file-jobfeatures-L5" class="blob-num js-line-number" data-line-number="5"></td>
+        <td id="file-jobfeatures-LC5" class="blob-code blob-code-inner js-file-line">}</td>
+      </tr>
+      <tr>
+        <td id="file-jobfeatures-L6" class="blob-num js-line-number" data-line-number="6"></td>
+        <td id="file-jobfeatures-LC6" class="blob-code blob-code-inner js-file-line">
+</td>
+      </tr>
+      <tr>
+        <td id="file-jobfeatures-L7" class="blob-num js-line-number" data-line-number="7"></td>
+        <td id="file-jobfeatures-LC7" class="blob-code blob-code-inner js-file-line">@QueryBasedFeature(feature = "info")</td>
+      </tr>
+      <tr>
+        <td id="file-jobfeatures-L8" class="blob-num js-line-number" data-line-number="8"></td>
+        <td id="file-jobfeatures-LC8" class="blob-code blob-code-inner js-file-line">pattern JobInfoCorrespondence(Job : Job, Info : RuntimeInformation) = {</td>
+      </tr>
+      <tr>
+        <td id="file-jobfeatures-L9" class="blob-num js-line-number" data-line-number="9"></td>
+        <td id="file-jobfeatures-LC9" class="blob-code blob-code-inner js-file-line"> ChecklistEntry.info(CLE, Info);</td>
+      </tr>
+      <tr>
+        <td id="file-jobfeatures-L10" class="blob-num js-line-number" data-line-number="10"></td>
+        <td id="file-jobfeatures-LC10" class="blob-code blob-code-inner js-file-line"> ChecklistEntry.jobs(CLE, Job);</td>
+      </tr>
+      <tr>
+        <td id="file-jobfeatures-L11" class="blob-num js-line-number" data-line-number="11"></td>
+        <td id="file-jobfeatures-LC11" class="blob-code blob-code-inner js-file-line">}</td>
+      </tr>
+</tbody></table>
 
 * Data.writingTask and readingTask (both refer to Tasks in a Process model with the ids included in the stored taskIds)
 
-
+<table class="highlight tab-size js-file-line-container" data-tab-size="8">
+      <tbody><tr>
+        <td id="file-datafeatures-L1" class="blob-num js-line-number" data-line-number="1"></td>
+        <td id="file-datafeatures-LC1" class="blob-code blob-code-inner js-file-line">@QueryBasedFeature(feature = "readingTask")</td>
+      </tr>
+      <tr>
+        <td id="file-datafeatures-L2" class="blob-num js-line-number" data-line-number="2"></td>
+        <td id="file-datafeatures-LC2" class="blob-code blob-code-inner js-file-line">pattern DataTaskReadCorrespondence(Data : Data, Task : Task) = {</td>
+      </tr>
+      <tr>
+        <td id="file-datafeatures-L3" class="blob-num js-line-number" data-line-number="3"></td>
+        <td id="file-datafeatures-LC3" class="blob-code blob-code-inner js-file-line"> Data.readingTaskIds(Data,TaskId);</td>
+      </tr>
+      <tr>
+        <td id="file-datafeatures-L4" class="blob-num js-line-number" data-line-number="4"></td>
+        <td id="file-datafeatures-LC4" class="blob-code blob-code-inner js-file-line"> Task.id(Task,TaskId);</td>
+      </tr>
+      <tr>
+        <td id="file-datafeatures-L5" class="blob-num js-line-number" data-line-number="5"></td>
+        <td id="file-datafeatures-LC5" class="blob-code blob-code-inner js-file-line">}</td>
+      </tr>
+      <tr>
+        <td id="file-datafeatures-L6" class="blob-num js-line-number" data-line-number="6"></td>
+        <td id="file-datafeatures-LC6" class="blob-code blob-code-inner js-file-line">
+</td>
+      </tr>
+      <tr>
+        <td id="file-datafeatures-L7" class="blob-num js-line-number" data-line-number="7"></td>
+        <td id="file-datafeatures-LC7" class="blob-code blob-code-inner js-file-line">@QueryBasedFeature(feature = "writingTask")</td>
+      </tr>
+      <tr>
+        <td id="file-datafeatures-L8" class="blob-num js-line-number" data-line-number="8"></td>
+        <td id="file-datafeatures-LC8" class="blob-code blob-code-inner js-file-line">pattern DataTaskWriteCorrespondence(Data : Data ,Task : Task) = {</td>
+      </tr>
+      <tr>
+        <td id="file-datafeatures-L9" class="blob-num js-line-number" data-line-number="9"></td>
+        <td id="file-datafeatures-LC9" class="blob-code blob-code-inner js-file-line"> Data.writingTaskIds(Data,TaskId);</td>
+      </tr>
+      <tr>
+        <td id="file-datafeatures-L10" class="blob-num js-line-number" data-line-number="10"></td>
+        <td id="file-datafeatures-LC10" class="blob-code blob-code-inner js-file-line"> Task.id(Task,TaskId);</td>
+      </tr>
+      <tr>
+        <td id="file-datafeatures-L11" class="blob-num js-line-number" data-line-number="11"></td>
+        <td id="file-datafeatures-LC11" class="blob-code blob-code-inner js-file-line">}</td>
+      </tr>
+</tbody></table>
 
 * Operation model
   * Checklist.process (refers to a process with the id stored in processId)
 
-
+<table class="highlight tab-size js-file-line-container" data-tab-size="8">
+      <tbody><tr>
+        <td id="file-checklistfeatures-L1" class="blob-num js-line-number" data-line-number="1"></td>
+        <td id="file-checklistfeatures-LC1" class="blob-code blob-code-inner js-file-line">@QueryBasedFeature(feature = "process")</td>
+      </tr>
+      <tr>
+        <td id="file-checklistfeatures-L2" class="blob-num js-line-number" data-line-number="2"></td>
+        <td id="file-checklistfeatures-LC2" class="blob-code blob-code-inner js-file-line">pattern ChecklistProcessCorrespondence(Checklist : Checklist, Process : Process) = {</td>
+      </tr>
+      <tr>
+        <td id="file-checklistfeatures-L3" class="blob-num js-line-number" data-line-number="3"></td>
+        <td id="file-checklistfeatures-LC3" class="blob-code blob-code-inner js-file-line">	Process.id(Process,ProcessId);</td>
+      </tr>
+      <tr>
+        <td id="file-checklistfeatures-L4" class="blob-num js-line-number" data-line-number="4"></td>
+        <td id="file-checklistfeatures-LC4" class="blob-code blob-code-inner js-file-line">	Checklist.processId(Checklist,ProcessId);</td>
+      </tr>
+      <tr>
+        <td id="file-checklistfeatures-L5" class="blob-num js-line-number" data-line-number="5"></td>
+        <td id="file-checklistfeatures-LC5" class="blob-code blob-code-inner js-file-line">}</td>
+      </tr>
+</tbody></table>
 
 * ChecklistEntry.task (refers to the Task in a Process model with the id included in the stored taskId) and jobs (since the elements in the System model do not have unique identifiers, the name of the Job and the name of the System that contains it are used as a path)
 
-
+<table class="highlight tab-size js-file-line-container" data-tab-size="8">
+      <tbody><tr>
+        <td id="file-checklistentryfeatures-L1" class="blob-num js-line-number" data-line-number="1"></td>
+        <td id="file-checklistentryfeatures-LC1" class="blob-code blob-code-inner js-file-line">@QueryBasedFeature(feature = "jobs")</td>
+      </tr>
+      <tr>
+        <td id="file-checklistentryfeatures-L2" class="blob-num js-line-number" data-line-number="2"></td>
+        <td id="file-checklistentryfeatures-LC2" class="blob-code blob-code-inner js-file-line">pattern ChecklistEntryJobCorrespondence(CLE : ChecklistEntry, Job : Job) = {</td>
+      </tr>
+      <tr>
+        <td id="file-checklistentryfeatures-L3" class="blob-num js-line-number" data-line-number="3"></td>
+        <td id="file-checklistentryfeatures-LC3" class="blob-code blob-code-inner js-file-line"> Job.name(Job,JobName);</td>
+      </tr>
+      <tr>
+        <td id="file-checklistentryfeatures-L4" class="blob-num js-line-number" data-line-number="4"></td>
+        <td id="file-checklistentryfeatures-LC4" class="blob-code blob-code-inner js-file-line"> System.name(System,SysName);</td>
+      </tr>
+      <tr>
+        <td id="file-checklistentryfeatures-L5" class="blob-num js-line-number" data-line-number="5"></td>
+        <td id="file-checklistentryfeatures-LC5" class="blob-code blob-code-inner js-file-line"> Job.runsOn(Job,System);</td>
+      </tr>
+      <tr>
+        <td id="file-checklistentryfeatures-L6" class="blob-num js-line-number" data-line-number="6"></td>
+        <td id="file-checklistentryfeatures-LC6" class="blob-code blob-code-inner js-file-line"> ChecklistEntry.jobPaths(CLE,JobPath);</td>
+      </tr>
+      <tr>
+        <td id="file-checklistentryfeatures-L7" class="blob-num js-line-number" data-line-number="7"></td>
+        <td id="file-checklistentryfeatures-LC7" class="blob-code blob-code-inner js-file-line"> check((JobPath as String).equals((SysName as String).concat('/').concat(JobName as String)));</td>
+      </tr>
+      <tr>
+        <td id="file-checklistentryfeatures-L8" class="blob-num js-line-number" data-line-number="8"></td>
+        <td id="file-checklistentryfeatures-LC8" class="blob-code blob-code-inner js-file-line">}</td>
+      </tr>
+      <tr>
+        <td id="file-checklistentryfeatures-L9" class="blob-num js-line-number" data-line-number="9"></td>
+        <td id="file-checklistentryfeatures-LC9" class="blob-code blob-code-inner js-file-line">
+</td>
+      </tr>
+      <tr>
+        <td id="file-checklistentryfeatures-L10" class="blob-num js-line-number" data-line-number="10"></td>
+        <td id="file-checklistentryfeatures-LC10" class="blob-code blob-code-inner js-file-line">@QueryBasedFeature(feature = "task")</td>
+      </tr>
+      <tr>
+        <td id="file-checklistentryfeatures-L11" class="blob-num js-line-number" data-line-number="11"></td>
+        <td id="file-checklistentryfeatures-LC11" class="blob-code blob-code-inner js-file-line">pattern ChecklistEntryTaskCorrespondence(CLE : ChecklistEntry, Task : Task) = {</td>
+      </tr>
+      <tr>
+        <td id="file-checklistentryfeatures-L12" class="blob-num js-line-number" data-line-number="12"></td>
+        <td id="file-checklistentryfeatures-LC12" class="blob-code blob-code-inner js-file-line"> Task.id(Task, TaskId);</td>
+      </tr>
+      <tr>
+        <td id="file-checklistentryfeatures-L13" class="blob-num js-line-number" data-line-number="13"></td>
+        <td id="file-checklistentryfeatures-LC13" class="blob-code blob-code-inner js-file-line"> ChecklistEntry.taskId(CLE,TaskId);</td>
+      </tr>
+      <tr>
+        <td id="file-checklistentryfeatures-L14" class="blob-num js-line-number" data-line-number="14"></td>
+        <td id="file-checklistentryfeatures-LC14" class="blob-code blob-code-inner js-file-line">}</td>
+      </tr>
+</tbody></table>
 
 ###Loading models including query-based soft links
 
@@ -82,6 +253,44 @@ The **operation** metamodel defines checklists which are connected to processes 
 
 Since the soft-links are computed from attributes that use simple data type values, it is best to have integrated validation that can indicate broken links or links that violate some requirements. For example, the checklist entry refers to a task that is not part of the process that the checklist refers to:
 
+<table class="highlight tab-size js-file-line-container" data-tab-size="8">
+      <tbody><tr>
+        <td id="file-incorrectentryinchecklist-L1" class="blob-num js-line-number" data-line-number="1"></td>
+        <td id="file-incorrectentryinchecklist-LC1" class="blob-code blob-code-inner js-file-line">@Constraint(location = "ChecklistEntry",</td>
+      </tr>
+      <tr>
+        <td id="file-incorrectentryinchecklist-L2" class="blob-num js-line-number" data-line-number="2"></td>
+        <td id="file-incorrectentryinchecklist-LC2" class="blob-code blob-code-inner js-file-line"> message = "Entry $ChecklistEntry.name$ corresponds to Task $Task.name$ outside of process $Process.name$ defined for the checklist!",</td>
+      </tr>
+      <tr>
+        <td id="file-incorrectentryinchecklist-L3" class="blob-num js-line-number" data-line-number="3"></td>
+        <td id="file-incorrectentryinchecklist-LC3" class="blob-code blob-code-inner js-file-line"> severity = "error")</td>
+      </tr>
+      <tr>
+        <td id="file-incorrectentryinchecklist-L4" class="blob-num js-line-number" data-line-number="4"></td>
+        <td id="file-incorrectentryinchecklist-LC4" class="blob-code blob-code-inner js-file-line">pattern IncorrectEntryInChecklist(ChecklistEntry,Task,Process) = {</td>
+      </tr>
+      <tr>
+        <td id="file-incorrectentryinchecklist-L5" class="blob-num js-line-number" data-line-number="5"></td>
+        <td id="file-incorrectentryinchecklist-LC5" class="blob-code blob-code-inner js-file-line"> Checklist.entries(Checklist,ChecklistEntry);</td>
+      </tr>
+      <tr>
+        <td id="file-incorrectentryinchecklist-L6" class="blob-num js-line-number" data-line-number="6"></td>
+        <td id="file-incorrectentryinchecklist-LC6" class="blob-code blob-code-inner js-file-line"> find ChecklistProcessCorrespondence(Checklist,Process);</td>
+      </tr>
+      <tr>
+        <td id="file-incorrectentryinchecklist-L7" class="blob-num js-line-number" data-line-number="7"></td>
+        <td id="file-incorrectentryinchecklist-LC7" class="blob-code blob-code-inner js-file-line"> find ChecklistEntryTaskCorrespondence(ChecklistEntry,Task);</td>
+      </tr>
+      <tr>
+        <td id="file-incorrectentryinchecklist-L8" class="blob-num js-line-number" data-line-number="8"></td>
+        <td id="file-incorrectentryinchecklist-LC8" class="blob-code blob-code-inner js-file-line"> neg find TaskInProcess(Task,Process);</td>
+      </tr>
+      <tr>
+        <td id="file-incorrectentryinchecklist-L9" class="blob-num js-line-number" data-line-number="9"></td>
+        <td id="file-incorrectentryinchecklist-LC9" class="blob-code blob-code-inner js-file-line">}</td>
+      </tr>
+</tbody></table>
 
 Simply by adding the @Constraint annotation, the relevant source code is automatically generated. You can initialize the validation in the local menu of the "Sample Reflective Ecore Model Editor" (-> EMF-IncQuery -> Initialize EMF-IncQuery validators)
 
