@@ -53,7 +53,7 @@ The **operation** metamodel defines checklists which are connected to processes 
 
 
 
-Loading models including query-based soft links
+###Loading models including query-based soft links
 
 1. Make sure to start a runtime Eclipse with each project included (derivedModels, derivedModels.edit, derivedModels.editor, derivedTest, derivedTest.validation).
 
@@ -97,25 +97,25 @@ To support soft links captured as derived features, the outputs of the EMF-IncQu
 
 The application accesses both the model and the query results through the standard EMF model access layer -- hence, no modification of application source code is necessary. In the background, our novel soft link handlers are attached to the EMF model plugin that integrate the generated query components (pattern matchers).
  
-When an EMF application intends to read a soft link (B1), the current value is provided by the corresponding handler (B2) by simply retrieving the value from the cache of the related query. When the application modifies the EMF model (A1), this change is propagated to the generated query components of \incquery{} along notifications (A2), which may update the delta monitors of the handlers (A3). Changes of soft links and derived features may in turn trigger further changes in the results sets of other derived features (A4).
+When an EMF application intends to read a soft link (**B1**), the current value is provided by the corresponding handler (**B2**) by simply retrieving the value from the cache of the related query. When the application modifies the EMF model (**A1**), this change is propagated to the generated query components of \incquery{} along notifications (**A2**), which may update the delta monitors of the handlers (**A3**). Changes of soft links and derived features may in turn trigger further changes in the results sets of other derived features (**A4**).
 
 
 ####Definition of soft links in the metamodel
 
 First, the soft-links are defined in the metamodels using features with the following configuration:
-derived = true (to indicate that the value of the feature is computed from the model)
-changeable = false (to remove setter methods)
-transient = true (to avoid persisting the value into file)
-volatile = true (to remove the field declaration in the object)
-Next, the model code is generated and you can start preparing the query to back the derived feature. For defining derived features using queries, see our derived features example.
+* derived = true (to indicate that the value of the feature is computed from the model)
+* changeable = false (to remove setter methods)
+* transient = true (to avoid persisting the value into file)
+* volatile = true (to remove the field declaration in the object)
+
+Next, the model code is generated and you can start preparing the query to back the derived feature. For defining derived features using queries, see our [derived features example](https://github.com/FTSRG/publication-pages/wiki/Using-queries-for-derived-features-(ECMFA12)).
 
 
 ####Generating the code
 
-1. Check out the derivedModels, derivedModels.edit, derivedModels.editor, derivedTest, derivedTest.validation projects from Git into an Eclipse with EMF-IncQuery installed.
+1. Check out the **derivedModels, derivedModels.edit, derivedModels.editor, derivedTest, derivedTest.validation** projects from Git into an Eclipse with EMF-IncQuery installed.
 2. If the src-gen folder in the derivedTest  project is empty, invoke the code generation of EMF-IncQuery by selecting Project -> Clean from the menu.
 3. The glue code for initializing matchers and retrieving values from the handlers are automatically generated based on the @DerivedFeature annotations, as described in the linked example.
 
 **Attachment:** 
-Source code of the example
-
+[Source code of the example](https://github.com/FTSRG/publication-pages/wiki/Query/query-driven_soft_interconnections_0.zip)
