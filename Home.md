@@ -26,7 +26,7 @@
 
 [A Demonstration of the EMF-IncQuery Development Environment](https://github.com/FTSRG/publication-pages/wiki/A-Demonstration-of-the-EMF-IncQuery-Development-Environment)
 
-Query-driven soft interconnection of EMF models (MODELS12)
+[Query-driven soft interconnection of EMF models (MODELS12)](https://github.com/FTSRG/publication-pages/wiki/Query-driven-soft-interconnection-of-EMF-models-(MODELS12))
 
 #### Train Benchmark
 
