@@ -108,7 +108,7 @@ First, the soft-links are defined in the metamodels using features with the foll
 * transient = true (to avoid persisting the value into file)
 * volatile = true (to remove the field declaration in the object)
 
-Next, the model code is generated and you can start preparing the query to back the derived feature. For defining derived features using queries, see our [derived features example](https://github.com/FTSRG/publication-pages/wiki/Using-queries-for-derived-features-(ECMFA12)).
+Next, the model code is generated and you can start preparing the query to back the derived feature. For defining derived features using queries, see our [[derived features example|Using-queries-for-derived-features-(ECMFA12)]].
 
 
 ####Generating the code
