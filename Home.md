@@ -30,6 +30,8 @@
 
 [Using queries for derived features (ECMFA12)](https://github.com/FTSRG/publication-pages/wiki/Using-queries-for-derived-features-(ECMFA12))
 
+ASE 2011 : Incremental Evaluation of Model Queries over EMF Models: a Tutorial on EMF-IncQuery
+
 #### Train Benchmark
 
 [[Benchmarking query technologies in EMF based model-validation scenarios]]
