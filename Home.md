@@ -26,7 +26,11 @@
 
 [A Demonstration of the EMF-IncQuery Development Environment](https://github.com/FTSRG/publication-pages/wiki/A-Demonstration-of-the-EMF-IncQuery-Development-Environment)
 
-Query-driven soft interconnection of EMF models (MODELS12)
+[Query-driven soft interconnection of EMF models (MODELS12)](https://github.com/FTSRG/publication-pages/wiki/Query-driven-soft-interconnection-of-EMF-models-(MODELS12))
+
+[Using queries for derived features (ECMFA12)](https://github.com/FTSRG/publication-pages/wiki/Using-queries-for-derived-features-(ECMFA12))
+
+ASE 2011 : Incremental Evaluation of Model Queries over EMF Models: a Tutorial on EMF-IncQuery
 
 #### Train Benchmark
 

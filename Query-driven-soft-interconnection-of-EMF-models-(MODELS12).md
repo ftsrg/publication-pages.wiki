@@ -32,26 +32,70 @@ The **system** metamodel represents a set of jobs and data objects which are rel
 
 The **operation** metamodel defines checklists which are connected to processes and contain menu and entry elements. Entries refer to tasks in the process of the checklist and jobs in the system model, while they also contain some runtime information as well. The runtime information is also referenced from the job connected to the entry.
 
+![](https://github.com/FTSRG/publication-pages/wiki/Query/integration.png)
 
 ####Soft links between the models
 
 * System model
   * Job.**tasks** (refers to the Task in a Process model with the id included in the stored **taskIds**) and **info** (refers to an info that is contained by a checklist entry that refers this Job). Note that the definition of the Job.**info** soft link uses an other soft link (Data.**jobs**).
 
+```
+@QueryBasedFeature(feature = "tasks")
+pattern JobTaskCorrespondence(Job : Job, Task : Task) = {
+ Job.taskIds(Job,TaskId);
+ Task.id(Task,TaskId);
+}
 
-
+@QueryBasedFeature(feature = "info")
+pattern JobInfoCorrespondence(Job : Job, Info : RuntimeInformation) = {
+ ChecklistEntry.info(CLE, Info);
+ ChecklistEntry.jobs(CLE, Job);
+}
+```
 * Data.writingTask and readingTask (both refer to Tasks in a Process model with the ids included in the stored taskIds)
 
+```
+@QueryBasedFeature(feature = "readingTask")
+pattern DataTaskReadCorrespondence(Data : Data, Task : Task) = {
+ Data.readingTaskIds(Data,TaskId);
+ Task.id(Task,TaskId);
+}
 
-
+@QueryBasedFeature(feature = "writingTask")
+pattern DataTaskWriteCorrespondence(Data : Data ,Task : Task) = {
+ Data.writingTaskIds(Data,TaskId);
+ Task.id(Task,TaskId);
+}
+```
 * Operation model
   * Checklist.process (refers to a process with the id stored in processId)
 
-
+```
+@QueryBasedFeature(feature = "process")
+pattern ChecklistProcessCorrespondence(Checklist : Checklist, Process : Process) = {
+	Process.id(Process,ProcessId);
+	Checklist.processId(Checklist,ProcessId);
+}
+```
 
 * ChecklistEntry.task (refers to the Task in a Process model with the id included in the stored taskId) and jobs (since the elements in the System model do not have unique identifiers, the name of the Job and the name of the System that contains it are used as a path)
 
+```
+@QueryBasedFeature(feature = "jobs")
+pattern ChecklistEntryJobCorrespondence(CLE : ChecklistEntry, Job : Job) = {
+ Job.name(Job,JobName);
+ System.name(System,SysName);
+ Job.runsOn(Job,System);
+ ChecklistEntry.jobPaths(CLE,JobPath);
+ check((JobPath as String).equals((SysName as String).concat('/').concat(JobName as String)));
+}
 
+@QueryBasedFeature(feature = "task")
+pattern ChecklistEntryTaskCorrespondence(CLE : ChecklistEntry, Task : Task) = {
+ Task.id(Task, TaskId);
+ ChecklistEntry.taskId(CLE,TaskId);
+}
+```
 
 ###Loading models including query-based soft links
 
@@ -59,20 +103,20 @@ The **operation** metamodel defines checklists which are connected to processes 
 
   a. Alternatively, you can install these plugins into the host Eclipse using "Export -> Deployable plugins and fragments -> Install into host".
 
-
+![](https://github.com/FTSRG/publication-pages/wiki/Query/plugins-installed.png)
 
 1. Check out the derivedModels.example project from https://github.com/ujhelyiz/EMF-IncQuery-Examples/tree/master/query-driven-soft-interconnections into the workspace. The project contians 4 separate EMF models, which have no direct references to each other. This can be checked by opening one in it's own generated editor, or in the "Sample Reflective Ecore Model Editor". Referenced resources are loaded lazily, so you have to select each element to ensure that no other models are loaded (the models contain less than 10 elements each).
 2. First, open Simple.system in the "Sample Reflective Ecore Model Editor", navigate to the Job1 or Data elements. Note that the various task ids fields are set, but the tasks fields are not. These derived features will only have a value when the tasks they refer to are loaded.
 
-
+![](https://github.com/FTSRG/publication-pages/wiki/Query/first-model.png)
 
 3. Next, use the "Load resource" menu, "Browse workspace", and select Simple.process, then press "OK" twice to load the EMF model into the editor. This model contains the tasks corresponding to the ids used by the soft links.
 
-
+![](https://github.com/FTSRG/publication-pages/wiki/Query/second-model.png)
 
 4. Similarly, if you load the Simple.operation resource, the Job1.info field will be set, since the loaded operation model contains an entry that references Job1 using the name of the System that contains it and the name of Job1 as a path.
 
-
+![](https://github.com/FTSRG/publication-pages/wiki/Query/third-model.png)
 
 5. Note, that you can move the files anywhere in the workspace (even in the file system), it won't break the soft links, since they are backed by queries that are evaluated on the loaded models and use information that doesn't depend on the location of the file. Similarly, you can also rename the files without affecting the soft links.
 
@@ -81,9 +125,21 @@ The **operation** metamodel defines checklists which are connected to processes 
 
 Since the soft-links are computed from attributes that use simple data type values, it is best to have integrated validation that can indicate broken links or links that violate some requirements. For example, the checklist entry refers to a task that is not part of the process that the checklist refers to:
 
+```
+@Constraint(location = "ChecklistEntry",
+ message = "Entry $ChecklistEntry.name$ corresponds to Task $Task.name$ outside of process $Process.name$ defined for the checklist!",
+ severity = "error")
+pattern IncorrectEntryInChecklist(ChecklistEntry,Task,Process) = {
+ Checklist.entries(Checklist,ChecklistEntry);
+ find ChecklistProcessCorrespondence(Checklist,Process);
+ find ChecklistEntryTaskCorrespondence(ChecklistEntry,Task);
+ neg find TaskInProcess(Task,Process);
+}
+```
 
 Simply by adding the @Constraint annotation, the relevant source code is automatically generated. You can initialize the validation in the local menu of the "Sample Reflective Ecore Model Editor" (-> EMF-IncQuery -> Initialize EMF-IncQuery validators)
 
+![](https://github.com/FTSRG/publication-pages/wiki/Query/validation.png)
 
 Check out our example for more details on the validation framework.
 
@@ -93,7 +149,7 @@ Check out our example for more details on the validation framework.
 
 To support soft links captured as derived features, the outputs of the EMF-IncQuery engine need to be integrated into the EMF model access layer at two points: (1) query results are provided in the getter functions of derived features, and (2) query result deltas are processed to generate EMF Notification objects that are passed through the standard EMF API so that application code can process them transparently.
 
-
+![](https://github.com/FTSRG/publication-pages/wiki/Query/derived_approach.png)
 
 The application accesses both the model and the query results through the standard EMF model access layer -- hence, no modification of application source code is necessary. In the background, our novel soft link handlers are attached to the EMF model plugin that integrate the generated query components (pattern matchers).
  
