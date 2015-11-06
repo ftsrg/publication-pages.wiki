@@ -28,7 +28,7 @@
 
 [Query-driven soft interconnection of EMF models (MODELS12)](https://github.com/FTSRG/publication-pages/wiki/Query-driven-soft-interconnection-of-EMF-models-(MODELS12))
 
-Using queries for derived features (ECMFA12)
+[Using queries for derived features (ECMFA12)](https://github.com/FTSRG/publication-pages/wiki/Using-queries-for-derived-features-(ECMFA12))
 
 #### Train Benchmark
 
