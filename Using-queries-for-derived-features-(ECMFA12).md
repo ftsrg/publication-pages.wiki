@@ -2,21 +2,25 @@
 
 
 We demonstrate how our high performance queries can be easily integrated with other EMF tools using an entirely new case study in which EMF-IncQuery is deeply integrated into the EMF modeling infrastructure to facilitate the incremental evaluation of derived EAttributes and EReferences.
-Obtaining the example
 
-Install EMF-IncQuery as described here.
-Get the school-derived, school-derived.edit, school-derived.editor, school-derived-base projects from https://github.com/ujhelyiz/EMF-IncQuery-Examples/tree/master/derived-features-by-queries
-Demonstration
 
-Open Perspective -> Plug-in Development
-Right click / Run As on school-derived-base/School-Derived.launch, select first option (School-Derived)
-In the runtime Eclipse, get school.derived.example from git (same repository and directory)
-Double-click on file My.school to open editor
-Right-click on the School element and select EMF-IncQuery-> Initialize EMF-IncQuery validators action
-Switch to Problems view
-Modify the model using the tree editor to see incremental update in markers
-Add new teachers to school (affects numberOfTeachers)
-Add new year and set startingDate higher than any existing year, also add classes to that year to see changes in the problems view (affects lastYear)
+###Obtaining the example
+
+1. Install EMF-IncQuery as described here.
+2. Get the school-derived, **school-derived.edit, school-derived.editor, school-derived-base** projects from https://github.com/ujhelyiz/EMF-IncQuery-Examples/tree/master/derived-features-by-queries
+
+
+###Demonstration
+
+1. Open Perspective -> Plug-in Development
+  a. Right click / Run As on school-derived-base/School-Derived.launch, select first option (School-Derived)
+2. In the runtime Eclipse, get school.derived.example from git (same repository and directory)
+3. Double-click on file My.school to open editor
+  a. Right-click on the School element and select EMF-IncQuery-> Initialize EMF-IncQuery validators action
+  b. Switch to Problems view
+  c. Modify the model using the tree editor to see incremental update in markers
+    1. Add new teachers to school (affects numberOfTeachers)
+    2. Add new year and set startingDate higher than any existing year, also add classes to that year to see  changes in the problems view (affects lastYear)
 Modify existing year, either set current last year startingDate lower or increase startingDate on another year (affects lastYear)
 Add courses and set teachers for them, or modify teachers for existing courses (affects teachersWithMostCourses)
 Development
