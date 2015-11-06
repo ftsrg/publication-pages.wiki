@@ -46,7 +46,7 @@ The tutorial will build on a basic understanding of EMF and graph patterns to ex
 * Sample EMF-IncQuery project and additional model transformation code:
   *zipped: [home.mit.bme.hu/~ahorvath/ASEDemo/ase-incquery-project.zip](https://github.com/FTSRG/publication-pages/wiki/ASE/ase-incquery-project.zip)
 * Sample Papyrus UML models:
-  *zipped: [home.mit.bme.hu/~ahorvath/ASEDemo/ase-umlsamples-project.zip](https://github.com/FTSRG/publication-pages/wiki/ASE/ase-umlsamples-project.zip)
+  * zipped: [home.mit.bme.hu/~ahorvath/ASEDemo/ase-umlsamples-project.zip](https://github.com/FTSRG/publication-pages/wiki/ASE/ase-umlsamples-project.zip)
  
 This work was partially supported by the SecureChange (ICT-FET-231101) European Research Project.
 
