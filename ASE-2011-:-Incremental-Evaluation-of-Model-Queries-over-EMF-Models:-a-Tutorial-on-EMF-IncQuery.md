@@ -5,7 +5,7 @@ This tutorial builds on the previous one at ECMFA 2011, and presents the most up
 Basic information
 
 * **Title**: Incremental Evaluation of Model Queries over EMF Models: a Tutorial on EMF-IncQuery
-* **Located at**: ASE 2011, 26th IEEE/ACM International Conference On Automated Software Engineering, **Tutorials Track Schedule**: November 8, 2011 (Half Day)
+* **Located at**: ASE 2011, 26th [IEEE/ACM International Conference On Automated Software Engineering](http://www.continuinged.ku.edu/programs/ase/tutorials.php), **Tutorials Track Schedule**: November 8, 2011 (Half Day)
 * **Presenters**: Ákos Horváth and Dániel Varró
 * **Previous version**: A previous version of this tutorial has been presented at the Seventh European Conference on Modelling Foundations and Applications in Birmingham, June 6 2011. The current tutorial extends the original by providing an extended case study example and we also include new material on benchmark comparisons with many other tools and technologies.
 * **Pre-requisites and equipment**: Overhead projector only. The audience may follow the live demo by downloading pre-configured Eclipse configurations from the project website.
