@@ -37,6 +37,29 @@ Well-behaving features can be registered through an extension point (org.eclipse
 
 Example:
 
+```
+<extension
+         id="school.incquery.school.incquery.wellbehavedContribution"
+         name=""
+         point="org.eclipse.viatra2.emf.incquery.base.wellbehaving.derived.features">
+      <wellbehaving-derived-feature
+            classifier-name="School"
+            feature-name="numberOfTeachers"
+            package-nsUri="http:///school.ecore">
+      </wellbehaving-derived-feature>
+      <wellbehaving-derived-feature
+            classifier-name="School"
+            feature-name="teachersWithMostCourses"
+            package-nsUri="http:///school.ecore">
+      </wellbehaving-derived-feature>
+      <wellbehaving-derived-feature
+            classifier-name="School"
+            feature-name="lastYear"
+            package-nsUri="http:///school.ecore">
+      </wellbehaving-derived-feature>
+   </extension>
+```
+
 #####Implementing well-behaving features in Java
 
 Existing applications that already make use of derived features most likely has some kind of implementation. In EMF applications, the value of a derived features is usually calculated from the value of local features of the given classifier or features of classifiers accessible through navigation from the classifier. Therefore, it is possible to define (during design) the set of dependant features that the value of a given derived feature depends on. These features are either non-derived features (and well-behaving by definition) or well-behaving by implementation, thus they will send notifications about changes.
