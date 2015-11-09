@@ -1,4 +1,4 @@
-######_Tags:EMF-IncQuery publication_
+######_Tags: EMF-IncQuery publication_
 
 This tutorial builds on the previous one at ECMFA 2011, and presents the most up-to-date version of IncQuery, with detailed usage instructions and a case study.
 
@@ -24,7 +24,7 @@ matching for improved performance. In case of incremental pattern matching, matc
 In this tutorial, we give an overview of the EMF-IncQuery system, demonstrating how the technology can be applied, and discuss gains and trade-offs. We will show how cheap pattern matching can have significant performance advantages in a number of scenarios, such as model validation (model editors can continuously evaluate complex well-formedness constraints and give efficient, immediate feedback), model transformation (determining the applicability of declarative transformation rules), and simulation of dynamic domain-specific models (identifying the possible model evolutions). These will be illustrated using a case study of on-the-fly well-formedness constraint evaluation in UML models.
 
 
-###Target audience
+####Target audience
 
 Our target audience includes experts already working with EMF-based query or model transformation technologies like MF Query or ATL and programmers/educators who wish to learn about a new EMF-based query technology. Practicioners from the following areas may find the tutorial especially interesting:
 * transformation developers, as we show how EMF-IncQuery may be used to significantly ease the development of high-performance transformations that need to process large models quickly;
@@ -37,6 +37,7 @@ The tutorial will build on a basic understanding of EMF and graph patterns to ex
 ###Presenters
 
 **Ákos Horváth** is a PhD candidate at the Budapest University of Technology and Economics. His main research interest is model-driven systems engineering with a special focus on design space exploration and scaleable model transformations. He is a major contributor to the VIATRA2 model transformation framework and participated in the SENSORIa and DIANA European Union research projects.
+
 **Dániel Varró** is an associate professor at the Budapest University of Technology and Economics. His main research interest is model-driven systems and services engineering with special focus on model transformations. He regularly serves in the programme committee of various international conferences in the field. He is the founder of the VIATRA2 model transformation framework, and the principal investigator at his university of the SENSORIA, DIANA and SecureChange European Projects. Previously, he was a visiting researcher at SRI International, at the University of Paderborn and TU Berlin. He is a three time recipient of the IBM Faculty Award.
 
 
@@ -44,9 +45,9 @@ The tutorial will build on a basic understanding of EMF and graph patterns to ex
 
 * pdate site: http://viatra.inf.mit.bme.hu/update/ecmfa11/
 * Sample EMF-IncQuery project and additional model transformation code:
-  *zipped: home.mit.bme.hu/~ahorvath/ASEDemo/ase-incquery-project.zip
+  * zipped: [ase-incquery-project.zip](https://github.com/FTSRG/publication-pages/wiki/ASE/ase-incquery-project.zip)
 * Sample Papyrus UML models:
-  *zipped: home.mit.bme.hu/~ahorvath/ASEDemo/ase-umlsamples-project.zip
+  * zipped: [ase-umlsamples-project.zip](https://github.com/FTSRG/publication-pages/wiki/ASE/ase-umlsamples-project.zip)
  
 This work was partially supported by the SecureChange (ICT-FET-231101) European Research Project.
 
