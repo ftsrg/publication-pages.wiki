@@ -16,7 +16,7 @@ Basic information
 ###Video
 
 https://www.youtube.com/watch?v=3FgBYDoXPUU
-
+[![Alt text for your video](http://img.youtube.com/vi/3FgBYDoXPUU/0.jpg)](http://www.youtube.com/watch?v=3FgBYDoXPUU)
 
 ###Goals and target audience
 
