@@ -37,6 +37,7 @@ The tutorial will build on a basic understanding of EMF and graph patterns to ex
 ###Presenters
 
 **Ákos Horváth** is a PhD candidate at the Budapest University of Technology and Economics. His main research interest is model-driven systems engineering with a special focus on design space exploration and scaleable model transformations. He is a major contributor to the VIATRA2 model transformation framework and participated in the SENSORIa and DIANA European Union research projects.
+
 **Dániel Varró** is an associate professor at the Budapest University of Technology and Economics. His main research interest is model-driven systems and services engineering with special focus on model transformations. He regularly serves in the programme committee of various international conferences in the field. He is the founder of the VIATRA2 model transformation framework, and the principal investigator at his university of the SENSORIA, DIANA and SecureChange European Projects. Previously, he was a visiting researcher at SRI International, at the University of Paderborn and TU Berlin. He is a three time recipient of the IBM Faculty Award.
 
 
