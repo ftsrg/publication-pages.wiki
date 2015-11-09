@@ -1,4 +1,4 @@
-######_Tags:EMF-IncQuery publication_
+######_Tags: EMF-IncQuery publication_
 
 This tutorial builds on the previous one at ECMFA 2011, and presents the most up-to-date version of IncQuery, with detailed usage instructions and a case study.
 
