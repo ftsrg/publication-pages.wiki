@@ -32,7 +32,7 @@
 
 [ASE 2011 : Incremental Evaluation of Model Queries over EMF Models: a Tutorial on EMF-IncQuery] (https://github.com/FTSRG/publication-pages/wiki/ASE-2011--Incremental-Evaluation-of-Model-Queries-over-EMF-Models,-a-Tutorial-on-EMF-IncQuery)
 
-ECMFA2011: Incremental Evaluation of Model Queries over EMF Models: a Tutorial on EMF-IncQuery
+[ECMFA2011: Incremental Evaluation of Model Queries over EMF Models: a Tutorial on EMF-IncQuery] (https://github.com/FTSRG/publication-pages/wiki/ECMFA2011--Incremental-Evaluation-of-Model-Queries-over-EMF-Models,-a-Tutorial-on-EMF-IncQuery)
 
 #### Train Benchmark
 
