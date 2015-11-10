@@ -5,7 +5,7 @@ This tutorial builds on the previous one at MODELS 2010, and presents the most u
 Basic information
 
 * **Title**: Incremental Evaluation of Model Queries over EMF Models: a Tutorial on EMF-IncQuery
-* **Located at**: ECMFA 2011, Seventh European Conference on Modelling Foundations and Applications, Tutorials Track
+* **Located at**: [ECMFA 2011, Seventh European Conference on Modelling Foundations and Applications, Tutorials Track](http://www.ecmfa-2011.org/)
 * **Schedule**: June 6, 2011 (Half Day)
 * **Presenters**: István Ráth and Dániel Varró
 * **Previous version**: A previous version of this tutorial has been presented at the ACM/IEEE 13th International Conference on Model Driven Engineering Languages and Systems (MODELS) in Oslo, October 5 2010. The current tutorial extends the original by providing an extended case study example and we also include new material on benchmark comparisons with many other tools and technologies.
@@ -25,7 +25,7 @@ domain specific behaviour simulation. Pattern matching is a search for model ele
 
 Two major issues arise in pattern matching: (i) it can have significant impact on runtime performance and scalability; and (ii) it is often tedious and time consuming to (efficiently) implement manually on a case-by-case basis. The latter is typically addressed by a declarative query language (e.g., EMF Query, OCL) processed by a general-purpose pattern matching engine.
 
-The current tutorial introduces a declarative model query framework over EMF called EMF-IncQuery, using the graph pattern formalism (from the theory of graph transformations) as its query language and relying on incremental pattern
+The current tutorial introduces a declarative model query framework over EMF called [EMF-IncQuery](http://viatra.inf.mit.bme.hu/incquery), using the graph pattern formalism (from the theory of graph transformations) as its query language and relying on incremental pattern
 matching for improved performance. In case of incremental pattern matching, matches of a pattern are explicitly stored and incrementally maintained upon model manipulation. In many scenarios this technique provides significant speed-up at the cost of increased memory consumption.
 
 In this tutorial, we give an overview of the EMF-IncQuery system, demonstrating how the technology can be applied, and discuss gains and trade-offs. We will show how cheap pattern matching can have significant performance advantages in a number of scenarios, such as model validation (model editors can continuously evaluate complex well-formedness constraints and give efficient, immediate feedback), model transformation (determining the applicability of declarative transformation rules), and simulation of dynamic domain-specific models (identifying the possible model evolutions). These will be illustrated using a case study of on-the-fly well-formedness constraint evaluation in UML models.
