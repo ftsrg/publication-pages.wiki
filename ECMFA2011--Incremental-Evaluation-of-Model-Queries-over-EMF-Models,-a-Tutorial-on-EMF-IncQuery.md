@@ -49,11 +49,11 @@ The tutorial will build on a basic understanding of EMF and graph patterns to ex
 
 ###Files
 
-Slides: http://mit.bme.hu/~rath/ppt/EMF-IncQuery_Tutorial_ECMFA11_Rath.pdf
-Update site: http://viatra.inf.mit.bme.hu/update/ecmfa11/
-Sample EMF-IncQuery project and additional model transformation code:
-zipped: http://viatra.inf.mit.bme.hu/downloads/demo/ecmfa11/ecmfa-incquery-project.zip
-Sample Papyrus UML models:
-zipped: http://viatra.inf.mit.bme.hu/downloads/demo/ecmfa11/ecmfa-umlsamples-project.zip
+* Slides: http://mit.bme.hu/~rath/ppt/EMF-IncQuery_Tutorial_ECMFA11_Rath.pdf
+* Update site: http://viatra.inf.mit.bme.hu/update/ecmfa11/
+* Sample EMF-IncQuery project and additional model transformation code:
+  * zipped: http://viatra.inf.mit.bme.hu/downloads/demo/ecmfa11/ecmfa-incquery-project.zip
+* Sample Papyrus UML models:
+  * zipped: http://viatra.inf.mit.bme.hu/downloads/demo/ecmfa11/ecmfa-umlsamples-project.zip
  
 This work was partially supported by the SecureChange (ICT-FET-231101) European Research Project.
