@@ -56,12 +56,12 @@ In AUTOSAR, ECU (Electronic Control Unit) instances can communicate with each ot
 
 ###Measurements
 
-###Generating
+####Generating
 
 For a benchmarking evaluation, we designed a randomized model generator to create sample models of increasing size. For the three constraint cases, we used two different model families: (A) for ISignal and SSG and (B) for Channel. Both families contain an approximately equal number of valid and invalid model elements. The size of the sample model families ranges from a few thousand elements up to 600.000 (A) and 1.500.000 (B).
 
 
-###SSG and ISignal - Model Family A
+####SSG and ISignal - Model Family A
 
 As a first step, the model generator creates an ARPackage element which contains all the generated models. Next, a constant number of SignalIpdus are created, with each containing a fixed number of blocks. These blocks, in turn, may contain four combinations of elements (the generator picks all combination types with equal probability):
 * In the first case, an ISignalToIPduMapping, which correctly refers an ISignal. This ISignal instance may, in approximately half of the overall cases, not contain a SystemSignal, which constitutes a match where the CC_ISignal constraint is violated, however the CC_SSGMapping_1 constraint still holds. In the other half of the cases, this ISignal does have a SystemSignal, so it will correctly match against both the CC_ISignal and CC_SSGMapping_1 patterns.
@@ -71,12 +71,12 @@ The last two cases correspond to violated constraint matches.
 * The third block type corresponds to the case where a ISignalToIPduMapping is created along with a SystemSignal and a SystemSignalGroup, but only the SystemSignal is connected to the mapping through an ISignal.
 The third block type corresponds to the case where a ISignalToIPduMapping is created along with a SystemSignal and a SystemSignalGroup, but only the SystemSignalGroup is connected to the mapping through an ISignal.
 
-###Channel consistency checking - Model Family B
+####Channel consistency checking - Model Family B
 
 The model generator creates a CommunicationCluster instance, containing a fixed number of PhysicalChannels. Each of these refer to a random number of IPduTriggering elements containing a SignalIPdu. In turn, each of the SignalIPdus contain a random number of ISignalToIPduMappings containing an ISignal. Finally, the generator, in approximately half of the cases, creates a valid configuration by instantiating the ISignalTriggering element connecting the Channel and ISignal. In the other half of the cases, this element is omitted to make the Channel invalid in terms of the constraint described in subsec:constraint:Channel.
 
 
-###Model manipulation operations
+####Model manipulation operations
 
 We define the model manipulation sequences as follows:
 * for the ISignal case the manipulator randomly picks 10 ISignal instances, deletes their corresponding systemSignal edge (if present).
