@@ -37,7 +37,7 @@
 Benchmarking query technologies in model-driven scenarios
 
 
-#### Train Benchmark
+#### [Train Benchmark](https://github.com/FTSRG/publication-pages/wiki/Benchmarking-query-technologies-in-model-driven-scenarios)
 
 [[Benchmarking query technologies in EMF based model-validation scenarios]]
 
