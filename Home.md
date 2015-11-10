@@ -34,6 +34,9 @@
 
 [ECMFA2011: Incremental Evaluation of Model Queries over EMF Models: a Tutorial on EMF-IncQuery] (https://github.com/FTSRG/publication-pages/wiki/ECMFA2011--Incremental-Evaluation-of-Model-Queries-over-EMF-Models,-a-Tutorial-on-EMF-IncQuery)
 
+Benchmarking query technologies in model-driven scenarios
+
+
 #### Train Benchmark
 
 [[Benchmarking query technologies in EMF based model-validation scenarios]]
