@@ -22,25 +22,26 @@ This section presents three well-formedness constraints from the AUTOSAR standar
 
 The two metamodel elements for this constraint are SystemSignal and ISignal. A SystemSignal is the smallest unit of data (it is unique per System) and it is characterized by its length (in bits). (Also two optional elements can be specified, Datatypes and DataPrototype constants, but they are not used in this example.) An ISignal must be created for each SystemSignal (these will be the signals of the Interaction Layer). Its graph pattern representation:
 
-
+![](https://github.com/FTSRG/publication-pages/wiki/MODELS2010/Pattern_CC_ISignal.png)
 
 ####Corresponding AUTOSAR metamodel segment
 
 Every object in AUTOSAR is inherited from the common ARObject class. If an element has to be identified, it has to inherit from the Identifiable class, and the shortName attribute has to be set. ARElement is a common base class for stand-alone elements, while specializations of FibexElement represent elementary building blocks within the FIBEX package. Instances of ARPackage class are arranged in a strict containment hierarchy by the subPackage association, and every PackageableElement can be aggregated by one of the ARPackage using the element association.
 
 
+![](https://github.com/FTSRG/publication-pages/wiki/MODELS2010/AR30CompactMetamodel_base.png)
 
 ####Signal group mapping constraint check
 
 To ensure the atomic transfer of a SystemSignalGroup, we must pay attention to pack them properly into SignalIPdus. This means, if we refer to a SignalGroup from a SignalIPdu (with an ISignalToIPduMapping), then every Signal in it should be referenced as well from that IPdu. Note that an ISignalToIPduMapping references ISignals, but as every SystemSignal and SystemSignalGroup must have an ISignal it is not a problem. Its graph pattern representation:
 
-
+![](https://github.com/FTSRG/publication-pages/wiki/MODELS2010/Pattern_CC_SSGMapping_1.png)
 
 ####Corresponding AUTOSAR metamodel segment
 
 A PDU (Protocol data unit) is the smallest information which is delivered through a network layer. It is an abstract element in AUTOSAR, and has multiple different subtypes according to the available network layers. In this case study, we will only examine IPdus (Interaction Layer PDU), and more precisely SignalIPdus. These SignalIPdus used to transfer ISignals. The positions of these ISignals are defined by the ISignalToIPduMappings. The ISignal can be a SystemSignal and a SystemSignalGroup as well. A signal group refers to a set of signals that must always be kept together to ensure the atomic transfer of the information in them.
 
-
+![](https://github.com/FTSRG/publication-pages/wiki/MODELS2010/AR30CompactMetamodel_signal.png)
 
 ####Simple PhysicalChannel consistency check
 
