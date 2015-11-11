@@ -104,9 +104,9 @@ The demo setup (eclipse+workspace) can be downloaded from here: http://static.in
 
 ####Setup
 
-To get the case study running, an Eclipse Galileo(=3.5) instance is needed with the Plug-in Development Environment, EMF and JUnit features installed; the most straightforward way is simply installing the Eclipse Modeling distribution. Additionally, the contents of this drop-in archive has to be extracted into the "dropins" folder of the Eclipse installation, preserving the directory structure (e.g. eclipse/dropins/IncQueryBenchmarkDropins). These drop-ins contain the run-time component of EMF-IncQuery, and a simple EMF representation of a subset of the AUTOSAR metamodel.
+To get the case study running, an Eclipse Galileo(=3.5) instance is needed with the Plug-in Development Environment, EMF and JUnit features installed; the most straightforward way is simply installing the Eclipse Modeling distribution. Additionally, the contents of [this drop-in archive](http://viatra.inf.mit.bme.hu/publications/download/dropin-archive.zip) has to be extracted into the "dropins" folder of the Eclipse installation, preserving the directory structure (e.g. eclipse/dropins/IncQueryBenchmarkDropins). These drop-ins contain the run-time component of EMF-IncQuery, and a simple EMF representation of a subset of the AUTOSAR metamodel.
 
-Finally, after starting Eclipse, the Java source code projects in this project archive should be imported into the Eclipse workspace (File / Import / Existing Projects into Workspace / From archive file). The project hu.optxware.benchmark.queries contains the EMF-specific query descriptions generated from VIATRA2 graph patterns, while the other two projects generate test models and execute the benchmark.
+Finally, after starting Eclipse, the Java source code projects in [this project archive](http://viatra.inf.mit.bme.hu/publications/download/incquery_benchmark.zip) should be imported into the Eclipse workspace (File / Import / Existing Projects into Workspace / From archive file). The project hu.optxware.benchmark.queries contains the EMF-specific query descriptions generated from VIATRA2 graph patterns, while the other two projects generate test models and execute the benchmark.
 
 
 ####Case Study Execution
