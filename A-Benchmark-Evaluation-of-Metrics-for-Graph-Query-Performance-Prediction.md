@@ -479,9 +479,9 @@ To calculate metrics on EMF models, use the [hu.bme.mit.metrics project](https:/
 
 ###Measurement results
 
-The measurements were performed ten times, the raw results can be downloaded here.  The metrics are exported into CSV (calculated automatically by our metrics analyzer) are exported into CSV, and the measured benchmark results into another file. The correlation analysis was performed by this R script, which results were fed into Excel to generate the following spider charts. These diagram show Kendall's tau rank correlation with the measured value (memory, read, check) for a given tool, where the p significance value is less than 0.001.
+The measurements were performed ten times, the raw results can be downloaded [here](http://trainbenchmark.inf.mit.bme.hu/ase13_TB_results/res200_all.ods).  The [metrics are exported into CSV](http://trainbenchmark.inf.mit.bme.hu/ase13_TB_results/res200_met.csv) (calculated automatically by [our metrics analyzer](https://viatra.inf.mit.bme.hu/svn/incquery/trunk/examples/code/trainBenchmark/metrics/hu.bme.mit.metrics/)) are exported into CSV, and the measured benchmark results into another file. The correlation analysis was performed by [this R script](http://trainbenchmark.inf.mit.bme.hu/ase13_TB_results/metrics.R), which results were fed into Excel to generate the following spider charts. These diagram show Kendall's tau rank correlation with the measured value (memory, read, check) for a given tool, where the p significance value is less than 0.001.
 
-For the tabular overview see the following figure (available in greater resolution), where tools are listed in one line, and phases in columns.
+For the tabular overview see the following figure ([available in greater resolution](https://incquery.net/sites/incquery.net/files/attachments/ase13_spider.pdf)), where tools are listed in one line, and phases in columns.
 
 ![](https://github.com/FTSRG/publication-pages/wiki/A-Benchmark/spider6.png)
 
