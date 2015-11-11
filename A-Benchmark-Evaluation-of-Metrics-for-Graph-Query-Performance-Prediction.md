@@ -485,5 +485,6 @@ For the tabular overview see the following figure ([available in greater resolut
 
 ![](https://github.com/FTSRG/publication-pages/wiki/A-Benchmark/spider6.png)
 
-Attachment: 
+**Attachment:**
+ 
 [ase13 Spider Charts](https://github.com/FTSRG/publication-pages/wiki/A-Benchmark/spider6.png)
