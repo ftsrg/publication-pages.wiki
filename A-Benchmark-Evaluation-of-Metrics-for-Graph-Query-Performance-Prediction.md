@@ -4,7 +4,7 @@
 
 More specifically, we experimentally evaluate (existing and novel) query and instance model metrics to highlight which provide sufficient performance estimates for different MDSE scenarios in various model query tools. For that purpose, we also present a comparative benchmark, which is designed to differentiate model representation and graph query evaluation approaches according to their performance when using large models and complex queries.
 
-**Authors**: Benedek Izsó, Zoltán Szatmári, Gábor Bergmann, Ákos Horváth and István Ráth
+**Authors**: [Benedek Izsó](https://www.inf.mit.bme.hu/members/izso), [Zoltán Szatmári](https://www.inf.mit.bme.hu/members/szatmari), [Gábor Bergmann](http://mit.bme.hu/~bergmann/en), [Ákos Horváth](http://mit.bme.hu/~ahorvath) and [István Ráth](https://www.inf.mit.bme.hu/members/rath)
 
 ###Case Study Overview
 
@@ -16,7 +16,7 @@ The benchmark uses a domain-specific model of a railway system that contains mos
 The metamodel is defined as an EMF metamodel:
 
 
-A train route can be defined by a set of sensors between two neighboring signals. The state of a signal can be stop (when it is red), go (when it is green) or failure. Sensors are associated with track elements, which can be a track segment or a switch. The status of a switch can be left, right, straight or failure. A route can have associated switch positions, which describe the required state of a switch belonging to the route. Different route definitions can specify different states for a specific switch.
+A train _route_ can be defined by a set of sensors between two neighboring _signals_. The state of a signal can be stop (when it is red), go (when it is green) or _failure_. Sensors are associated with track _elements_, which can be a track segment or a _switch_. The status of a switch can be _left_, _right_, _straight_ or _failure_. A route can have associated _switch positions_, which describe the required state of a switch belonging to the route. Different route definitions can specify different states for a specific switch.
 
 
 ####Metrics
@@ -26,30 +26,30 @@ The following metrics were defined to characterize queries and models.
 
 ####Model only metrics
 
-countNodes: Number of instance nodes of the graph model.
-countEdges: Number of instance edges of the model.
-countTriples: The sum of countNodes and coundEdges.
-countTypes: Number of object and relation types.
-avgOutDegree: Average outdegree of nodes.
-avgInDegree: Average indegree of nodes.
-maxOutDegree: Maximum outdegree of nodes.
-maxInDegree: Maximum indegree of nodes.
+* countNodes: Number of instance nodes of the graph model.
+* countEdges: Number of instance edges of the model.
+* countTriples: The sum of countNodes and coundEdges.
+* countTypes: Number of object and relation types.
+* avgOutDegree: Average outdegree of nodes.
+* avgInDegree: Average indegree of nodes.
+* maxOutDegree: Maximum outdegree of nodes.
+* maxInDegree: Maximum indegree of nodes.
 
 
 ####Query only metrics
 
-numParameters: Number of query parameters to be returned.
-numVariables: Number of variables in a query.
-numEdgeConstraints: Nunber of relation type constraints.
-numAttrChecks: Number of attribute check expressions.
-nestedNacDepth: The maximum level of nested negations.
+* numParameters: Number of query parameters to be returned.
+* numVariables: Number of variables in a query.
+* numEdgeConstraints: Nunber of relation type constraints.
+* numAttrChecks: Number of attribute check expressions.
+* nestedNacDepth: The maximum level of nested negations.
 
 
 ####Hyprid (model and query) metrics
 
-selectivity: Number of matches divided by the number of model elements.
-absDifficulty: Sum( ln(1+|c|) ), where |c| is the number of ways a c constraint can be satisfied.
-relDifficulty: Sum( ln(1+|c|) )-ln(1+countMatches)
+* selectivity: Number of matches divided by the number of model elements.
+* absDifficulty: Sum( ln(1+|c|) ), where |c| is the number of ways a c constraint can be satisfied.
+* relDifficulty: Sum( ln(1+|c|) )-ln(1+countMatches)
 
 
 ####Query series
