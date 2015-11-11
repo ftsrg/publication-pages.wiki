@@ -99,7 +99,7 @@ The benchmark simulates the typical scenario of model validation. The user is wo
 
  
 The demo setup (eclipse+workspace) can be downloaded from here: http://static.inf.mit.bme.hu/project/incquery/files/models2010-demo/emf-incquery-win32.7z
-Howto on usage
+[Howto](http://viatra.inf.mit.bme.hu/node/7) on usage
 
 
 ####Setup
