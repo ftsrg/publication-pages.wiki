@@ -36,7 +36,7 @@
 
 [Benchmarking query technologies in model-driven scenarios](https://github.com/FTSRG/publication-pages/wiki/Benchmarking-query-technologies-in-model-driven-scenarios)
 
-MODELS2010: Incremental Model Queries over EMF Models
+[MODELS2010: Incremental Model Queries over EMF Models](https://github.com/FTSRG/publication-pages/wiki/MODELS2010-Incremental-Model-Queries-over-EMF-Models)
 
 #### [Train Benchmark](https://github.com/FTSRG/publication-pages/wiki/Benchmarking-query-technologies-in-model-driven-scenarios)
 
