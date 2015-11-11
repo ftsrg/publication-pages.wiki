@@ -224,7 +224,166 @@ For this query, at the lowest level a segment is selected with length less than 
 
 The following table displays characteristics and metrics of generated instance models:
 
-
+<table border="1" cellpadding="1" cellspacing="1" style="width:500px">
+<tbody>
+<tr>
+<td><strong>Model Family</strong></td>
+<td><strong>Model structure</strong></td>
+<td><strong>countNodes</strong></td>
+<td><strong>countEdges</strong></td>
+<td><strong>countTriples</strong></td>
+<td><strong>countTypes</strong></td>
+<td><strong>avgOutDegree</strong></td>
+<td><strong>avgInDegree</strong></td>
+<td><strong>maxOutDegree</strong></td>
+<td><strong>maxInDegree</strong></td>
+</tr>
+<tr>
+<td>A</td>
+<td>Regular</td>
+<td>63289</td>
+<td>1646386</td>
+<td>1811752</td>
+<td>7</td>
+<td>26.01</td>
+<td>26.01</td>
+<td>63288</td>
+<td>44</td>
+</tr>
+<tr>
+<td>A</td>
+<td>Binomial</td>
+<td>63289</td>
+<td>1649179</td>
+<td>1814545</td>
+<td>7</td>
+<td>26.06</td>
+<td>26.06</td>
+<td>63288</td>
+<td>69</td>
+</tr>
+<tr>
+<td>A</td>
+<td>HyperGeo</td>
+<td>63289</td>
+<td>1646386</td>
+<td>1811752</td>
+<td>7</td>
+<td>26.01</td>
+<td>26.01</td>
+<td>63288</td>
+<td>74</td>
+</tr>
+<tr>
+<td>A</td>
+<td>Scalefree</td>
+<td>63289</td>
+<td>1660033</td>
+<td>1825399</td>
+<td>7</td>
+<td>26.23</td>
+<td>26.23</td>
+<td>63288</td>
+<td>10390</td>
+</tr>
+<tr>
+<td>B</td>
+<td>Regular</td>
+<td>3954</td>
+<td>102839</td>
+<td>113170</td>
+<td>7</td>
+<td>26.01</td>
+<td>26.01</td>
+<td>3953</td>
+<td>44</td>
+</tr>
+<tr>
+<td>B</td>
+<td>Binomial</td>
+<td>3954</td>
+<td>102984</td>
+<td>113315</td>
+<td>7</td>
+<td>26.05</td>
+<td>26.05</td>
+<td>3953</td>
+<td>64</td>
+</tr>
+<tr>
+<td>B</td>
+<td>HyperGeo</td>
+<td>3954</td>
+<td>102839</td>
+<td>113170</td>
+<td>7</td>
+<td>26.01</td>
+<td>26.01</td>
+<td>3953</td>
+<td>69</td>
+</tr>
+<tr>
+<td>B</td>
+<td>Scalefree</td>
+<td>3954</td>
+<td>96029</td>
+<td>106360</td>
+<td>7</td>
+<td>24.29</td>
+<td>24.29</td>
+<td>3953</td>
+<td>918</td>
+</tr>
+<tr>
+<td>C</td>
+<td>Regular</td>
+<td>120001</td>
+<td>1040000</td>
+<td>1280001</td>
+<td>7</td>
+<td>8.67</td>
+<td>8.67</td>
+<td>120000</td>
+<td>13</td>
+</tr>
+<tr>
+<td>C</td>
+<td>Binomial</td>
+<td>120001</td>
+<td>1041323</td>
+<td>1281324</td>
+<td>7</td>
+<td>8.68</td>
+<td>8.68</td>
+<td>120000</td>
+<td>30</td>
+</tr>
+<tr>
+<td>C</td>
+<td>HyperGeo</td>
+<td>120001</td>
+<td>1040000</td>
+<td>1280001</td>
+<td>7</td>
+<td>8.67</td>
+<td>8.67</td>
+<td>120000</td>
+<td>29</td>
+</tr>
+<tr>
+<td>C</td>
+<td>Scalefree</td>
+<td>120001</td>
+<td>1012858</td>
+<td>1252859</td>
+<td>7</td>
+<td>8.44</td>
+<td>8.44</td>
+<td>120000</td>
+<td>8929</td>
+</tr>
+</tbody>
+</table>
 ####Model family
 
 For the benchmark three model families (A, B and C) were generated. Models of the A family are large models (containing 1.8M elements), and have relatively large (~26) average outdegree of nodes. The B model family contains smaller models (with 113k elements), but have the same ~26 average outdegree of nodes. For the C family, the average outdegree was lowered (to ~8), but the size of the models are larger, containing 1.2M elements.
@@ -252,6 +411,36 @@ The exact versions of the used software tools and parameters of the measurement 
 
 * Measured tools
 
+<table border="1" cellpadding="1" cellspacing="1" style="width:500px">
+<thead>
+<tr>
+<th scope="col">Tool</th>
+<th scope="col">Model lang.</th>
+<th scope="col">Query lang.</th>
+<th scope="col">Tool version</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="background-color:rgb(255, 255, 255)">Java</td>
+<td style="background-color:rgb(255, 255, 255)">EMF</td>
+<td style="background-color:rgb(255, 255, 255)">Java</td>
+<td style="background-color:rgb(255, 255, 255)">6.0</td>
+</tr>
+<tr>
+<td><a href="http://eclipse.org/incquery">EMF-IncQuery</a></td>
+<td>EMF</td>
+<td>IQPL</td>
+<td>0.7.0</td>
+</tr>
+<tr>
+<td style="background-color:rgb(255, 255, 255)"><a href="http://www.openrdf.org/">Sesame</a></td>
+<td style="background-color:rgb(255, 255, 255)">RDF</td>
+<td style="background-color:rgb(255, 255, 255)">SPARQL</td>
+<td style="background-color:rgb(255, 255, 255)">2.5.0</td>
+</tr>
+</tbody>
+</table>
 
 * Environment
   * Eclipse: Juno
