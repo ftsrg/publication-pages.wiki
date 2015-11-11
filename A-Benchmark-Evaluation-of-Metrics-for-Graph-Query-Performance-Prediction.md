@@ -443,9 +443,9 @@ The exact versions of the used software tools and parameters of the measurement 
 </table>
 
 * Environment
-  * Eclipse: Juno
+  * [Eclipse: Juno](http://www.eclipse.org/)
   * Java version 1.6
-  * Ubuntu precise 64 bit
+  * [Ubuntu](http://www.ubuntu.com/) precise 64 bit
 * Hardware
   * CPU: Intel(R) Xeon(R) CPU L5420 @2.50 GHz
   * 32 GB RAM
@@ -457,24 +457,24 @@ To reproduce our measurement please follow these steps:
 
 1. Setup the 64 bit Linux environment with Java and Eclipse
 2. Checkout the metamodel project into an Eclipse workspace from SVN:
-  * hu.bme.mit.Train
+  * [hu.bme.mit.Train](https://viatra.inf.mit.bme.hu/svn/incquery/trunk/examples/code/trainBenchmark/metrics/hu.bme.mit.Train/)
 3. In a runtime Eclipse (where the metamodel plug-in is loaded) checkout the benchmark projects from SVN:
-  * hu.bme.mit.Train.common
-  * hu.bme.mit.Train.constraintCheck
-  * hu.bme.mit.Train.constraintCheck.java2
-  * hu.bme.mit.Train.constraintCheck.incQuery.0.6
-  * hu.bme.mit.Train.constraintCheck.incQuery.0.6.patterns
-  * hu.bme.mit.Train.constraintCheck.sesame
+  * [hu.bme.mit.Train.common](https://viatra.inf.mit.bme.hu/svn/incquery/trunk/examples/code/trainBenchmark/hu.bme.mit.Train.common/)n
+  * [hu.bme.mit.Train.constraintCheck](https://viatra.inf.mit.bme.hu/svn/incquery/trunk/examples/code/trainBenchmark/hu.bme.mit.Train.constraintCheck/)
+  * [hu.bme.mit.Train.constraintCheck.java2](https://viatra.inf.mit.bme.hu/svn/incquery/trunk/examples/code/trainBenchmark/metrics/hu.bme.mit.Train.constraintCheck.java2/)
+  * [hu.bme.mit.Train.constraintCheck.incQuery.0.6](https://viatra.inf.mit.bme.hu/svn/incquery/trunk/examples/code/trainBenchmark/hu.bme.mit.Train.constraintCheck.incQuery.0.6/)
+  * [hu.bme.mit.Train.constraintCheck.incQuery.0.6.patterns](https://viatra.inf.mit.bme.hu/svn/incquery/trunk/examples/code/trainBenchmark/hu.bme.mit.Train.constraintCheck.incQuery.0.6.patterns/)
+  *[ hu.bme.mit.Train.constraintCheck.sesame](https://viatra.inf.mit.bme.hu/svn/incquery/trunk/examples/code/trainBenchmark/hu.bme.mit.Train.constraintCheck.sesame/)
 4. Checkout the instance model project holder from SVN:
-  * hu.bme.mit.Train.InstanceModels
-  * hu.bme.mit.Train.generatorProb
-  * hu.bme.mit.Train.generatorProb.incQuery
+  * [hu.bme.mit.Train.InstanceModels](https://viatra.inf.mit.bme.hu/svn/incquery/trunk/examples/models/trainBenchmark/hu.bme.mit.Train.InstanceModels/)
+  * [hu.bme.mit.Train.generatorProb](https://viatra.inf.mit.bme.hu/svn/incquery/trunk/examples/code/trainBenchmark/metrics/hu.bme.mit.Train.generatorProb/)
+  * [hu.bme.mit.Train.generatorProb.incQuery](https://viatra.inf.mit.bme.hu/svn/incquery/trunk/examples/code/trainBenchmark/metrics/hu.bme.mit.Train.generatorProb.incQuery/)
 5. In the RuntimeConstants.java file of the hu.bme.mit.Train.common project set workspacePath to point to the workspace containing the hu.bme.mit.Train.InstanceModel project.
 6. Instance models can be generated automatically with the generator above. After the generation, there must be an EMF model in files e.g.: hu.bme.mit.Train.InstanceModels/models/*.concept.
 7. Testcases must be exported to runnable JAR files (Java and Sesame) or to Eclipse products (for EMF-IncQuery).
-8. The whole benchmark can be run automatically with the help of scripts in hu.bme.mit.Train.tests.nativ. (See scripts/runTestsBA.sh.)
+8. The whole benchmark can be run automatically with the help of scripts in [hu.bme.mit.Train.tests.nativ.](https://viatra.inf.mit.bme.hu/svn/incquery/trunk/examples/code/trainBenchmark/hu.bme.mit.Train.tests.nativ/) (See scripts/runTestsBA.sh.)
 
-To calculate metrics on EMF models, use the hu.bme.mit.metrics project from SVN.
+To calculate metrics on EMF models, use the [hu.bme.mit.metrics project](https://viatra.inf.mit.bme.hu/svn/incquery/trunk/examples/code/trainBenchmark/metrics/hu.bme.mit.metrics/) from SVN.
 
 
 ###Measurement results
