@@ -135,6 +135,7 @@ The exact versions of the used software tools and parameters of the measurement 
 
 The benchmark procedure is implemented as Java applications (or Eclipse Application where necessary). The binaries are independent (i.e.: jar-s are not included which are not dependencies), and the tests are executed in different JVMs in a fully automated way.
 To reproduce our measurement please follow these steps:
+
 1. Setup the 64 bit Linux environment with Java and Eclipse
 2. Checkout the metamodel project into an Eclipse workspace from SVN:
   * hu.bme.mit.Train
