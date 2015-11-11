@@ -23,7 +23,7 @@ A train _route_ can be defined by a set of sensors between two neighboring _sign
 
 The following metrics were defined to characterize queries and models.
 
-<cellpadding="1" cellspacing="1" style="height:345px; width:223px">
+<table border="0" cellpadding="1" cellspacing="1" style="height:345px; width:223px">
 <thead>
 <tr>
 <th scope="col" style="width:81px">Type</th>
