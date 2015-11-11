@@ -224,7 +224,7 @@ For this query, at the lowest level a segment is selected with length less than 
 
 The following table displays characteristics and metrics of generated instance models:
 
-<table border="1" cellpadding="1" cellspacing="1" style="width:500px">
+<table border="0" cellpadding="1" cellspacing="1" style="width:500px">
 <tbody>
 <tr>
 <td><strong>Model Family</strong></td>
@@ -411,7 +411,7 @@ The exact versions of the used software tools and parameters of the measurement 
 
 * Measured tools
 
-<table border="1" cellpadding="1" cellspacing="1" style="width:500px">
+<table border="0" cellpadding="1" cellspacing="1" style="width:500px">
 <thead>
 <tr>
 <th scope="col">Tool</th>
