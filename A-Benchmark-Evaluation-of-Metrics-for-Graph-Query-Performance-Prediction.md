@@ -23,6 +23,70 @@ A train _route_ can be defined by a set of sensors between two neighboring _sign
 
 The following metrics were defined to characterize queries and models.
 
+<table border="1" cellpadding="1" cellspacing="1" style="height:345px; width:223px">
+<thead>
+<tr>
+<th scope="col" style="width:81px">Type</th>
+<th scope="col" style="width:130px">Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="rtecenter" rowspan="8" style="background-color:rgb(255, 255, 255); width:81px">Model only</td>
+<td style="width:130px">countNodes</td>
+</tr>
+<tr>
+<td style="width:130px">countEdges</td>
+</tr>
+<tr>
+<td style="width:130px">countTriples</td>
+</tr>
+<tr>
+<td style="width:130px">countTypes</td>
+</tr>
+<tr>
+<td style="width:130px">avgOutDegree</td>
+</tr>
+<tr>
+<td style="width:130px">avgInDegree</td>
+</tr>
+<tr>
+<td style="width:130px">maxOutDegree</td>
+</tr>
+<tr>
+<td style="width:130px">maxInDegree</td>
+</tr>
+<tr>
+<td class="rtecenter" rowspan="5" style="background-color:rgb(255, 255, 255); width:81px">Query only</td>
+<td style="width:130px">numParameters</td>
+</tr>
+<tr>
+<td style="width:130px">numVariables</td>
+</tr>
+<tr>
+<td style="width:130px">numEdgeConstraints</td>
+</tr>
+<tr>
+<td style="width:130px">numAttrChecks</td>
+</tr>
+<tr>
+<td style="width:130px">nestedNacDepth</td>
+</tr>
+<tr>
+<td class="rtecenter" colspan="1" rowspan="4" style="width:81px">Combined</td>
+<td style="width:130px">countMatches</td>
+</tr>
+<tr>
+<td style="width:130px">selectivity</td>
+</tr>
+<tr>
+<td style="width:130px">absDifficulty</td>
+</tr>
+<tr>
+<td style="width:130px">relDifficulty</td>
+</tr>
+</tbody>
+</table>
 
 ####Model only metrics
 
