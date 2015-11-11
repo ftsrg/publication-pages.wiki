@@ -14,7 +14,7 @@ The benchmark uses a domain-specific model of a railway system that contains mos
 ####Metamodel
 
 The metamodel is defined as an EMF metamodel:
-
+![](https://github.com/FTSRG/publication-pages/wiki/A-Benchmark/TrainMM.jpg)
 
 A train _route_ can be defined by a set of sensors between two neighboring _signals_. The state of a signal can be stop (when it is red), go (when it is green) or _failure_. Sensors are associated with track _elements_, which can be a track segment or a _switch_. The status of a switch can be _left_, _right_, _straight_ or _failure_. A route can have associated _switch positions_, which describe the required state of a switch belonging to the route. Different route definitions can specify different states for a specific switch.
 
@@ -61,31 +61,35 @@ Six query series were defined, where in each series queries are scaled in (at le
 
 The following figure depicts the Param, and the less complex ParamCircle patterns graphically:
 
+![](https://github.com/FTSRG/publication-pages/wiki/A-Benchmark/q_paramcircle2.png)
 
 The query body is the same for all patterns in this series, but the first query returns only routes (filled with blue), then the next query adds sen2, then sw, etc.
 
 
 ####Locals
 
+![](https://github.com/FTSRG/publication-pages/wiki/A-Benchmark/q_locals.png)
 
 The five patterns of the locals series depicted above. Circles represent object type constraints, while edges the relation type constraints. Unfilled circles show the returned parameter. In all cases there are 6 edge constraints, and the local variables are scaled from 3 up to 7 elements.
 
 
-
 ####Refs
 
+![](https://github.com/FTSRG/publication-pages/wiki/A-Benchmark/q_refs.png)
 
 The Refs series displayed similarly as the Locals series above. However, here the number of local variables are the same (five), and the number of reference constraints varying starting from four, up to seven.
 
 
 ####Checks
 
+![](https://github.com/FTSRG/publication-pages/wiki/A-Benchmark/q_checks2.png)
 
 The type constraints of the Checks queries are the same, but a new check constraint is added to each query, thus the number of attribute checks are ranging from zero to four. Here, the filters are done based on the length and year value of seg1 and seg2.
 
 
 ####Neg
 
+![](https://github.com/FTSRG/publication-pages/wiki/A-Benchmark/q_negs2.png)
 
 For this query, at the lowest level a segment is selected with length less than ten. Next, each new query matches a new segment, and calls the previous pattern negatively. This way the number of nested negations are scaled from zero to five.
 
@@ -164,5 +168,7 @@ The measurements were performed ten times, the raw results can be downloaded her
 
 For the tabular overview see the following figure (available in greater resolution), where tools are listed in one line, and phases in columns.
 
+![](https://github.com/FTSRG/publication-pages/wiki/A-Benchmark/spider6.png)
+
 Attachment: 
-ase13 Spider Charts
+[ase13 Spider Charts](https://github.com/FTSRG/publication-pages/wiki/A-Benchmark/spider6.png)
