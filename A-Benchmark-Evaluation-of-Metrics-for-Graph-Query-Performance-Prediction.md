@@ -120,6 +120,68 @@ The following metrics were defined to characterize queries and models.
 
 Six query series were defined, where in each series queries are scaled in (at least) one query metric. The following table summarizes what is the complexity of the defined series:
 
+<table border="0" cellpadding="1" cellspacing="1" style="width:500px">
+<thead>
+<tr>
+<th scope="col">Query series</th>
+<th scope="col">numParameters</th>
+<th scope="col">numVariables</th>
+<th scope="col">numEdgeConstraints</th>
+<th scope="col">numAttrChecks</th>
+<th scope="col">nestedNacDepth</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="background-color:rgb(255, 255, 255)">Param</td>
+<td class="rtecenter" style="background-color:rgb(191, 191, 255)">1-5</td>
+<td class="rtecenter" style="background-color:rgb(255, 255, 255)">8</td>
+<td class="rtecenter" style="background-color:rgb(255, 255, 255)">8</td>
+<td class="rtecenter" style="background-color:rgb(255, 255, 255)">0</td>
+<td class="rtecenter" style="background-color:rgb(255, 255, 255)">0</td>
+</tr>
+<tr>
+<td>ParamCircle</td>
+<td class="rtecenter" style="background-color:rgb(191, 191, 255)">1-5</td>
+<td class="rtecenter">6</td>
+<td class="rtecenter">6</td>
+<td class="rtecenter">0</td>
+<td class="rtecenter">0</td>
+</tr>
+<tr>
+<td style="background-color:rgb(255, 255, 255)">Locals</td>
+<td class="rtecenter" style="background-color:rgb(255, 255, 255)">1</td>
+<td class="rtecenter" style="background-color:rgb(191, 191, 255)">3-7</td>
+<td class="rtecenter" style="background-color:rgb(255, 255, 255)">6</td>
+<td class="rtecenter" style="background-color:rgb(255, 255, 255)">0</td>
+<td class="rtecenter" style="background-color:rgb(255, 255, 255)">0</td>
+</tr>
+<tr>
+<td>Refs</td>
+<td class="rtecenter">1</td>
+<td class="rtecenter">5</td>
+<td class="rtecenter" style="background-color:rgb(191, 191, 255)">4-7</td>
+<td class="rtecenter">0</td>
+<td class="rtecenter">0</td>
+</tr>
+<tr>
+<td style="background-color:rgb(255, 255, 255)">Checks</td>
+<td class="rtecenter" style="background-color:rgb(255, 255, 255)">1</td>
+<td class="rtecenter" style="background-color:rgb(255, 255, 255)">5-11</td>
+<td class="rtecenter" style="background-color:rgb(255, 255, 255)">4-10</td>
+<td class="rtecenter" style="background-color:rgb(191, 191, 255)">0-6</td>
+<td class="rtecenter" style="background-color:rgb(255, 255, 255)">0</td>
+</tr>
+<tr>
+<td>Neg</td>
+<td class="rtecenter">2-6</td>
+<td class="rtecenter">3-11</td>
+<td class="rtecenter">1-5</td>
+<td class="rtecenter">1</td>
+<td class="rtecenter" style="background-color:rgb(191, 191, 255)">0-10</td>
+</tr>
+</tbody>
+</table>
 
 ####Param and ParamCircle
 
