@@ -1,8 +1,8 @@
 ######_Tags: IncQuery publication_
 
-Authors: Benedek Izsó, Gábor Szárnyas, István Ráth and Dániel Varró
-This benchmark page was created to supplement the article: IncQuery-D: Incremental Graph Search in the Cloud.
-The benchmark is based on the TrainBenchmark's RouteSensor well-formedness constraint. See the metamodel and the query description.
+Authors: [Benedek Izsó](https://inf.mit.bme.hu/members/izso), [Gábor Szárnyas](https://inf.mit.bme.hu/members/szarnyasg), [István Ráth](https://inf.mit.bme.hu/members/rath) and [Dániel Varró](https://inf.mit.bme.hu/members/varro)
+This benchmark page was created to supplement the article: [IncQuery-D: Incremental Graph Search in the Cloud](https://inf.mit.bme.hu/research/publications/incquery-d-incremental-graph-search-cloud).
+The benchmark is based on the [TrainBenchmark](http://viatra.inf.mit.bme.hu/publications/trainbenchmark)'s RouteSensor well-formedness constraint. See the [metamodel and the query description](http://viatra.inf.mit.bme.hu/publications/trainbenchmark-scp).
 
 
 ###Benchmarking environment
@@ -24,7 +24,7 @@ The exact versions of the used software tools and parameters of the measurement 
 
 ####Generating instance models
 
-We used the TrainBenchmark's generator project to generate the Neo4j GraphML files in different sizes. The model generator instantiated generated the property graph models in different sizes ranging from a few thousand elements up to approx. 8×106, to scale the experiment up to large model sizes reported in the industry. The generator randomly introduced faulty element configurations into the model (with approx. hit rates of 10% for the RouteSensor requirement).
+We used the [TrainBenchmark](https://opensourceprojects.eu/p/mondo/trainbenchmark/)'s generator project to generate the Neo4j GraphML files in different sizes. The model generator instantiated generated the property graph models in different sizes ranging from a few thousand elements up to approx. 8×106, to scale the experiment up to large model sizes reported in the industry. The generator randomly introduced faulty element configurations into the model (with approx. hit rates of 10% for the RouteSensor requirement).
 
 ###Generating graph segments
 
@@ -93,7 +93,7 @@ session    required   pam_limits.so
 ```
 * Restart the machine.
 
-​Akka settings
+​####Akka settings
 
 Settings in the akka-2.1.2/config directory.
 * common.conf
