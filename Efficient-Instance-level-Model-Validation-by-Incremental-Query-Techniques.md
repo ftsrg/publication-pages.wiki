@@ -2,7 +2,7 @@
 
 Model Driven Development systems exploit the benefit of instance model validation and model transformation. Ever-growing model sizes used for example in critical embedded systems development require more and more efficient tools. The most time consuming step during model validation or model transformation is the model query step. This benchmark aims to measure batch style query and incremental style query of existing OWL (or RDF) and EMF based tools.
  
-**Authors**: Benedek Izsó, Zoltán Szatmári, István Ráth, Ákos Horváth, Gábor Bergmann, Balázs Polgár, Gergely Varró and Dániel Varró
+**Authors**: [Benedek Izsó](https://www.inf.mit.bme.hu/members/izso), [Zoltán Szatmári](https://www.inf.mit.bme.hu/members/szatmari), [István Ráth](https://www.inf.mit.bme.hu/members/rath), [Ákos Horváth](http://mit.bme.hu/~ahorvath), [Gábor Bergmann](http://mit.bme.hu/~bergmann/en), [Balázs Polgár](https://www.inf.mit.bme.hu/members/polgar), [Gergely Varró](http://www.es.tu-darmstadt.de/mitarbeiter/gergely-varro/) and [Dániel Varró](https://www.inf.mit.bme.hu/members/varro)
 
 
 ###Case Study Overview
@@ -14,11 +14,11 @@ Our experimental validation uses a domain-specific model of a railway system to 
 The metamodel is defined in EMF language:
 
 
-A train route can be defined by a set of sensors between two neighboring signals. The state of a signal can be stop (when it is red), go (when it is green) or failure. Sensors are associated with track elements, which can be a track segment or a switch. The status of a switch can be left, right, straight or failure. A route can have associated switch positions, which describe the required state of a switch belonging to the route. Different route definitions can specify different states for a specific switch.
+A train _route_ can be defined by a set of _sensors_ between two neighboring _signals_. The state of a _signal_ can be _stop_ (when it is red), _go_ (when it is green) or _failure_. Sensors are associated with track _elements_, which can be a track segment or a _switch_. The status of a switch can be _left_, _right_, _straight_ or _failure_. A route can have associated _switch positions_, which describe the required state of a switch belonging to the route. Different route definitions can specify different states for a specific switch.
  
 ####Constraints
 
-Several high-level requirements can be specified that must hold for any valid instance models of a train system. The queries of the following constraints must return constraint violating elements.
+Several high-level requirements can be specified that must hold for any valid instance models of a train system. The queries of the following constraints must return constraint _violating_ elements.
 
 
 #####Requirement 1
@@ -54,28 +54,28 @@ During the benchmark, the time of each phase is measured using nanotime precisio
 The exact versions of the used software tools and parameters of the measurement hardware are shown in the following list.
 
 * Measured tools
-  * Java
-  * EMF-IncQuery 0.7.1.20130704131
-  * Eclipse OCL 3.3.0.v20130610-1317
-  * Eclipse OCL CG (Code Generation)
-  * OCL Impact Analysis 3.2.100.v20130520-1527 (combined with Eclipse OCL for the batch mode)
-  * 4store
-  * Drools 5.2.0
+  * [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+  * [EMF-IncQuery](http://eclipse.org/incquery) 0.7.1.20130704131
+  * [Eclipse OCL](http://www.eclipse.org/modeling/mdt/?project=ocl) 3.3.0.v20130610-1317
+  * [Eclipse OCL CG](http://www.eclipse.org/modeling/mdt/?project=ocl) (Code Generation)
+  * [OCL Impact Analysis](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.ocl.doc%2Fhelp%2FImpactAnalyzer.html) 3.2.100.v20130520-1527 (combined with Eclipse OCL for the batch mode)
+  * [4store](http://4store.org/)
+  * [Drools](http://www.jboss.org/drools) 5.2.0
   * Praxis
-  * Pellet 2.1.1
-  * Sesame 2.5.0
-  * Jena 2.6.4
-  * OpenVirtuoso 6.1.3
-  * Stardog 0.9.2.1
-  * Allegro Graph 4.5
+  * [Pellet](http://clarkparsia.com/pellet) 2.1.1
+  * [Sesame](http://www.openrdf.org/) 2.5.0
+  * [Jena](http://openjena.org/TDB/) 2.6.4
+  * [OpenVirtuoso](http://www.openlinksw.com/dataspace/dav/wiki/Main/VOSIndex) 6.1.3
+  * [Stardog](http://stardog.com/) 0.9.2.1
+  * [Allegro Graph](http://www.franz.com/agraph/allegrograph/) 4.5
   * ModelAnalyzer of Egyed
-  * Neo4j
-  * MySQL
-  *(RacerPro Version 2.0 2011-07-11)
+  * [Neo4j](http://www.neo4j.org/)
+  * [MySQL](http://www.mysql.com/)
+  *([RacerPro](http://www.racer-systems.com/) Version 2.0 2011-07-11)
 * Environment
-  * Eclipse: Kepler
+  * [Eclipse: Kepler](http://www.eclipse.org/)
   * Java version 1.6
-  *Ubuntu precise 64 bit
+  * [Ubuntu](http://www.ubuntu.com/) precise 64 bit
 * Hardware
   * CPU: Intel(R) Xeon(R) CPU L5420 @2.50 GHz
   * 32 GB RAM
