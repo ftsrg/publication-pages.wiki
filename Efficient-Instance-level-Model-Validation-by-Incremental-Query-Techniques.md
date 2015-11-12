@@ -36,7 +36,7 @@ Several high-level requirements can be specified that must hold for any valid in
 </tr>
 <tr>
 <td>Graphical graph pattern</td>
-<td><img alt="" src="/sites/incquery.net/files/publications/models11/4q/OD_SwitchSensor.png" style="height:171px; width:181px"></td>
+<td><img alt="" src="https://github.com/FTSRG/publication-pages/wiki/Efficient/OD_SwitchSensor.png" style="height:171px; width:181px"></td>
 </tr>
 <tr>
 <td>Graph pattern</td>
@@ -76,7 +76,7 @@ Several high-level requirements can be specified that must hold for any valid in
 </tr>
 <tr>
 <td>Graphical graph pattern</td>
-<td><img alt="" src="/sites/incquery.net/files/publications/models11/4q/OD_PosLength.jpg" style="height:65px; width:179px"></td>
+<td><img alt="" src="https://github.com/FTSRG/publication-pages/wiki/Efficient/OD_PosLength.jpg" style="height:65px; width:179px"></td>
 </tr>
 <tr>
 <td>Graph Pattern</td>
@@ -110,7 +110,7 @@ Several high-level requirements can be specified that must hold for any valid in
 </tr>
 <tr>
 <td>Graphical graph pattern</td>
-<td><img alt="" src="/sites/incquery.net/files/publications/models11/4q/OD_RouteSensor.png" style="height:129px; width:626px"></td>
+<td><img alt="" src="https://github.com/FTSRG/publication-pages/wiki/Efficient/OD_RouteSensor.png" style="height:129px; width:626px"></td>
 </tr>
 <tr>
 <td>Graph pattern</td>
@@ -156,7 +156,7 @@ Several high-level requirements can be specified that must hold for any valid in
 </tr>
 <tr>
 <td style="width:96px">Graphical graph pattern</td>
-<td style="width:756px"><img alt="" src="/sites/incquery.net/files/publications/models11/4q/OD_SignalNeighbor.png" style="height:296px; width:643px"></td>
+<td style="width:756px"><img alt="" src="https://github.com/FTSRG/publication-pages/wiki/Efficient/OD_SignalNeighbor.png" style="height:296px; width:643px"></td>
 </tr>
 <tr>
 <td style="width:96px">Graph pattern</td>
