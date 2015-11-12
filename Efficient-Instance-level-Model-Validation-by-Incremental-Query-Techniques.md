@@ -119,7 +119,7 @@ Benchmark diagrams can be downloaded from here. The following four diagram types
 
 **SwitchSensor query**
 
-![](https://github.com/FTSRG/publication-pages/wiki/Efficient/trainBenchmark_BatchValid_SignalNeighbor.png)
+![](https://github.com/FTSRG/publication-pages/wiki/Efficient/trainBenchmark_IncQuery_SwitchSensor.png)
 
 **PosLength query**
 
@@ -134,7 +134,7 @@ Benchmark diagrams can be downloaded from here. The following four diagram types
 ![](https://github.com/FTSRG/publication-pages/wiki/Efficient/trainBenchmark_IncQuery_SignalNeighbor.png)
 
 
-**Batch transformation**
+###Batch transformation
 
 **SwitchSensor query**
 
