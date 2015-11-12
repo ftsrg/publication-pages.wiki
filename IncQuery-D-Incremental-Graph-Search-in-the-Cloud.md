@@ -247,14 +247,14 @@ wrapper.java.maxmemory=3500
 
 ###Measurement results
 
-![](https://github.com/FTSRG/publication-pages/wiki/IncQuery-D/Read_RouteSensor.png)
+![](https://github.com/FTSRG/publication-pages/wiki/Incquery-D/Read_RouteSensor.png)
 
-![](https://github.com/FTSRG/publication-pages/wiki/IncQuery-D/OnTheFly_RouteSensor.png)
+![](https://github.com/FTSRG/publication-pages/wiki/Incquery-D/OnTheFly_RouteSensor.png)
 
-![](https://github.com/FTSRG/publication-pages/wiki/IncQuery-D/OnTheFlyCheck_RouteSensor.png)
+![](https://github.com/FTSRG/publication-pages/wiki/Incquery-D/OnTheFlyCheck_RouteSensor.png)
 
-![](https://github.com/FTSRG/publication-pages/wiki/IncQuery-D/OnTheFlyEdit_RouteSensor.png)
+![](https://github.com/FTSRG/publication-pages/wiki/Incquery-D/OnTheFlyEdit_RouteSensor.png)
 
-![](https://github.com/FTSRG/publication-pages/wiki/IncQuery-D/BatchTrafo_RouteSensor.png)
+![](https://github.com/FTSRG/publication-pages/wiki/Incquery-D/BatchTrafo_RouteSensor.png)
 
-![](https://github.com/FTSRG/publication-pages/wiki/IncQuery-D/BatchValid_RouteSensor.png)
+![](https://github.com/FTSRG/publication-pages/wiki/Incquery-D/BatchValid_RouteSensor.png)
