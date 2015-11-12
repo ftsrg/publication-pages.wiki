@@ -244,10 +244,17 @@ wrapper.java.initmemory=3500
 # Maximum Java Heap Size (in MB)
 wrapper.java.maxmemory=3500
 ```
+
 ###Measurement results
 
+![](https://github.com/FTSRG/publication-pages/wiki/IncQuery-D/Read_RouteSensor.png)
 
+![](https://github.com/FTSRG/publication-pages/wiki/IncQuery-D/OnTheFly_RouteSensor.png)
 
+![](https://github.com/FTSRG/publication-pages/wiki/IncQuery-D/OnTheFlyCheck_RouteSensor.png)
 
+![](https://github.com/FTSRG/publication-pages/wiki/IncQuery-D/OnTheFlyEdit_RouteSensor.png)
 
+![](https://github.com/FTSRG/publication-pages/wiki/IncQuery-D/BatchTrafo_RouteSensor.png)
 
+![](https://github.com/FTSRG/publication-pages/wiki/IncQuery-D/BatchValid_RouteSensor.png)
