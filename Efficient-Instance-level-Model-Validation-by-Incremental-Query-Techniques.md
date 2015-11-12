@@ -109,34 +109,64 @@ Benchmark diagrams can be downloaded from here. The following four diagram types
 
 **RouteSensor query**
 
+![](https://github.com/FTSRG/publication-pages/wiki/Efficient/trainBenchmark_BatchValid_RouteSensor.png)
+
 **SignalNeighbor query**
 
-**Incremental validation**
+![](https://github.com/FTSRG/publication-pages/wiki/Efficient/trainBenchmark_BatchValid_SignalNeighbor.png)
+
+####Incremental validation
 
 **SwitchSensor query**
 
+![](https://github.com/FTSRG/publication-pages/wiki/Efficient/trainBenchmark_BatchValid_SignalNeighbor.png)
+
 **PosLength query**
+
+![](https://github.com/FTSRG/publication-pages/wiki/Efficient/trainBenchmark_IncQuery_PosLength.png)
 
 **RouteSensor query**
 
+![](https://github.com/FTSRG/publication-pages/wiki/Efficient/trainBenchmark_IncQuery_RouteSensor.png)
+
 **SignalNeighbor query**
+
+![](https://github.com/FTSRG/publication-pages/wiki/Efficient/trainBenchmark_IncQuery_SignalNeighbor.png)
+
 
 **Batch transformation**
 
 **SwitchSensor query**
 
+![](https://github.com/FTSRG/publication-pages/wiki/Efficient/trainBenchmark_BatchTrafo_SwitchSensor.png)
+
 **PosLength query**
+
+![](https://github.com/FTSRG/publication-pages/wiki/Efficient/trainBenchmark_BatchTrafo_PosLength.png)
 
 **RouteSensor query**
 
+![](https://github.com/FTSRG/publication-pages/wiki/Efficient/trainBenchmark_BatchTrafo_RouteSensor.png)
+
 **SignalNeighbor query**
+
+![](https://github.com/FTSRG/publication-pages/wiki/Efficient/trainBenchmark_BatchTrafo_SignalNeighbor.png)
+
 
 **Memory usage**
 
 **SwitchSensor query**
 
+![](https://github.com/FTSRG/publication-pages/wiki/Efficient/trainBenchmark_Memory_User_SwitchSensor.png)
+
 **PosLength query**
+
+![](https://github.com/FTSRG/publication-pages/wiki/Efficient/trainBenchmark_Memory_User_PosLength.png)
 
 **RouteSensor query**
 
+![](https://github.com/FTSRG/publication-pages/wiki/Efficient/trainBenchmark_Memory_User_RouteSensor.png)
+
 **SignalNeighbor query**
+
+![](https://github.com/FTSRG/publication-pages/wiki/Efficient/trainBenchmark_Memory_User_SignalNeighbor.png)
