@@ -159,6 +159,7 @@ remotecreation {
     remote.netty.port = 2554
   }
 }
+```
   * common.conf: the localhost IP address (opposed to the common.conf file in the microkernel's config directory)
 ```
 akka {
@@ -184,6 +185,7 @@ VM0 = 10.6.21.231
 VM1 = 10.6.21.233
 VM2 = 10.6.21.235
 VM3 = 10.6.21.237
+```
 
 ####Deploy 
 
