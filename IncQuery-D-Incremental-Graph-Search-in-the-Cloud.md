@@ -93,7 +93,7 @@ session    required   pam_limits.so
 ```
 * Restart the machine.
 
-​#### Akka settings
+​####Akka settings
 
 Settings in the akka-2.1.2/config directory.
 * common.conf
