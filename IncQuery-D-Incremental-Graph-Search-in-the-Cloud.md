@@ -92,3 +92,156 @@ done
 session    required   pam_limits.so
 ```
 * Restart the machine.
+
+​Akka settings
+
+Settings in the akka-2.1.2/config directory.
+* common.conf
+```
+akka {
+
+  actor {
+    provider = "akka.remote.RemoteActorRefProvider"
+  }
+
+  remote {
+    netty {
+      hostname = "10.6.21.231"
+    }
+  }
+}
+```
+* project files
+  * src/main/resources directory:
+    * application.conf
+```
+calculator {
+  include "common"
+
+  akka {
+    remote.netty.port = 2552
+  }
+}
+
+remotecreation {
+  include "common"
+
+  akka {
+    actor {
+      deployment {
+        /SwitchPosition_switchActor {
+          remote = "akka://ReteNet@10.6.21.231:2552"
+        }
+        /Route_switchPositionActor {
+          remote = "akka://ReteNet@10.6.21.233:2552"
+        }
+        /TrackElement_sensorActor {
+          remote = "akka://ReteNet@10.6.21.235:2552"
+        }
+        /Route_routeDefinitionActor {
+          remote = "akka://ReteNet@10.6.21.237:2552"
+        }
+        /JoinNode1 {
+          remote = "akka://ReteNet@10.6.21.233:2552"
+        }
+        /JoinNode2 {
+          remote = "akka://ReteNet@10.6.21.235:2552"
+        }
+        /AntiJoinNode {
+          remote = "akka://ReteNet@10.6.21.237:2552"
+        }
+        /ProductionNode {
+          remote = "akka://ReteNet@10.6.21.231:2552"
+        }
+      }
+    }
+
+    remote.netty.port = 2554
+  }
+}
+  * common.conf: the localhost IP address (opposed to the common.conf file in the microkernel's config directory)
+```
+akka {
+
+  actor {
+    provider = "akka.remote.RemoteActorRefProvider"
+  }
+
+  remote {
+    netty {
+      hostname = "127.0.0.1"
+      message-frame-size = 10000000000
+    }
+  }
+}
+```
+  * config.properties
+```
+GRAPHML_PREFIX = /home/szarnyasg/bigmde/testBig_User_
+GRAPHML_EXTENSION = .graphml
+MODELSIZE = 1
+VM0 = 10.6.21.231
+VM1 = 10.6.21.233
+VM2 = 10.6.21.235
+VM3 = 10.6.21.237
+
+####Deploy 
+
+Script for deploying to the cloud:
+```
+#!/bin/bash
+
+# constants
+user=szarnyasg
+akkaver=2.1.2
+akkadir=~/akka-$akkaver
+projectname=bigmde.incqueryd
+projectdir=~/git/incqueryd/$projectname
+machines=(vcl0 vcl1 vcl2 vcl3)
+
+# variables
+maven=true
+coordinator=${machines[0]}
+
+cd $projectdir
+
+mvn clean install
+mv target/$projectname*.jar target/$projectname.jar
+
+# copying to coordinator
+echo $coordinator
+scp target/$projectname.jar $user@$coordinator:$akkadir/deploy/
+
+for ((i = 1; i < ${#machines[@]}; ++i))
+do
+  machine=${machines[i]}
+  echo $machine
+  ssh $user@$coordinator "scp $akkadir/deploy/$projectname.jar $user@$machine:$akkadir/deploy"
+done
+
+cd
+
+echo Done.
+```
+
+####Memory settings
+
+* Akka: in the distributed-rete/akka-conf/bin/akka file:
+```
+[ -n "$JAVA_OPTS" ] || JAVA_OPTS="-Xms3500M -Xmx3500M -Xss1M -XX:MaxPermSize=256M -XX:+UseParallelGC"
+```
+* Neo4j: in the distributed-rete/neo4j-conf/neo4j-wrapper.conf file:
+```
+# Initial Java Heap Size (in MB)
+wrapper.java.initmemory=3500
+
+# Maximum Java Heap Size (in MB)
+wrapper.java.maxmemory=3500
+```
+###Measurement results
+
+
+
+
+
+
