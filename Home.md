@@ -46,4 +46,4 @@
 
 [[Efficient Instance-level Model Validation by Incremental Query Techniques]]
 
-[[IncQuery-D: Incremental Graph Search in the Cloud]]
+[[IncQuery-D Incremental Graph Search in the Cloud]]
