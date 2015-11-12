@@ -83,8 +83,8 @@ done
 * Edit the /etc/security/limits.conf as root and add these two lines:
 
 ```
-* your_username   soft    nofile  40000
-* your_username   hard    nofile  40000
+your_username   soft    nofile  40000
+your_username   hard    nofile  40000
 ```
 * Edit the /etc/pam.d/su file as root. Uncomment or add the following line:
 
@@ -92,6 +92,7 @@ done
 session    required   pam_limits.so
 ```
 * Restart the machine.
+
 
 
 ​####Akka settings
