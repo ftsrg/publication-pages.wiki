@@ -33,6 +33,7 @@ To create different shards, we derived a unique graph ("graph segment") for each
 ```
 cat testBig_User_512.graphml | sed s/idx\"\>/idx\"\>10000000/g > testBig_User_512_A.graphml
 ```
+
 Script for generating all segments:
 ```
 #!/bin/bash
@@ -91,13 +92,14 @@ your_username   hard    nofile  40000
 ```
 session    required   pam_limits.so
 ```
+
 * Restart the machine.
 
 
-
-​####Akka settings
+#### Akka settings
 
 Settings in the akka-2.1.2/config directory.
+
 * common.conf
 ```
 akka {
