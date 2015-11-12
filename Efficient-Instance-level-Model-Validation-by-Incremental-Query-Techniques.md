@@ -13,6 +13,7 @@ Our experimental validation uses a domain-specific model of a railway system to 
 
 The metamodel is defined in EMF language:
 
+![](https://github.com/FTSRG/publication-pages/wiki/Efficient/TrainMM.jpg)
 
 A train _route_ can be defined by a set of _sensors_ between two neighboring _signals_. The state of a _signal_ can be _stop_ (when it is red), _go_ (when it is green) or _failure_. Sensors are associated with track _elements_, which can be a track segment or a _switch_. The status of a switch can be _left_, _right_, _straight_ or _failure_. A route can have associated _switch positions_, which describe the required state of a switch belonging to the route. Different route definitions can specify different states for a specific switch.
  
@@ -22,6 +23,8 @@ Several high-level requirements can be specified that must hold for any valid in
 
 
 #####Requirement 1
+
+
 
 #####Requirement 2
 
@@ -33,6 +36,7 @@ Several high-level requirements can be specified that must hold for any valid in
 
 The model generator instantiates the metamodel and generates EMF instance models, with size ranging from a few thousand elements (nodes and edges) up to approx. 14*109. The generator randomly introduced faulty element configurations into the model (with low percentage). The distribution of nodes belonging to a type and outgoing degree of typed edges are depicted in the following diagram:
 
+![](https://github.com/FTSRG/publication-pages/wiki/Efficient/instanceCharacteristic8.png)
 
 ###Benchmark description
 
@@ -97,7 +101,11 @@ Benchmark diagrams can be downloaded from here. The following four diagram types
 
 **SwitchSensor query**
 
+![](https://github.com/FTSRG/publication-pages/wiki/Efficient/trainBenchmark_BatchValid_SwitchSensor.png)
+
 **PosLength query**
+
+![](https://github.com/FTSRG/publication-pages/wiki/Efficient/trainBenchmark_BatchValid_PosLength.png)
 
 **RouteSensor query**
 
@@ -132,4 +140,3 @@ Benchmark diagrams can be downloaded from here. The following four diagram types
 **RouteSensor query**
 
 **SignalNeighbor query**
-
