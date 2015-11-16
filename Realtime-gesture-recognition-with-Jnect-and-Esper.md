@@ -37,22 +37,23 @@ Please note that several modifications were required to the original Jnect sourc
 
 ####YMCA
 
-![](https://github.com/FTSRG/publication-pages/wiki/Realtime/YMCA_Gestures.png)
 
 https://vimeo.com/user2574513
 
 This video demonstrates the system in action. A test user performs the complete "YMCA" gesture sequence, where each character is represented by a particular body configuration as depicted here:
 
+![](https://github.com/FTSRG/publication-pages/wiki/Realtime/YMCA_Gestures.png)
 
 Each character is recognized as a graph pattern match on the live body model, and converted into an " atomic recognition event". (Shown as e.g. "[Y]" in the upper text field.) The Esper CEP engine continuously analyzes the event stream (managing time windows while doing so) and whenever the complete "YMCA" (or "IQ") sequence is recognized the "[  YMCA  ]" character sequence is displayed.
 
 
 ####The Robot Demo
 
+https://vimeo.com/51812969
 
 This video demonstrates two features:
-a gesture sequence (consisting of the "straight arm" as a starting state and the "bent arm" as the end state) is defined based on graph patterns and complex event patterns
-this gesture sequence is then translated to operating system-level keypresses so that an external tool (Powerpoint) can be controlled.
+* a gesture sequence (consisting of the "straight arm" as a starting state and the "bent arm" as the end state) is defined based on graph patterns and complex event patterns
+* this gesture sequence is then translated to operating system-level keypresses so that an external tool (Powerpoint) can be controlled.
 
 
 ###How it works
