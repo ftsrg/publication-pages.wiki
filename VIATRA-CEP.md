@@ -27,7 +27,7 @@ Setting up the environment requires the following steps.
 1. Download the latest [Eclipse Kepler Modeling package](http://www.eclipse.org/downloads/packages/eclipse-modeling-tools/keplerr).
 2. Install the following plugins or import them into a running Eclipse instance:
   * [EMF-IncQuery 0.8.0](http://git.eclipse.org/c/incquery/)
-  * V[IATRA2-EMF 0.7.0](http://git.eclipse.org/c/viatra2/org.eclipse.viatra2.emf.git/)
+  * [VIATRA2-EMF 0.7.0](http://git.eclipse.org/c/viatra2/org.eclipse.viatra2.emf.git/)
 3. Import the above mentioned four CEP plugins.
 4. Run a new Eclipse application with a run configuration containing all these plugins.
 
