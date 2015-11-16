@@ -23,6 +23,7 @@ For example codes see the org.eclipse.viatra.cep.examples.core plugin.
 ###Setting up the environment
 
 Setting up the environment requires the following steps.
+
 1. Download the latest Eclipse Kepler Modeling package.
 2. Install the following plugins or import them into a running Eclipse instance:
   * EMF-IncQuery 0.8.0
