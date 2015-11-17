@@ -51,3 +51,5 @@
 ###Other
 
 [Realtime gesture recognition with Jnect and Esper](https://github.com/FTSRG/publication-pages/wiki/Realtime-gesture-recognition-with-Jnect-and-Esper)
+
+[VIATRA CEP](https://github.com/FTSRG/publication-pages/wiki/VIATRA-CEP)
