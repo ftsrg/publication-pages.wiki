@@ -49,7 +49,8 @@ Each character is recognized as a graph pattern match on the live body model, an
 
 ####The Robot Demo
 
-https://vimeo.com/51812969
+
+[![The Robot Demo](https://github.com/FTSRG/publication-pages/wiki/Realtime/JnectVideo2.png)](https://vimeo.com/51812969)
 
 This video demonstrates two features:
 * a gesture sequence (consisting of the "straight arm" as a starting state and the "bent arm" as the end state) is defined based on graph patterns and complex event patterns
