@@ -47,3 +47,7 @@
 [[Efficient Instance-level Model Validation by Incremental Query Techniques]]
 
 [[IncQuery-D Incremental Graph Search in the Cloud]]
+
+###Other
+
+[Realtime gesture recognition with Jnect and Esper](https://github.com/FTSRG/publication-pages/wiki/Realtime-gesture-recognition-with-Jnect-and-Esper)
