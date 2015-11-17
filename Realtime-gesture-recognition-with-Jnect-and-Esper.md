@@ -39,6 +39,7 @@ Please note that several modifications were required to the original Jnect sourc
 
 
 https://vimeo.com/user2574513
+[![YMCA](https://github.com/FTSRG/publication-pages/wiki/Realtime/JnectVideo1.png)](https://vimeo.com/user2574513)
 
 This video demonstrates the system in action. A test user performs the complete "YMCA" gesture sequence, where each character is represented by a particular body configuration as depicted here:
 
