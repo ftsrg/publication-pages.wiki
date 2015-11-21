@@ -12,7 +12,7 @@ We are aware that gesture recognition can be implemented in many different (more
 
 ####Acknowledgements
 
-We wish to thank [István Dávid](http://www.linkedin.com/in/davidistvan) for help with Esper and [Dr. Jonas Helming](http://eclipsesource.com/blogs/author/jhelming/) for providing the original idea for the "YMCA" demo.
+We wish to thank [István Dávid](http://msdl.cs.mcgill.ca/people/istvan) for help with Esper and [Dr. Jonas Helming](http://eclipsesource.com/blogs/author/jhelming/) for providing the original idea for the "YMCA" demo.
 
 
 ####Presentation
