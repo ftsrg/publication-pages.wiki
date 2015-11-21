@@ -101,7 +101,4 @@ The following figure shows the results of the second experiment series. For each
  
 **Attachment:** 
 
- application/zip iconfull measurement results
-***
-
-***
+[full measurement results](https://github.com/FTSRG/publication-pages/wiki/stochsim_results.zip)
