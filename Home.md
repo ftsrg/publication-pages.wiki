@@ -48,6 +48,8 @@
 
 [[IncQuery-D Incremental Graph Search in the Cloud]]
 
+[[Evaluation of EMF-Compare]]
+
 ###Other
 
 [Realtime gesture recognition with Jnect and Esper](https://github.com/FTSRG/publication-pages/wiki/Realtime-gesture-recognition-with-Jnect-and-Esper)
