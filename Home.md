@@ -48,7 +48,7 @@
 
 [[IncQuery-D Incremental Graph Search in the Cloud]]
 
-[[Evaluation of EMF-Compare]]
+[[Evaluation of EMF Diff/Merge and EMF Compare]]
 
 ###Other
 
