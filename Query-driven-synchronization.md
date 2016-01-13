@@ -12,13 +12,13 @@ The benchmark uses a domain-specific model of a railway system that contains mos
 
 ### Source metamodel
 
-![Source Metamodel](https://github.com/FTSRG/publication-pages/wiki/Query-driven-synchronization/Metamodel.png)
+![Source Metamodel](https://github.com/FTSRG/publication-pages/wiki/query-driven-synchronization/Metamodel.png)
 
 A train _route_ can be defined by a set of _sensors_ between two neighboring _signals_. The state of a _signal_ can be _stop_ (when it is red), _go_ (when it is green) or _failure_. Sensors are associated with _track elements_, which can be a track _segment_ or a _switch_. The status of a switch can be _left_, _right, straight_ or _failure_. A route can have associated _switch positions_, which describe the required state of a switch belonging to the route. Different route definitions can specify different states for a specific switch.
 
 ### View metamodel
 
-![View Metamodel](https://github.com/FTSRG/publication-pages/wiki/Query-driven-synchronization/ViewMetamodel.png)
+![View Metamodel](https://github.com/FTSRG/publication-pages/wiki/query-driven-synchronization/ViewMetamodel.png)
 
 View models consist of only connected _virtual switches_ which abstract the instances of source metamodel. A _VirtualSwitch_ represents a simple Switch from the source metamodel that is not in _Failure_ state. Two _VirtualSwitch_ elements are connected if the corresponding _Switch_ elements are connected in the source model. The _CountConnectedInFailure_ attribute shows the count of _Switch_es that are connected to this _VirtualSwitch_ and are in _Failure_ state.
 
