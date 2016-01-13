@@ -2,7 +2,7 @@
 
 This page contains additional information about the VAO 2012 paper [Query-driven incremental synchronization of view models](http://dl.acm.org/citation.cfm?id=2631677).
 
-**Authors: ** [Debreceni Csaba](http://inf.mit.bme.hu/en/members/debrecenics), [Ákos Horváth](http://inf.mit.bme.hu/en/members/ahorvath), [Ábel Hegedüs](http://inf.mit.bme.hu/en/members/hegedusa), [Zoltán Ujhelyi](http://inf.mit.bme.hu/en/members/ujhelyiz), [István Ráth](http://inf.mit.bme.hu/en/members/rath) and [Dániel Varró](http://inf.mit.bme.hu/en/members/varro)
+**Authors:** [Debreceni Csaba](http://inf.mit.bme.hu/en/members/debrecenics), [Ákos Horváth](http://inf.mit.bme.hu/en/members/ahorvath), [Ábel Hegedüs](http://inf.mit.bme.hu/en/members/hegedusa), [Zoltán Ujhelyi](http://inf.mit.bme.hu/en/members/ujhelyiz), [István Ráth](http://inf.mit.bme.hu/en/members/rath) and [Dániel Varró](http://inf.mit.bme.hu/en/members/varro)
 
 Views are key concepts of domain-specific modeling in order to provide specific focus of the designers by abstracting from unnecessary details of the underlying abstract model. Usually, these views are represented as models themselves (view models), computed from the source model. However, the efficient maintenance of views when the source model changes is challenging, as recalculation from scratch has to be avoided to achieve scalability. This benchmark aims to measure query-based view model creation performance from detailed source models with the EMF-IncQuery framework.
 
