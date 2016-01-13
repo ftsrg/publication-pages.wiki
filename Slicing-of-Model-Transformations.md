@@ -2,7 +2,7 @@
 
 
 **Author**: Zoltán Ujhelyi, Ákos Horváth, Dániel Varró
-In the proposed ASE11 paper Dynamic Backward Slicing of Model Transformations we proposed a combined static slicing approach for slicing transformation programs and their input models. In this page we list detailed measurements that illustrate the model slicing approach.
+In the proposed ASE11 paper Dynamic Backward Slicing of Model Transformations we proposed a combined dynamic slicing approach for slicing transformation programs and their input models. In this page we list detailed measurements that illustrate the model slicing approach.
 
 
 ### The Petri net simulator transformation
