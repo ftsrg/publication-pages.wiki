@@ -1,4 +1,4 @@
-######_Tags:benchmarking EMF-IncQuery publication_
+######_Tags: benchmarking EMF-IncQuery publication_
 
 
 * SCP publication (3 tools, one model): [Benchmarking query technologies in EMF based model-validation scenarios](https://github.com/FTSRG/publication-pages/wiki/Benchmarking-query-technologies-in-EMF-based-model-validation-scenarios)
