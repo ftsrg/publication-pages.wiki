@@ -14,6 +14,8 @@
 
 #### EMF-IncQuery
 
+[Incremental Backward Change Propagation of View Models by Logic Solvers](https://github.com/FTSRG/publication-pages/wiki/incremental_backward_change_propagation_of_view_models_by_logic_aolvers)
+
 [Extended Program Query Evaluation](https://github.com/FTSRG/publication-pages/wiki/Extended-Program-Query-Evaluation)
 
 [Graph patterns from OCL: a performance evaluation](https://github.com/FTSRG/publication-pages/wiki/Graph-patterns-from-OCL,-a-performance-evaluation)
