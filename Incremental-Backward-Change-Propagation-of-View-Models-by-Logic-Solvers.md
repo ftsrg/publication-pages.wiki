@@ -6,23 +6,11 @@ forward transformation time is negligible (less than 1 second for the largest pr
 
 # Change propagation problem generator
 In order to measure the performance of our technique we extended the running example of the paper to a change
-propagation benchmark, which can be parametrized and scaled by the size (*s*) of the source model and the number of
-changes (*c*) in the views. We have created valid health care models in the following way:
+propagation benchmark, which can be parametrized and scaled by the size (**s**) of the source model and the number of
+changes (**c**) in the views. We have created valid health care models in the following way:
 
-*1 First, a *Sensor* is created with a *PeriodicTrigger*.
+* **1.** First, a **Sensor** is created with a *PeriodicTrigger*.
+* **2.** Two **MeasurementType**s are added to the model, which are measured by two respective **Measure**s activated by the periodic trigger. Then two **Report**s are added to the model, which are triggered by two new **EventFinishedTriggers** waiting for the measurements of two different types. Then the result is reported to two newly created **Hosts**.
+* **3.** Step 2 is repeated **s** times, which means that the model
+has 2×**s** **MeasurementType**s, 4×**s** **Measure**s, 2×**s** **Report**s, 2×**s** **EventFinishedTrigger**s and 2×**s** **Host**s.
 
-*1 Two *MeasurementType*s are added to the model, which are measured by two respective *Measure*s activated by the periodic trigger. Then two *Report*s are added to the model, which are triggered by two new *EventFinishedTriggers* waiting for the measurements of two different types. Then the result is reported to two newly created *Hosts*.
-
-*1 Step 2 is repeated s times, which means that the model
-has 2×*s* *MeasurementType*s, 4×*s* *Measure*s, 2×*s* *Report*s, 2×*s* *EventFinishedTrigger*s and 2×*s* *Host*s.
-
-'''
-4. The view models are derived, which creates in a
-dataflow model with 2s Hosts and 2s InformationTypes 4s
-dataflow references, and an event ordering model with
-1 Init , 1 Finish , 6s Activities and 10s after references.
-5. Then changes are applied to the view models: c Mea-
-surementType and c Hosts with their dataflow references
-are randomly removed from the first view model, and
-a new Action is added to the event ordering view.
-'''
