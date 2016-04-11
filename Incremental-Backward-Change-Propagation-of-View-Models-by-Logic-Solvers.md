@@ -8,9 +8,9 @@ forward transformation time is negligible (less than 1 second for the largest pr
 In order to measure the performance of our technique we extended the running example of the paper to a change
 propagation benchmark, which can be parametrized and scaled by the size (*s*) of the source model and the number of
 changes (*c*) in the views. We have created valid health care models in the following way:
- 1 First, a *Sensor* is created with a *PeriodicTrigger*.
- 1 Two *MeasurementType*s are added to the model, which are measured by two respective *Measure*s activated by the periodic trigger. Then two *Report*s are added to the model, which are triggered by two new *EventFinishedTriggers* waiting for the measurements of two different types. Then the result is reported to two newly created *Hosts*.
- 1 Step 2 is repeated s times, which means that the model
+    1 First, a *Sensor* is created with a *PeriodicTrigger*.
+    1 Two *MeasurementType*s are added to the model, which are measured by two respective *Measure*s activated by the periodic trigger. Then two *Report*s are added to the model, which are triggered by two new *EventFinishedTriggers* waiting for the measurements of two different types. Then the result is reported to two newly created *Hosts*.
+    1 Step 2 is repeated s times, which means that the model
 has 2×*s* *MeasurementType*s, 4×*s* *Measure*s, 2×*s* *Report*s, 2×*s* *EventFinishedTrigger*s and 2×*s* *Host*s.
 
 '''
