@@ -1,5 +1,7 @@
 This page is dedicated to the measurement results of the research paper "Incremental Backward Change Propagation of View Models by Logic Solvers". For more information please write to semerath@mit.bme.hu.
 
+**!Currently Under Construction!**
+
 In order to evaluate the performance of the key step of our backward change propagation technique we have conducted initial measurements on a prototype implementation in the context of the running example as case study (taken from the CONCERTO project). Our evaluation exclusively focuses on assessing the performance of the model generation step for the source model
 (detailed in Sec. 3.3), and excludes the performance evaluation of change partitioning (Sec. 3.2). In our initial experiments, we experienced that both the change partitioning time (i.e. the selection of affected source elements) and the
 forward transformation time is negligible (less than 1 second for the largest problems we measured) compared to the time required to solve the logic problem by Alloy. Thus performance limitations are dominated by the latter.
@@ -14,3 +16,27 @@ changes (**c**) in the views. We have created valid health care models in the fo
 * **3.** Step 2 is repeated **s** times, which means that the model
 has 2×**s** **MeasurementType**s, 4×**s** **Measure**s, 2×**s** **Report**s, 2×**s** **EventFinishedTrigger**s and 2×**s** **Host**s.
 
+<table border="1" cellpadding="1" cellspacing="1">
+  <tbody>
+    <tr>
+      <td><b>s</b></td><td>Original Source Model</td>
+    </tr>
+    <tr><td>1</td>
+      <td>
+        <img alt="" src="https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/bx_modelgenerator/Illustrations/original_s1.png" style="height:296px; width:643px">
+      </td>
+    </tr>
+
+    <tr><td>2</td>
+      <td>
+        <img alt="" src="https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/bx_modelgenerator/Illustrations/original_s2.png" style="height:296px; width:643px">
+      </td>
+    </tr>
+
+    <tr><td>3</td>
+      <td>
+        <img alt="" src="https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/bx_modelgenerator/Illustrations/original_s3.png" style="height:296px; width:643px">
+      </td>
+    </tr>
+  </tbody>
+</table>
