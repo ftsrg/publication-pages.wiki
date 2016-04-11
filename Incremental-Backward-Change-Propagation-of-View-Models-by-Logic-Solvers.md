@@ -41,3 +41,5 @@ There are some illustration for the generated source models for three different 
     </tr>
   </tbody>
 </table>
+
+* **4.** The view models are derived, which creates in a dataflow model with 2×**s** **Hosts** and 2×**s** **InformationTypes** 4×**s** dataflow references, and an event ordering model with 1 **Init**, 1 **Finish** , 6×**s** **Activities** and 10×**s** **after** references.
