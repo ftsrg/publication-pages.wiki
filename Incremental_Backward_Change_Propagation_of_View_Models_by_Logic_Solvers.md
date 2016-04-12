@@ -58,10 +58,6 @@ Therefore the previously mentioned models are transformed to the following view 
         <img alt="" src="https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/bx_modelgenerator/Illustrations/original_teo1.png">
       </td>
     </tr>
-
-<tr>
-      <td><b>s</b></td><td>Dataflow view</td><td>Event Ordering view</td>
-    </tr>
     <tr><td>2</td>
       <td>
         <img alt="" src="https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/bx_modelgenerator/Illustrations/original_tdf2.png">
@@ -69,10 +65,6 @@ Therefore the previously mentioned models are transformed to the following view 
       <td>
         <img alt="" src="https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/bx_modelgenerator/Illustrations/original_teo2.png">
       </td>
-    </tr>
-
-<tr>
-      <td><b>s</b></td><td>Dataflow view</td><td>Event Ordering view</td>
     </tr>
     <tr><td>3</td>
       <td>
