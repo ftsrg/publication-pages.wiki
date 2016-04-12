@@ -113,10 +113,6 @@ We measured the runtime of Alloy Analyzer, which consists of an initial conversi
 
 # Measurement Cases
 
-For the sake of reproducability, we present the measured cases presented in the paper
-<table border="1" cellpadding="1" cellspacing="1">
-  <tbody>
-    <tr> <td><b>s</b></td> <td><b>c</b></td> <td>Folder</td> </tr>
-    <tr> <td>1</td><td>1</td> <td><a href="https://github.com/FTSRG/publication-pages/wiki/bx_modelgenerator/Measurements.xlsx">Link to the folder</a><\td></tr>
-  </tbody>
-</table>
+For the sake of reproducability, we uploaded the cases presented in the paper.
+* [This file](https://github.com/FTSRG/publication-pages/wiki/bx_modelgenerator/Measurements.xlsx) contains results measured by us.
+* [This archive](https://github.com/FTSRG/publication-pages/wiki/bx_modelgenerator/measurements.zip) contains the measurement cases we checked.
