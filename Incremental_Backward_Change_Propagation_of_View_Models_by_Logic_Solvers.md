@@ -115,4 +115,14 @@ We measured the runtime of Alloy Analyzer, which consists of an initial conversi
 
 For the sake of reproducability, we uploaded the cases presented in the paper.
 * [This file](https://github.com/FTSRG/publication-pages/wiki/bx_modelgenerator/Measurements.xlsx) contains results measured by us.
-* [This archive](https://github.com/FTSRG/publication-pages/wiki/bx_modelgenerator/measurements.zip) contains the measurement cases we checked.
+* [This archive](https://github.com/FTSRG/publication-pages/wiki/bx_modelgenerator/measurements.zip) contains the measurement cases we checked. The structure of the archive is the following:
+  * In the root there is folder called *Incremental", which contains the incremental cases, and an *AllInOne* folder where the whole source model is regenerated.
+  * Those folders contains the measurement scenario subfolders with "s,c" names, where s marks the size of the model, c marks the number of changes.
+  * Each scenario folder contains the following documents:
+    * **experiment-original.gml** contains the visual representation of the original source model.
+    * **experiment-dataflow-original.gml** contains the visual representation of the original Dataflow view.
+    * **experiment-events-original.gml** contains the visual representation of the original Event Ordering view.
+    * **experiment-dataflow-modified.gml** contains the visual representation of the changed Dataflow view.
+    * **experiment-events-modified.gml** contains the visual representation of the changed Event Ordering view.
+    * **experiment-modified.gml** contains the visual representation of the affected part of the source model, where changing and removable parts are highlighted by coloring.
+    * **problem.als** contains the alloy problem that generates valid source changes for the changed target models.
