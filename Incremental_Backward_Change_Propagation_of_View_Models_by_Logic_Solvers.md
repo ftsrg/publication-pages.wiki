@@ -87,18 +87,18 @@ There are two size 2 models with *c*=1 and *c=2*:
     </tr>
     <tr><td>1</td>
       <td>
-        <img alt="" src="https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/bx_modelgenerator/Illustrations/original_tdf1.png">
+        <img alt="" src="https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/bx_modelgenerator/Illustrations/original_tdf2_c1.png">
       </td>
       <td>
-        <img alt="" src="https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/bx_modelgenerator/Illustrations/original_teo1.png">
+        <img alt="" src="https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/bx_modelgenerator/Illustrations/original_teo2_c1.png">
       </td>
     </tr>
     <tr><td>2</td>
       <td>
-        <img alt="" src="https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/bx_modelgenerator/Illustrations/original_tdf2.png">
+        <img alt="" src="https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/bx_modelgenerator/Illustrations/original_tdf2_c2.png">
       </td>
       <td>
-        <img alt="" src="https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/bx_modelgenerator/Illustrations/original_teo2.png">
+        <img alt="" src="https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/bx_modelgenerator/Illustrations/original_teo2_c2.png">
       </td>
     </tr>
   </tbody>
