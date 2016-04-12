@@ -129,3 +129,8 @@ For the sake of reproducability, we uploaded the cases presented in the paper.
 
 The [**.gml**](https://en.wikipedia.org/wiki/Graph_Modelling_Language) graphical representation files can be opened and inspected by [yEd Graph Editor](https://www.yworks.com/products/yed/download).
 
+The **.als** logic problems are run with the following command:
+
+    run { } for exactly <<N>> util'object , 1 Int
+
+,where *N* represent the number of new objects, which is checked from 0 to 20.
