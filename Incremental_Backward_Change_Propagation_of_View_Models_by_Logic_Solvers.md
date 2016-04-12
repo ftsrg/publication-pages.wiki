@@ -24,23 +24,63 @@ There are some illustrations for the generated source models for three different
     </tr>
     <tr><td>1</td>
       <td>
-        <img alt="" src="https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/bx_modelgenerator/Illustrations/original_s1.png" style="height:296px; width:643px">
+        <img alt="" src="https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/bx_modelgenerator/Illustrations/original_s1.png">
       </td>
     </tr>
 
     <tr><td>2</td>
       <td>
-        <img alt="" src="https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/bx_modelgenerator/Illustrations/original_s2.png" style="height:296px; width:643px">
+        <img alt="" src="https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/bx_modelgenerator/Illustrations/original_s2.png">
       </td>
     </tr>
 
     <tr><td>3</td>
       <td>
-        <img alt="" src="https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/bx_modelgenerator/Illustrations/original_s3.png" style="height:296px; width:643px">
+        <img alt="" src="https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/bx_modelgenerator/Illustrations/original_s3.png">
       </td>
     </tr>
   </tbody>
 </table>
 
-* **4.** The view models are derived, which creates in a dataflow model with 2×**s** **Hosts** and 2×**s** **InformationTypes** 4×**s** dataflow references, and an event ordering model with 1 **Init**, 1 **Finish** , 6×**s** **Activities** and 10×**s** **after** references.
+* **4.** The view models are derived, which creates in a dataflow model with 2×**s** **Hosts** and 2×**s** **InformationTypes** 4×**s** dataflow references, and an event ordering model with 1 **Init**, 1 **Finish**, 6×**s** **Activities** and 10×**s** **after** references.
 
+Therefore the previously mentioned models are transformed to the following view models:
+<table border="1" cellpadding="1" cellspacing="1">
+  <tbody>
+    <tr>
+      <td><b>s</b></td><td>Dataflow view</td><td>Event Ordering view</td>
+    </tr>
+    <tr><td>1</td>
+      <td>
+        <img alt="" src="https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/bx_modelgenerator/Illustrations/original_tdf1.png">
+      </td>
+      <td>
+        <img alt="" src="https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/bx_modelgenerator/Illustrations/original_teo1.png">
+      </td>
+    </tr>
+
+<tr>
+      <td><b>s</b></td><td>Dataflow view</td><td>Event Ordering view</td>
+    </tr>
+    <tr><td>2</td>
+      <td>
+        <img alt="" src="https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/bx_modelgenerator/Illustrations/original_tdf2.png">
+      </td>
+      <td>
+        <img alt="" src="https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/bx_modelgenerator/Illustrations/original_teo2.png">
+      </td>
+    </tr>
+
+<tr>
+      <td><b>s</b></td><td>Dataflow view</td><td>Event Ordering view</td>
+    </tr>
+    <tr><td>3</td>
+      <td>
+        <img alt="" src="https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/bx_modelgenerator/Illustrations/original_tdf3.png">
+      </td>
+      <td>
+        <img alt="" src="https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/bx_modelgenerator/Illustrations/original_teo3.png">
+      </td>
+    </tr>
+  </tbody>
+</table>
