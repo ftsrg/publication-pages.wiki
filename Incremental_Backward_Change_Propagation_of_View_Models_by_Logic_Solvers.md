@@ -9,7 +9,7 @@ forward transformation time is negligible (less than 1 second for the largest pr
 # Change propagation problem generator
 In order to measure the performance of our technique we extended the running example of the paper to a change
 propagation benchmark, which can be parametrized and scaled by the size (**s**) of the source model and the number of
-changes (**c**) in the views. We have created valid health care models in the following way:
+changes (**c**) in the views. We have created valid health care models in the following five steps:
 
 * **1.** First, a **Sensor** is created with a *PeriodicTrigger*.
 * **2.** Two **MeasurementType**s are added to the model, which are measured by two respective **Measure**s activated by the periodic trigger. Then two **Report**s are added to the model, which are triggered by two new **EventFinishedTriggers** waiting for the measurements of two different types. Then the result is reported to two newly created **Hosts**.
@@ -72,6 +72,33 @@ Therefore the previously mentioned models are transformed to the following view 
       </td>
       <td>
         <img alt="" src="https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/bx_modelgenerator/Illustrations/original_teo3.png">
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+* **5.**  Then finally, changes are applied to the view models: **c** MeasurementType and **c** **Host**s with their dataflow references are randomly removed from the first view model, and a new Action is added to the event ordering view.
+
+There are two size 2 models with *c*=1 and *c=2*:
+<table border="1" cellpadding="1" cellspacing="1">
+  <tbody>
+    <tr>
+      <td><b>c</b></td><td>Dataflow view</td><td>Event Ordering view</td>
+    </tr>
+    <tr><td>1</td>
+      <td>
+        <img alt="" src="https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/bx_modelgenerator/Illustrations/original_tdf1.png">
+      </td>
+      <td>
+        <img alt="" src="https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/bx_modelgenerator/Illustrations/original_teo1.png">
+      </td>
+    </tr>
+    <tr><td>2</td>
+      <td>
+        <img alt="" src="https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/bx_modelgenerator/Illustrations/original_tdf2.png">
+      </td>
+      <td>
+        <img alt="" src="https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/bx_modelgenerator/Illustrations/original_teo2.png">
       </td>
     </tr>
   </tbody>
