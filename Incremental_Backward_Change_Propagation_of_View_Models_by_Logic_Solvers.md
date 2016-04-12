@@ -16,7 +16,7 @@ changes (**c**) in the views. We have created valid health care models in the fo
 * **3.** Step 2 is repeated **s** times, which means that the model
 has 2×**s** **MeasurementType**s, 4×**s** **Measure**s, 2×**s** **Report**s, 2×**s** **EventFinishedTrigger**s and 2×**s** **Host**s.
 
-There are some illustration for the generated source models for three different sizes:
+There are some illustrations for the generated source models for three different sizes:
 <table border="1" cellpadding="1" cellspacing="1">
   <tbody>
     <tr>
@@ -43,3 +43,4 @@ There are some illustration for the generated source models for three different 
 </table>
 
 * **4.** The view models are derived, which creates in a dataflow model with 2×**s** **Hosts** and 2×**s** **InformationTypes** 4×**s** dataflow references, and an event ordering model with 1 **Init**, 1 **Finish** , 6×**s** **Activities** and 10×**s** **after** references.
+
