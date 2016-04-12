@@ -117,6 +117,7 @@ For the sake of reproducability, we present the measured cases presented in the 
 <table border="1" cellpadding="1" cellspacing="1">
   <tbody>
     <tr> <td><b>s</b></td> <td><b>c</b></td> <td>Folder</td> </tr>
-    <tr> <td>1</td><td>1</td> <td>Folder<\td> </tr>
+    <tr> <td>1</td><td>1</td> <td><a href="http://www.youtube.com/watch?feature=player_embedded&v=YOUTUBE_VIDEO_ID_HERE
+" target="_blank"></a><\td>Link to the folder</tr>
   </tbody>
 </table>
