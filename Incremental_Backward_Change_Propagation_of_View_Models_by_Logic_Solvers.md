@@ -127,4 +127,4 @@ For the sake of reproducability, we uploaded the cases presented in the paper.
     * **experiment-modified.gml** contains the visual representation of the affected part of the source model, where changing and removable parts are highlighted by coloring.
     * **problem.als** contains the alloy problem that generates valid source changes for the changed target models.
 
-The (**.gml**)[https://en.wikipedia.org/wiki/Graph_Modelling_Language] graphical representation files can be opened and inspected by (yEd Graph Editor)[https://www.yworks.com/products/yed/download].
+The [**.gml**](https://en.wikipedia.org/wiki/Graph_Modelling_Language) graphical representation files can be opened and inspected by [yEd Graph Editor](https://www.yworks.com/products/yed/download).
