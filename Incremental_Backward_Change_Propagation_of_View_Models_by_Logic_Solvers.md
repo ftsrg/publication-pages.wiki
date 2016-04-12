@@ -79,7 +79,7 @@ Therefore the previously mentioned models are transformed to the following view 
 
 * **5.**  Then finally, changes are applied to the view models: **c** MeasurementType and **c** **Host**s with their dataflow references are randomly removed from the first view model, and a new Action is added to the event ordering view.
 
-There are two size 2 models with *c*=1 and *c=2*:
+There are two size 2 models with *c*=1 and *c=2*, where red model elements are removed, and green are created by the change:
 <table border="1" cellpadding="1" cellspacing="1">
   <tbody>
     <tr>
@@ -103,3 +103,10 @@ There are two size 2 models with *c*=1 and *c=2*:
     </tr>
   </tbody>
 </table>
+
+As a result, we obtain non-trivial source and view models, while the random changes of the view model remain semantically meaningful.
+
+# Measurement Setup
+Each model generation task was executed on the generated healthcare change propagation problems using the [Alloy Analyzer](http://alloy.mit.edu/alloy/downloads/alloy4.2.jar) with SAT4j-solver (available at the link). Each change propagation problem is solved with our incremental solution which generates only the affected part in the source model. As a baseline, we compare it to a solution which generates full models for a view model. The full model generation is achieved as a corner case of the incremental generation where the changed view models are interpreted as if they were newly created, and no part of the source model is preserved.
+
+We measured the runtime of Alloy Analyzer, which consists of an initial conversion to a conjunctive normal form and then solving the SAT-problem by the back-end solver. We executed each measurement 5 times, then the average of the execution times was calculated. The measurements were executed with a 120 second timeout on an average personal computer.
