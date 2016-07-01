@@ -42,7 +42,7 @@ View models consist of only connected _virtual switches_ which abstract the inst
 
 <td>
 
-```@QueryBasedObject(eClass = "VirtualSwitch")```
+<pre>@QueryBasedObject(eClass = "VirtualSwitch")</pre>
 
 </td>
 
@@ -54,12 +54,12 @@ View models consist of only connected _virtual switches_ which abstract the inst
 
 <td>
 
-```
+<pre>
 pattern virtualSwitches(switchElement : Switch)
 {
 	neg find switchesInFailure(switchElement);
 }
-```
+</pre>
 
 </td>
 
@@ -87,11 +87,11 @@ pattern virtualSwitches(switchElement : Switch)
 
 <td>
 
-```
+<pre>
 @TraceLookup(source = trg, target = t)
 @TraceLookup(source = src, target = s)
 @QueryBasedFeature(source = s, target = t, feature = "connectedTo")
-```
+</pre>
 </td>
 
 </tr>
@@ -102,14 +102,14 @@ pattern virtualSwitches(switchElement : Switch)
 
 <td>
 
-```
+<pre>
 pattern connectedTo(src : Switch, trg : Switch)
 {
 	find connectedSwitches(s,t);
 	neg find switchesInFailure(s);
 	neg find switchesInFailure(t);
 }
-```
+</pre>
 
 </td>
 
@@ -135,10 +135,10 @@ pattern connectedTo(src : Switch, trg : Switch)
 
 <td>
 
-```
+<pre>
 @TraceLookup(source = src, target = s)
 @QueryBasedFeature(source = s, target = c, feature = "CountConnectedInFailure")
-```
+</pre>
 
 </td>
 
@@ -150,12 +150,12 @@ pattern connectedTo(src : Switch, trg : Switch)
 
 <td>
 
-```
+<pre>
 pattern countConnectedInFailure(src : Switch, c)
 {
 	c == count find connectedSwitchesInFailure(src, _);
 }
-```
+</pre>
 
 </td>
 
@@ -193,12 +193,12 @@ pattern countConnectedInFailure(src : Switch, c)
 
 <td>
 
-```
+<pre>
 pattern switchesInFailure(switchElement : Switch)
 {
 	Switch.Switch_actualState(switchElement, ::PointStateKind_FAILURE);
 }
-```
+</pre>
 
 </td>
 
@@ -226,12 +226,12 @@ pattern switchesInFailure(switchElement : Switch)
 
 <td>
 
-```
+<pre>
 pattern connectedSegments(source : Segment, target : Segment)
 {
 	Trackelement.TrackElement_connectsTo(source, target);
 }
-```
+</pre>
 
 </td>
 
@@ -259,7 +259,7 @@ pattern connectedSegments(source : Segment, target : Segment)
 
 <td>
 
-```
+<pre>
 pattern connectedSwitches(source : Switch, target : Switch) {
 	Trackelement.TrackElement_connectsTo(source, target);
 } or {
@@ -267,7 +267,7 @@ pattern connectedSwitches(source : Switch, target : Switch) {
 	find connectedSegments+(srcSegment, trgSegment);
 	Trackelement.TrackElement_connectsTo(trgSegment, target);
 }
-```
+</pre>
 
 </td>
 
@@ -295,13 +295,13 @@ pattern connectedSwitches(source : Switch, target : Switch) {
 
 <td>
 
-```
+<pre>
 pattern connectedSwitchesInFailure(source : Switch, target : Switch) {
 	find connectedSwitches(source, target);
 	neg find switchesInFailure(source);
 	find switchesInFailure(target);
 }
-```
+</pre>
 
 </td>
 
