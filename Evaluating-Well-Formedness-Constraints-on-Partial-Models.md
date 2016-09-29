@@ -248,12 +248,6 @@ pattern mayReference_regions(p, s, t) {
 } or {
 	find mustReference_regions(p, s, t);
 }
-
-pattern x(y) {
-	a == 3;
-	b == 2;
-	y == eval(a + b);
-}
 ```
 
 ## Equivalence Indexers
@@ -275,7 +269,107 @@ pattern mayEqual(p,e1,e2) {
 # Pattern transformation
 
 ```java
+pattern entryInRegion(r : Region, e : Entry) {
+	Region.vertices(r, e);
+}
 
+@Constraint(severity="error", message="error", key = {r})
+pattern noEntryInRegion(r : Region) {
+	neg find entryInRegion(r, _);
+}
+
+@Constraint(severity="error", message="error", key = {r})
+pattern multipleEntryInRegion(r) {
+	find entryInRegion(r, e1);
+	find entryInRegion(r, e2);
+	e1 != e2;
+}
+
+pattern transition(t, src, trg) {
+	Transition.source(t, src);
+	Transition.target(t, trg);
+}
+
+@Constraint(severity="error", message="error", key = {e})
+pattern incomingToEntry(t, e : Entry) {
+	find transition(t, _, e);
+}
+
+@Constraint(severity="error", message="error", key = {e})
+pattern noOutgoingTransitionFromEntry(e : Entry) {
+	neg find transition(_, e, _);
+}
+
+@Constraint(severity="error", message="error", key = {e})
+pattern multipleTransitionFromEntry(e : Entry, t1, t2) {
+	find transition(t1, e, _);
+	find transition(t2, e, _);
+	t1 != t2;
+}
+
+@Constraint(severity="error", message="error", key = {e})
+pattern outgoingTrainsitionToDifferentRegion(e : Entry, trg) {
+	find transition(_, e, trg);
+	Region.vertices(r1, e);
+	Region.vertices(r2, trg);
+	r1 != r2;
+}
+
+@Constraint(severity="error", message="error", key = {s})
+pattern hasNoIncomingOrOutgoing(s : Synchronization) {
+	neg find transition(_, _, s);
+} or {
+	neg find transition(_, s, _);
+}
+
+pattern hasMultipleOutgoingTrainsition(v) {
+	find transition(_, v, trg1);
+	find transition(_, v, trg2);
+	trg1 != trg2;
+}
+
+pattern hasMultipleIncomingTrainsition(v) {
+	find transition(_, src1, v);
+	find transition(_, src2, v);
+	src1 != src2;
+}
+
+@Constraint(severity="error", message="error", key = {s})
+pattern notSynchronizingStates(s : Synchronization) {
+	neg find hasMultipleOutgoingTrainsition(s);
+	neg find hasMultipleIncomingTrainsition(s);
+}
+
+@Constraint(severity="error", message="error", key = {s})
+pattern SynchronizedVerticesInSameRegion(s : Synchronization, v1, v2) {
+	find transition(t, v1, s);
+	find transition(t, v2, s);
+	Region.vertices(r, v1);
+	Region.vertices(r, v2);
+} or {
+	find transition(t, s, v1);
+	find transition(t, s, v2);
+	Region.vertices(r, v1);
+	Region.vertices(r, v2);
+}
+
+@Constraint(severity="error", message="error", key = {s})
+pattern SynchronizedRegionsAreNotSiblings(s : Synchronization, v1, v2) {
+	find transition(t, v1, s);
+	find transition(t, v2, s);
+	CompositeElement.regions.vertices(r1, v1);
+	CompositeElement.regions.vertices(r2, v2);
+	r1 != r2;
+} or {
+	find transition(t, s, v1);
+	find transition(t, s, v2);
+	CompositeElement.regions.vertices(r1, v1);
+	CompositeElement.regions.vertices(r2, v2);
+	r1 != r2;
+}
+```
+
+```java
 // Must and May queries for hu.bme.mit.inf.dslreasoner.partialsnapshot_mavo.yakindu.entryInRegion
 pattern mustPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_entryInRegion(pm___,r,e)
 {
