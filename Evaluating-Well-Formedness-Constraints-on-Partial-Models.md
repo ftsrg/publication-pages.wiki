@@ -4,7 +4,11 @@ This page is dedicated to present the results of the paper **"Evaluating Well-Fo
 
 We illustrated our approach on a partial metamodel of Yakindu statechart modeling tool developed by Itemis. The partial metamodel we used is illustrated below:
 
+![](https://github.com/FTSRG/publication-pages/wiki/WfOnPartialModels/yakindu_class.png)
 
+The previous metamodel is extended with an additional annotations in oreder to represent partial models. The metamodel for partial modeling is visible below:
+
+![](https://github.com/FTSRG/publication-pages/wiki/WfOnPartialModels/yakindu_class.png)
 
 We generated both a may- and a must-approximation from the graph pattern of
 the designated constraint, and we evaluated those patterns on sample prototypical
