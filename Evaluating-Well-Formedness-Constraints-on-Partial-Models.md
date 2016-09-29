@@ -151,24 +151,6 @@ pattern mustReference_regions(p, s, t) {
 	PartialModel.elements(p, s); PartialModel.elements(p, t); CompositeElement.regions(s, t);
 }
 
-pattern mustContains2(s,t)
-	{ find mustReference_outgoingTransitions(_,s,t);
-	 }or
-	{ find mustReference_vertices(_,s,t);
-	 }or
-	{ find mustReference_regions(_,s,t);
-	 }
-pattern mustContains3(p,s,t)
-			{ find mustReference_outgoingTransitions(p,s,t);
-			 }or
-			{ find mustReference_vertices(p,s,t);
-			 }or
-			{ find mustReference_regions(p,s,t);
-			 }
-pattern mustTransitiveContains(s,t) {
-	find mustContains2+(s,t);
-}
-
 // May reference indexers
 pattern mayReference_incomingTransitions(p, s, t) {
 	// If the model is openworld, any two object with the correct types can be connected with the reference
@@ -247,6 +229,27 @@ pattern mayReference_regions(p, s, t) {
 	neg find mustTransitiveContains(t,s);
 } or {
 	find mustReference_regions(p, s, t);
+}
+```
+
+## Containment Inxexers
+```java
+pattern mustContains2(s,t)
+{ find mustReference_outgoingTransitions(_,s,t);
+}or
+{ find mustReference_vertices(_,s,t);
+}or
+{ find mustReference_regions(_,s,t);
+}
+pattern mustContains3(p,s,t)
+{ find mustReference_outgoingTransitions(p,s,t);
+}or
+{ find mustReference_vertices(p,s,t);
+}or
+{ find mustReference_regions(p,s,t);
+ }
+pattern mustTransitiveContains(s,t) {
+	find mustContains2+(s,t);
 }
 ```
 
