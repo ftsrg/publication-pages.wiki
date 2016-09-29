@@ -267,108 +267,16 @@ pattern mayEqual(p,e1,e2) {
 ```
 
 # Pattern transformation
+# Pattern transformation
 
+
+Original pattern:
 ```java
 pattern entryInRegion(r : Region, e : Entry) {
 	Region.vertices(r, e);
 }
-
-@Constraint(severity="error", message="error", key = {r})
-pattern noEntryInRegion(r : Region) {
-	neg find entryInRegion(r, _);
-}
-
-@Constraint(severity="error", message="error", key = {r})
-pattern multipleEntryInRegion(r) {
-	find entryInRegion(r, e1);
-	find entryInRegion(r, e2);
-	e1 != e2;
-}
-
-pattern transition(t, src, trg) {
-	Transition.source(t, src);
-	Transition.target(t, trg);
-}
-
-@Constraint(severity="error", message="error", key = {e})
-pattern incomingToEntry(t, e : Entry) {
-	find transition(t, _, e);
-}
-
-@Constraint(severity="error", message="error", key = {e})
-pattern noOutgoingTransitionFromEntry(e : Entry) {
-	neg find transition(_, e, _);
-}
-
-@Constraint(severity="error", message="error", key = {e})
-pattern multipleTransitionFromEntry(e : Entry, t1, t2) {
-	find transition(t1, e, _);
-	find transition(t2, e, _);
-	t1 != t2;
-}
-
-@Constraint(severity="error", message="error", key = {e})
-pattern outgoingTrainsitionToDifferentRegion(e : Entry, trg) {
-	find transition(_, e, trg);
-	Region.vertices(r1, e);
-	Region.vertices(r2, trg);
-	r1 != r2;
-}
-
-@Constraint(severity="error", message="error", key = {s})
-pattern hasNoIncomingOrOutgoing(s : Synchronization) {
-	neg find transition(_, _, s);
-} or {
-	neg find transition(_, s, _);
-}
-
-pattern hasMultipleOutgoingTrainsition(v) {
-	find transition(_, v, trg1);
-	find transition(_, v, trg2);
-	trg1 != trg2;
-}
-
-pattern hasMultipleIncomingTrainsition(v) {
-	find transition(_, src1, v);
-	find transition(_, src2, v);
-	src1 != src2;
-}
-
-@Constraint(severity="error", message="error", key = {s})
-pattern notSynchronizingStates(s : Synchronization) {
-	neg find hasMultipleOutgoingTrainsition(s);
-	neg find hasMultipleIncomingTrainsition(s);
-}
-
-@Constraint(severity="error", message="error", key = {s})
-pattern SynchronizedVerticesInSameRegion(s : Synchronization, v1, v2) {
-	find transition(t, v1, s);
-	find transition(t, v2, s);
-	Region.vertices(r, v1);
-	Region.vertices(r, v2);
-} or {
-	find transition(t, s, v1);
-	find transition(t, s, v2);
-	Region.vertices(r, v1);
-	Region.vertices(r, v2);
-}
-
-@Constraint(severity="error", message="error", key = {s})
-pattern SynchronizedRegionsAreNotSiblings(s : Synchronization, v1, v2) {
-	find transition(t, v1, s);
-	find transition(t, v2, s);
-	CompositeElement.regions.vertices(r1, v1);
-	CompositeElement.regions.vertices(r2, v2);
-	r1 != r2;
-} or {
-	find transition(t, s, v1);
-	find transition(t, s, v2);
-	CompositeElement.regions.vertices(r1, v1);
-	CompositeElement.regions.vertices(r2, v2);
-	r1 != r2;
-}
 ```
-
+Approximated pattern:
 ```java
 // Must and May queries for hu.bme.mit.inf.dslreasoner.partialsnapshot_mavo.yakindu.entryInRegion
 pattern mustPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_entryInRegion(pm___,r,e)
@@ -391,6 +299,17 @@ pattern mayPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_entry
 	find mayReference_vertices(pm___,r,virtual0);
 	find mayEqual(pm___,virtual0,e);
 }
+```
+
+Original pattern:
+```java
+@Constraint(severity="error", message="error", key = {r})
+pattern noEntryInRegion(r : Region) {
+	neg find entryInRegion(r, _);
+}
+```
+Approximated pattern:
+```java
 // Must and May queries for hu.bme.mit.inf.dslreasoner.partialsnapshot_mavo.yakindu.noEntryInRegion
 pattern mustPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_noEntryInRegion(pm___,r)
 {
@@ -404,6 +323,19 @@ pattern mayPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_noEnt
 	// r is exported
 	neg find mustPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_entryInRegion(pm___,r,_0);
 }
+```
+
+Original pattern:
+```java
+@Constraint(severity="error", message="error", key = {r})
+pattern multipleEntryInRegion(r) {
+	find entryInRegion(r, e1);
+	find entryInRegion(r, e2);
+	e1 != e2;
+}
+```
+Approximated pattern:
+```java
 // Must and May queries for hu.bme.mit.inf.dslreasoner.partialsnapshot_mavo.yakindu.multipleEntryInRegion
 pattern mustPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_multipleEntryInRegion(pm___,r)
 {
@@ -419,6 +351,17 @@ pattern mayPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_multi
 	find mayPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_entryInRegion(pm___,r,e2);
 	neg find mustEqual(pm___,e1,e2);
 }
+```
+
+Original pattern:
+```java
+pattern transition(t, src, trg) {
+	Transition.source(t, src);
+	Transition.target(t, trg);
+}
+```
+Approximated pattern:
+```java
 // Must and May queries for hu.bme.mit.inf.dslreasoner.partialsnapshot_mavo.yakindu.transition
 pattern mustPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_transition(pm___,t,src,trg)
 {
@@ -444,6 +387,17 @@ pattern mayPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_trans
 	find mayReference_target(pm___,t,virtual1);
 	find mayEqual(pm___,virtual1,trg);
 }
+```
+
+Original pattern:
+```java
+@Constraint(severity="error", message="error", key = {e})
+pattern incomingToEntry(t, e : Entry) {
+	find transition(t, _, e);
+}
+```
+Approximated pattern:
+```java
 // Must and May queries for hu.bme.mit.inf.dslreasoner.partialsnapshot_mavo.yakindu.incomingToEntry
 pattern mustPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_incomingToEntry(pm___,t,e)
 {
@@ -459,6 +413,17 @@ pattern mayPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_incom
 	// e is exported
 	find mayPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_transition(pm___,t,_0,e);
 }
+```
+
+Original pattern:
+```java
+@Constraint(severity="error", message="error", key = {e})
+pattern noOutgoingTransitionFromEntry(e : Entry) {
+	neg find transition(_, e, _);
+}
+```
+Approximated pattern:
+```java
 // Must and May queries for hu.bme.mit.inf.dslreasoner.partialsnapshot_mavo.yakindu.noOutgoingTransitionFromEntry
 pattern mustPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_noOutgoingTransitionFromEntry(pm___,e)
 {
@@ -472,6 +437,19 @@ pattern mayPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_noOut
 	// e is exported
 	neg find mustPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_transition(pm___,_0,e,_1);
 }
+```
+
+Original pattern:
+```java
+@Constraint(severity="error", message="error", key = {e})
+pattern multipleTransitionFromEntry(e : Entry, t1, t2) {
+	find transition(t1, e, _);
+	find transition(t2, e, _);
+	t1 != t2;
+}
+```
+Approximated pattern:
+```java
 // Must and May queries for hu.bme.mit.inf.dslreasoner.partialsnapshot_mavo.yakindu.multipleTransitionFromEntry
 pattern mustPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_multipleTransitionFromEntry(pm___,e,t1,t2)
 {
@@ -493,6 +471,20 @@ pattern mayPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_multi
 	find mayPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_transition(pm___,t2,e,_1);
 	neg find mustEqual(pm___,t1,t2);
 }
+```
+
+Original pattern:
+```java
+@Constraint(severity="error", message="error", key = {e})
+pattern outgoingTrainsitionToDifferentRegion(e : Entry, trg) {
+	find transition(_, e, trg);
+	Region.vertices(r1, e);
+	Region.vertices(r2, trg);
+	r1 != r2;
+}
+```
+Approximated pattern:
+```java
 // Must and May queries for hu.bme.mit.inf.dslreasoner.partialsnapshot_mavo.yakindu.outgoingTrainsitionToDifferentRegion
 pattern mustPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_outgoingTrainsitionToDifferentRegion(pm___,e,trg)
 {
@@ -522,6 +514,19 @@ pattern mayPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_outgo
 	find mayEqual(pm___,virtual1,trg);
 	neg find mustEqual(pm___,r1,r2);
 }
+```
+
+Original pattern:
+```java
+@Constraint(severity="error", message="error", key = {s})
+pattern hasNoIncomingOrOutgoing(s : Synchronization) {
+	neg find transition(_, _, s);
+} or {
+	neg find transition(_, s, _);
+}
+```
+Approximated pattern:
+```java
 // Must and May queries for hu.bme.mit.inf.dslreasoner.partialsnapshot_mavo.yakindu.hasNoIncomingOrOutgoing
 pattern mustPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_hasNoIncomingOrOutgoing(pm___,s)
 {
@@ -543,21 +548,18 @@ pattern mayPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_hasNo
 	// s is exported
 	neg find mustPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_transition(pm___,_0,s,_1);
 }
-// Must and May queries for hu.bme.mit.inf.dslreasoner.partialsnapshot_mavo.yakindu.hasMultipleIncomingTrainsition
-pattern mustPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_hasMultipleIncomingTrainsition(pm___,v)
-{
-	// v is exported
-	find mustPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_transition(pm___,_0,src1,v);
-	find mustPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_transition(pm___,_1,src2,v);
-	neg find mayEqual(pm___,src1,src2);
+```
+
+Original pattern:
+```java
+pattern hasMultipleOutgoingTrainsition(v) {
+	find transition(_, v, trg1);
+	find transition(_, v, trg2);
+	trg1 != trg2;
 }
-pattern mayPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_hasMultipleIncomingTrainsition(pm___,v)
-{
-	// v is exported
-	find mayPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_transition(pm___,_0,src1,v);
-	find mayPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_transition(pm___,_1,src2,v);
-	neg find mustEqual(pm___,src1,src2);
-}
+```
+Approximated pattern:
+```java
 // Must and May queries for hu.bme.mit.inf.dslreasoner.partialsnapshot_mavo.yakindu.hasMultipleOutgoingTrainsition
 pattern mustPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_hasMultipleOutgoingTrainsition(pm___,v)
 {
@@ -573,6 +575,45 @@ pattern mayPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_hasMu
 	find mayPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_transition(pm___,_1,v,trg2);
 	neg find mustEqual(pm___,trg1,trg2);
 }
+```
+
+Original pattern:
+```java
+pattern hasMultipleIncomingTrainsition(v) {
+	find transition(_, src1, v);
+	find transition(_, src2, v);
+	src1 != src2;
+}
+```
+Approximated pattern:
+```java
+// Must and May queries for hu.bme.mit.inf.dslreasoner.partialsnapshot_mavo.yakindu.hasMultipleIncomingTrainsition
+pattern mustPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_hasMultipleIncomingTrainsition(pm___,v)
+{
+	// v is exported
+	find mustPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_transition(pm___,_0,src1,v);
+	find mustPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_transition(pm___,_1,src2,v);
+	neg find mayEqual(pm___,src1,src2);
+}
+pattern mayPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_hasMultipleIncomingTrainsition(pm___,v)
+{
+	// v is exported
+	find mayPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_transition(pm___,_0,src1,v);
+	find mayPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_transition(pm___,_1,src2,v);
+	neg find mustEqual(pm___,src1,src2);
+}
+```
+
+Original pattern:
+```java
+@Constraint(severity="error", message="error", key = {s})
+pattern notSynchronizingStates(s : Synchronization) {
+	neg find hasMultipleOutgoingTrainsition(s);
+	neg find hasMultipleIncomingTrainsition(s);
+}
+```
+Approximated pattern:
+```java
 // Must and May queries for hu.bme.mit.inf.dslreasoner.partialsnapshot_mavo.yakindu.notSynchronizingStates
 pattern mustPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_notSynchronizingStates(pm___,s)
 {
@@ -588,6 +629,25 @@ pattern mayPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_notSy
 	neg find mustPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_hasMultipleOutgoingTrainsition(pm___,s);
 	neg find mustPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_hasMultipleIncomingTrainsition(pm___,s);
 }
+```
+
+Original patter:
+```java
+@Constraint(severity="error", message="error", key = {s})
+pattern SynchronizedVerticesInSameRegion(s : Synchronization, v1, v2) {
+	find transition(t, v1, s);
+	find transition(t, v2, s);
+	Region.vertices(r, v1);
+	Region.vertices(r, v2);
+} or {
+	find transition(t, s, v1);
+	find transition(t, s, v2);
+	Region.vertices(r, v1);
+	Region.vertices(r, v2);
+}
+```
+Approximated patterns
+```java
 // Must and May queries for hu.bme.mit.inf.dslreasoner.partialsnapshot_mavo.yakindu.SynchronizedVerticesInSameRegion
 pattern mustPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_SynchronizedVerticesInSameRegion(pm___,s,v1,v2)
 {
@@ -617,34 +677,27 @@ pattern mustPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_Sync
 	find mustReference_vertices(pm___,r,virtual1);
 	find mustEqual(pm___,virtual1,v2);
 }
-pattern mayPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_SynchronizedVerticesInSameRegion(pm___,s,v1,v2)
-{
-	find mayType_Synchronization(pm___,s);
-	// s is exported
-	// v1 is exported
-	// v2 is exported
-	find mayPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_transition(pm___,t,v1,s);
-	find mayPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_transition(pm___,t,v2,s);
-	find mayType_Region(pm___,r);
-	find mayReference_vertices(pm___,r,virtual0);
-	find mayEqual(pm___,virtual0,v1);
-	find mayType_Region(pm___,r);
-	find mayReference_vertices(pm___,r,virtual1);
-	find mayEqual(pm___,virtual1,v2);
-}or{
-	find mayType_Synchronization(pm___,s);
-	// s is exported
-	// v1 is exported
-	// v2 is exported
-	find mayPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_transition(pm___,t,s,v1);
-	find mayPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_transition(pm___,t,s,v2);
-	find mayType_Region(pm___,r);
-	find mayReference_vertices(pm___,r,virtual0);
-	find mayEqual(pm___,virtual0,v1);
-	find mayType_Region(pm___,r);
-	find mayReference_vertices(pm___,r,virtual1);
-	find mayEqual(pm___,virtual1,v2);
+```
+
+Original pattern:
+```java
+@Constraint(severity="error", message="error", key = {s})
+pattern SynchronizedRegionsAreNotSiblings(s : Synchronization, v1, v2) {
+	find transition(t, v1, s);
+	find transition(t, v2, s);
+	CompositeElement.regions.vertices(r1, v1);
+	CompositeElement.regions.vertices(r2, v2);
+	r1 != r2;
+} or {
+	find transition(t, s, v1);
+	find transition(t, s, v2);
+	CompositeElement.regions.vertices(r1, v1);
+	CompositeElement.regions.vertices(r2, v2);
+	r1 != r2;
 }
+```
+Approximated pattern:
+```java
 // Must and May queries for hu.bme.mit.inf.dslreasoner.partialsnapshot_mavo.yakindu.SynchronizedRegionsAreNotSiblings
 pattern mustPattern_hu_bme_mit_inf_dslreasoner_partialsnapshot_mavo_yakindu_SynchronizedRegionsAreNotSiblings(pm___,s,v1,v2)
 {
