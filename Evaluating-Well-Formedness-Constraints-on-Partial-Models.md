@@ -30,7 +30,18 @@ the designated constraint, and we evaluated those patterns on sample prototypica
 instance models. The correctness of the generation was established by manually
 inspecting the retrieved result set of the may and must patterns.
 
-*Base indexing patterns
+The construction of the over- and under-approximated patterns is separated into
+two layers: (1) first a uncertain property indexer collects the possible variations
+of model properties (like objects and references), and (2) an uncertain pattern
+layer that combines those uncertain properties into over- and under-approximated
+patterns. This section presents the uncertain property indexer.
+
+# Base Type Indexers
+
+First, base indexing patterns are generated to collect the basic properties of an instance model (types, references and equivalence) with must and may modalities.
+
+## Generated type indexers
+
 ```java
 // Must type indexers
 pattern mustType_Pseudostate(p,e) {
@@ -63,9 +74,7 @@ pattern mustType_RegularState(p,e) {
 pattern mustType_CompositeElement(p,e) {
 	CompositeElement(e); PartialModel.elements(p,e);
 }
-pattern mustType_NamedElement(p,e) {
-	NamedElement(e); PartialModel.elements(p,e);
-}
+
 // May type indexers
 pattern mayType_Pseudostate(p,e) {
 	Pseudostate(e); PartialModel.newElements(p,e); PartialModel.openWorld(p,true);
@@ -117,12 +126,11 @@ pattern mayType_CompositeElement(p,e) {
 } or { 
 	find mustType_CompositeElement(p,e);
 }
-pattern mayType_NamedElement(p,e) {
-	NamedElement(e); PartialModel.newElements(p,e); PartialModel.openWorld(p,true);
-} or { 
-	find mustType_NamedElement(p,e);
-}
+```
 
+## Generated Reference Indexers
+
+```java
 // Must reference indexers
 pattern mustReference_incomingTransitions(p, s, t) {
 	PartialModel.elements(p, s); PartialModel.elements(p, t); Vertex.incomingTransitions(s, t);
@@ -246,7 +254,11 @@ pattern x(y) {
 	b == 2;
 	y == eval(a + b);
 }
+```
 
+## Equivalence Indexers
+
+```java
 pattern mustEqual(p,e1,e2) {
 	PartialModel.elements(p,e1);
 	e1 == e2;
@@ -259,6 +271,8 @@ pattern mayEqual(p,e1,e2) {
 	find mustEqual(p,e1,e2);
 }
 ```
+
+# Pattern transformation
 
 ```java
 
