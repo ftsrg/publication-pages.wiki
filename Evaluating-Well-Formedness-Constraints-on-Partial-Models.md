@@ -8,14 +8,29 @@ We illustrated our approach on a partial metamodel of Yakindu statechart modelin
 
 The previous metamodel is extended with an additional annotations in oreder to represent partial models. The metamodel for partial modeling is visible below:
 
-![](https://github.com/FTSRG/publication-pages/wiki/WfOnPartialModels/yakindu_class.png)
+![](https://github.com/FTSRG/publication-pages/wiki/WfOnPartialModels/mavo_class.png)
+
+This partial model representation has three important characteristics:
+* Reference elements represents the objects of the partial model. Our technique
+incorporates objects only if they are referred by the partial model with this
+reference. Thus it is easy to temporarily exclude elements from an existing
+model to create experimental variations of the model without modifying it.
+* A partial model contains additional symbolic (newly created) elements along
+the newElements reference. A new element in a may-match represents a new
+object that needs to be created (in a proper context) in order to satisfy the
+condition of the match. Typically, a partial model contains a new element for
+each concrete (non-abstract) object of the metamodel. However, the analysis
+can be restricted by removing objects, thus forbidding the creation of this
+kind of object.
+* The semantic interpretation of the partial model can be changed between
+open-world and close-world by setting sa boolean attribute openWorld.
 
 We generated both a may- and a must-approximation from the graph pattern of
 the designated constraint, and we evaluated those patterns on sample prototypical
 instance models. The correctness of the generation was established by manually
 inspecting the retrieved result set of the may and must patterns.
 
-* Base indexing patterns
+*Base indexing patterns
 ```java
 // Must type indexers
 pattern mustType_Pseudostate(p,e) {
