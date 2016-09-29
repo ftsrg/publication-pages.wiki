@@ -12,6 +12,234 @@ instance models. The correctness of the generation was established by manually
 inspecting the retrieved result set of the may and must patterns.
 
 * Base indexing patterns
+```java
+// Must type indexers
+pattern mustType_Pseudostate(p,e) {
+	Pseudostate(e); PartialModel.elements(p,e);
+}
+pattern mustType_Vertex(p,e) {
+	Vertex(e); PartialModel.elements(p,e);
+}
+pattern mustType_Region(p,e) {
+	Region(e); PartialModel.elements(p,e);
+}
+pattern mustType_Transition(p,e) {
+	Transition(e); PartialModel.elements(p,e);
+}
+pattern mustType_Statechart(p,e) {
+	Statechart(e); PartialModel.elements(p,e);
+}
+pattern mustType_Entry(p,e) {
+	Entry(e); PartialModel.elements(p,e);
+}
+pattern mustType_Synchronization(p,e) {
+	Synchronization(e); PartialModel.elements(p,e);
+}
+pattern mustType_State(p,e) {
+	State(e); PartialModel.elements(p,e);
+}
+pattern mustType_RegularState(p,e) {
+	RegularState(e); PartialModel.elements(p,e);
+}
+pattern mustType_CompositeElement(p,e) {
+	CompositeElement(e); PartialModel.elements(p,e);
+}
+pattern mustType_NamedElement(p,e) {
+	NamedElement(e); PartialModel.elements(p,e);
+}
+// May type indexers
+pattern mayType_Pseudostate(p,e) {
+	Pseudostate(e); PartialModel.newElements(p,e); PartialModel.openWorld(p,true);
+} or { 
+	find mustType_Pseudostate(p,e);
+}
+pattern mayType_Vertex(p,e) {
+	Vertex(e); PartialModel.newElements(p,e); PartialModel.openWorld(p,true);
+} or { 
+	find mustType_Vertex(p,e);
+}
+pattern mayType_Region(p,e) {
+	Region(e); PartialModel.newElements(p,e); PartialModel.openWorld(p,true);
+} or { 
+	find mustType_Region(p,e);
+}
+pattern mayType_Transition(p,e) {
+	Transition(e); PartialModel.newElements(p,e); PartialModel.openWorld(p,true);
+} or { 
+	find mustType_Transition(p,e);
+}
+pattern mayType_Statechart(p,e) {
+	Statechart(e); PartialModel.newElements(p,e); PartialModel.openWorld(p,true);
+} or { 
+	find mustType_Statechart(p,e);
+}
+pattern mayType_Entry(p,e) {
+	Entry(e); PartialModel.newElements(p,e); PartialModel.openWorld(p,true);
+} or { 
+	find mustType_Entry(p,e);
+}
+pattern mayType_Synchronization(p,e) {
+	Synchronization(e); PartialModel.newElements(p,e); PartialModel.openWorld(p,true);
+} or { 
+	find mustType_Synchronization(p,e);
+}
+pattern mayType_State(p,e) {
+	State(e); PartialModel.newElements(p,e); PartialModel.openWorld(p,true);
+} or { 
+	find mustType_State(p,e);
+}
+pattern mayType_RegularState(p,e) {
+	RegularState(e); PartialModel.newElements(p,e); PartialModel.openWorld(p,true);
+} or { 
+	find mustType_RegularState(p,e);
+}
+pattern mayType_CompositeElement(p,e) {
+	CompositeElement(e); PartialModel.newElements(p,e); PartialModel.openWorld(p,true);
+} or { 
+	find mustType_CompositeElement(p,e);
+}
+pattern mayType_NamedElement(p,e) {
+	NamedElement(e); PartialModel.newElements(p,e); PartialModel.openWorld(p,true);
+} or { 
+	find mustType_NamedElement(p,e);
+}
+
+// Must reference indexers
+pattern mustReference_incomingTransitions(p, s, t) {
+	PartialModel.elements(p, s); PartialModel.elements(p, t); Vertex.incomingTransitions(s, t);
+}
+pattern mustReference_outgoingTransitions(p, s, t) {
+	PartialModel.elements(p, s); PartialModel.elements(p, t); Vertex.outgoingTransitions(s, t);
+}
+pattern mustReference_vertices(p, s, t) {
+	PartialModel.elements(p, s); PartialModel.elements(p, t); Region.vertices(s, t);
+}
+pattern mustReference_target(p, s, t) {
+	PartialModel.elements(p, s); PartialModel.elements(p, t); Transition.target(s, t);
+}
+pattern mustReference_source(p, s, t) {
+	PartialModel.elements(p, s); PartialModel.elements(p, t); Transition.source(s, t);
+}
+pattern mustReference_regions(p, s, t) {
+	PartialModel.elements(p, s); PartialModel.elements(p, t); CompositeElement.regions(s, t);
+}
+
+pattern mustContains2(s,t)
+	{ find mustReference_outgoingTransitions(_,s,t);
+	 }or
+	{ find mustReference_vertices(_,s,t);
+	 }or
+	{ find mustReference_regions(_,s,t);
+	 }
+pattern mustContains3(p,s,t)
+			{ find mustReference_outgoingTransitions(p,s,t);
+			 }or
+			{ find mustReference_vertices(p,s,t);
+			 }or
+			{ find mustReference_regions(p,s,t);
+			 }
+pattern mustTransitiveContains(s,t) {
+	find mustContains2+(s,t);
+}
+
+// May reference indexers
+pattern mayReference_incomingTransitions(p, s, t) {
+	// If the model is openworld, any two object with the correct types can be connected with the reference
+	PartialModel.openWorld(p,true);find mayType_Vertex(p,s);
+	find mayType_Transition(p,t);
+	// There are "numberOfExistingReferences" currently existing instances of the reference to the target,
+	// the upper bound of the opposite reference multiplicity should be considered.
+	numberOfExistingOppositeReferences == count find mustReference_incomingTransitions(p, _, t);
+	check(numberOfExistingOppositeReferences < 1);
+} or {
+	find mustReference_incomingTransitions(p, s, t);
+}
+pattern mayReference_outgoingTransitions(p, s, t) {
+	// If the model is openworld, any two object with the correct types can be connected with the reference
+	PartialModel.openWorld(p,true);find mayType_Vertex(p,s);
+	find mayType_Transition(p,t);
+	// There are "numberOfExistingReferences" currently existing instances of the reference to the target,
+	// the upper bound of the opposite reference multiplicity should be considered.
+	numberOfExistingOppositeReferences == count find mustReference_outgoingTransitions(p, _, t);
+	check(numberOfExistingOppositeReferences < 1);
+	// The reference is containment, then a new reference cannot be create if:
+	// 1. Multiple parents
+	neg find mustContains3(p,_,t);
+	// 2. Circle in the containment hierarchy
+	neg find mustTransitiveContains(t,s);
+} or {
+	find mustReference_outgoingTransitions(p, s, t);
+}
+pattern mayReference_vertices(p, s, t) {
+	// If the model is openworld, any two object with the correct types can be connected with the reference
+	PartialModel.openWorld(p,true);find mayType_Region(p,s);
+	find mayType_Vertex(p,t);
+	// The reference is containment, then a new reference cannot be create if:
+	// 1. Multiple parents
+	neg find mustContains3(p,_,t);
+	// 2. Circle in the containment hierarchy
+	neg find mustTransitiveContains(t,s);
+} or {
+	find mustReference_vertices(p, s, t);
+}
+pattern mayReference_target(p, s, t) {
+	// If the model is openworld, any two object with the correct types can be connected with the reference
+	PartialModel.openWorld(p,true);find mayType_Transition(p,s);
+	find mayType_Vertex(p,t);
+	// There are "numberOfExistingReferences" currently existing instances of the reference from the source,
+	// the upper bound of the multiplicity should be considered.
+	numberOfExistingReferences == count find mustReference_target(p, s, _);
+	check(numberOfExistingReferences < 1);
+} or {
+	find mustReference_target(p, s, t);
+}
+pattern mayReference_source(p, s, t) {
+	// If the model is openworld, any two object with the correct types can be connected with the reference
+	PartialModel.openWorld(p,true);find mayType_Transition(p,s);
+	find mayType_Vertex(p,t);
+	// There are "numberOfExistingReferences" currently existing instances of the reference from the source,
+	// the upper bound of the multiplicity should be considered.
+	numberOfExistingReferences == count find mustReference_source(p, s, _);
+	check(numberOfExistingReferences < 1);
+	// The eOpposite of the reference is containment, then a referebce cannot be created if
+	// 1. Multiple parents
+	neg find mustContains3(p,s,_);
+	// 2. Circle in the containment hierarchy
+	neg find mustTransitiveContains(s,t);
+} or {
+	find mustReference_source(p, s, t);
+}
+pattern mayReference_regions(p, s, t) {
+	// If the model is openworld, any two object with the correct types can be connected with the reference
+	PartialModel.openWorld(p,true);find mayType_CompositeElement(p,s);
+	find mayType_Region(p,t);
+	// The reference is containment, then a new reference cannot be create if:
+	// 1. Multiple parents
+	neg find mustContains3(p,_,t);
+	// 2. Circle in the containment hierarchy
+	neg find mustTransitiveContains(t,s);
+} or {
+	find mustReference_regions(p, s, t);
+}
+
+pattern x(y) {
+	a == 3;
+	b == 2;
+	y == eval(a + b);
+}
+
+pattern mustEqual(p,e1,e2) {
+	PartialModel.elements(p,e1);
+	e1 == e2;
+}
+pattern mayEqual(p,e1,e2) {
+	PartialModel.openWorld(p,true);
+	PartialModel.newElements(p,e2);
+	e1 == e2;
+} or {
+	find mustEqual(p,e1,e2);
+}
+```
 
 ```java
 
