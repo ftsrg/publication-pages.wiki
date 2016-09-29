@@ -11,3 +11,8 @@ the designated constraint, and we evaluated those patterns on sample prototypica
 instance models. The correctness of the generation was established by manually
 inspecting the retrieved result set of the may and must patterns. In the future, we
 intend to carry out a more systematic performance evaluation of the approach.
+
+```java
+pattern xxxx() {
+}
+```
