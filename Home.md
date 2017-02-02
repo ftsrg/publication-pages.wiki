@@ -54,6 +54,8 @@
 
 [[Evaluation of EMF Diff/Merge and EMF Compare]]
 
+[The Train Benchmark: cross-technology performance evaluation of continuous model queries](http://link.springer.com/article/10.1007/s10270-016-0571-8)
+
 ###Other
 
 [Realtime gesture recognition with Jnect and Esper](https://github.com/FTSRG/publication-pages/wiki/Realtime-gesture-recognition-with-Jnect-and-Esper)
