@@ -29,14 +29,14 @@ how those basic properties can be over- and under-approximated by appropriate
 graph patterns.
 
 ### Object existence
-First, the set of objects in a concertized model (*[[Objects]]*)
+First, the set of objects in a concertized model (*Objects*)
 are either objects that are present in the base graph model (referred to by ele-
 ments) or newly created objects (contained by new). As defined in Section 2.3, an
-object in the base model *[[B]]* not marked by may label must exist in every con-
-crete model, which makes them a good under-approximation for *o ∈ [[Objects]]*.
+object in the base model *B* not marked by may label must exist in every con-
+crete model, which makes them a good under-approximation for *o ∈ Objects*.
 Additionally, a concretization may contain (1) objects labelled by may, or (2)
 newly created objects represented by the prototype objects contained by new.
-This over-approximates the objects in *[[Objects]]*. Graph patterns calculating
+This over-approximates the objects in *Objects*. Graph patterns calculating
 those approximations are illustrated in Figure 4a.
 
 ```java
@@ -59,12 +59,12 @@ pattern mayExist(p,e){
 ### Equivalence
 An object of the base model not labeled by set will represent a
 unique single object in all concretizations. Therefore, variables o 1 and o 2 referring
-to this object must be equals (creating *[[o1 = o2 ]]*). For over-approximation there
+to this object must be equals (creating *o1 = o2 *). For over-approximation there
 are three other options: (1) an object labelled by set may still refer to a single
 object, (2) a var object may be merged to another object wit the same type thus
 making them equal, and two symbolic new object may refer to the same newly
 created one. Matching on those criteria makes a good over-approximation for
-*[[o1 = o2 ]]*. Patterns for equivalence checking are illustrated below.
+*o1 = o2 *. Patterns for equivalence checking are illustrated below.
 
 ```java
 pattern mustEqual(p,e1,e2) {
@@ -97,7 +97,7 @@ a type predicate can be simply evaluated by checking *C(o)*.
 ### References and Attributes.
 The indexing of potential and necessary ref-
 erences and attributes is a more complex, as illustrated in the pattern template
-in below. First, *[[R(s,t)]]* must hold if there is reference in the base model be-
+in below. First, *R(s,t)* must hold if there is reference in the base model be-
 tween two elements that must exist. However, possible pairs of objects included
 in an over-approximation of *R(s,t)* have to satisfy several structural constraints: (1) s and t are objects that may exist, (2) s and t have the
 correct types, (3) there must not be more outgoing references of type R from
