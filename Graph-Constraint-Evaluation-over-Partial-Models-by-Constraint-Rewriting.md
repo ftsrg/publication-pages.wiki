@@ -58,13 +58,13 @@ pattern mayExist(p,e){
 
 ### Equivalence
 An object of the base model not labeled by set will represent a
-unique single object in all concretizations. Therefore, variables o 1 and o 2 referring
-to this object must be equals (creating *o1 = o2 *). For over-approximation there
+unique single object in all concretizations. Therefore, variables *o1* and *o2* referring
+to this object must be equals (creating *o1 = o2*). For over-approximation there
 are three other options: (1) an object labelled by set may still refer to a single
 object, (2) a var object may be merged to another object wit the same type thus
 making them equal, and two symbolic new object may refer to the same newly
 created one. Matching on those criteria makes a good over-approximation for
-*o1 = o2 *. Patterns for equivalence checking are illustrated below.
+*o1 = o2*. Patterns for equivalence checking are illustrated below.
 
 ```java
 pattern mustEqual(p,e1,e2) {
@@ -95,8 +95,7 @@ As the type of an object cannot change during refinement or creation,
 a type predicate can be simply evaluated by checking *C(o)*.
 
 ### References and Attributes.
-The indexing of potential and necessary ref-
-erences and attributes is a more complex, as illustrated in the pattern template
+The indexing of potential and necessary references and attributes is a more complex, as illustrated in the pattern template
 in below. First, *R(s,t)* must hold if there is reference in the base model be-
 tween two elements that must exist. However, possible pairs of objects included
 in an over-approximation of *R(s,t)* have to satisfy several structural constraints: (1) s and t are objects that may exist, (2) s and t have the
@@ -108,7 +107,8 @@ finally, (5) if R has an inverse reference it also have to satisfy (3) and (4).
 ```java
 pattern mustReference_R(p, s, t) {
   find mustExist(p,s);
-  find mustExist(t); S.R(s, t);
+  find mustExist(t);
+  S.R(s, t);
 }
 
 pattern mayReference_R(p, s, t) {
@@ -122,6 +122,88 @@ pattern mayReference_R(p, s, t) {
   find mustReference_R(p, s, t);
 }
 ```
+
+## Modal Indexing of Patterns
+ Newly created patterns are prefixed with *must_* or *may_*
+and a parameter *p* is added for the PartialModel object. For example, as illustrated below, *must_noEntry(p,r)* is the under-approximated version of
+*noEntry(r)*.
+
+```java
+1 // Original patterns
+2 pattern noEntry(r : Region) {
+3 neg find entryInRegion(r, _);}
+4 pattern entryInRegion(r,e:Entry){
+5 Region.vertices(r,e);}
+6 // Must version
+7 pattern must_noEntry(p,r)
+8 {
+9 find mustType_Region(p,r);
+10 neg find may_entryInRegion
+11 (p,r,_);
+12 }
+13 // May version
+14 pattern may_noEntry(p,r)
+15 {
+16 find mayType_Region(p,r);
+17 neg find must_entryInRegion
+18 (p,r,_);
+19 }
+20 // Original pattern
+21 pattern multipleEntry(r) {
+22   find entryInRegion(r, e1);
+23   find entryInRegion(r, e2);
+24   e1 != e2; }
+25 // Must version
+26 pattern must_multipleEntry(p,r){
+27   find must_entryInRegion(
+28     p,r,e1);
+29 find mustPattern_entryInRegion(
+30   p,r,e2);
+31 neg find mayEqual(p,e1,e2); }
+32 // May version
+33 pattern may_multipleEntry(p,r){
+34   find may_entryInRegion(
+35   p,r,e1);
+36   find may_entryInRegion(
+37   p,r,e2);
+38   neg find mustEqual(p,e1,e2); }
+```
+
+The only remaining task is to replace constraints of the original
+match by calling the must or may variant of the corresponding constraint:
+– **Existence:** each variable is checked by *mustExist* or *mayExist* patterns.
+– **Classifier Constraint:** As mentioned at the base indexers, type constraints
+can be directly checked *C(o)*.
+– **Path Constraint:** We split path expressions to single reference and at-
+tribute constraints, and replace all occurrences of a single *R(s,t)* constraint
+to either find *mustReference_R(p,s,t)* or find *mayReference_R(p,s,t)*.
+– **Equality Constraints:** in case of equality constraints, we replace all *a==b*
+with find *mustEqual(p,a,b)* or *find mayEqual(p,a,b)*. However, in case
+of inequality *a!=b*, the modality has to be changed to the dual:
+  * Underapproximated *a!=b* is replaced by neg find *mayEqual(p,a,b)*
+  * Overapproximated *a!=b* is replaced by neg find *mustEqual(p,a,b)*
+  For example, the constraint *e1!=e2* in line 24 of Figure 5 expresses that the
+  two entries are different. In the must version of the pattern, it is replaced
+  with *neg find mayEqual(p,e1,e2)*, which excludes matches where the two
+  entries can be mapped to the same element. However, in the may version
+  of the pattern, it is replaced with *neg find mustEqual(p,e1,e2)*, which
+  excludes matches only where it is ensured that the two matches are equal.
+– **Pattern Call Constraints:** There are different rules to map pattern calls:
+  * **Positive call:** a positively called pattern find patt(par) is mapped
+to find must_patt(p,par) or find may_patt(p,par). For example, the
+call find entryInRegion(r, e1); in line 22 of Figure 5 is replaced with
+find must_entryInRegion(p,r,e1) in the must variant of the pattern.
+- **Negative call:** In case of negative pattern call (*neg find*) the modality
+of the called pattern has to be changed to the opposite:
+  * Underapproximation of *neg find patt(par)* replaced with *neg find may_patt(p,par)*
+  * Overapproximation of *neg find patt(par)* replaced with *neg find must_patt(p,par)*
+  For example, the negative pattern call neg find *entryInRegion(r,_)*
+in line 3 of Figure 5 is transformed to a negative may-pattern call
+neg find *may_entryInRegion(p,r,_)* constraint in the must version
+of the pattern, which forbids all possible matches where the entry can be
+in the checked region. Conversely, in the may version, it is transformed to
+neg find *must_entryInRegion(p,r,_)*, which filters the matches only
+where it must be an entry in the region.
 
 # References
 [1]  Famelis, M., Salay, R., Chechik, M.: Partial models: Towards modeling and reasoning with uncertainty. In: Proceedings of the 34th International Conference on Software Engineering. pp. 573–583. IEEE Press, Piscataway, NJ, USA (2012)
