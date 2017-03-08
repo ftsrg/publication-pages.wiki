@@ -6,12 +6,13 @@ Partial Models by Constraint Rewriting".
 In our approach, standard Ecore models are used to define
 partial models enriched with special annotations on model elements which are
 adapted from [1]. A simple metamodel for partial modeling is visible below. This partial model representation has three important characteristics:
-(1) Reference elements represents the objects of the base model. (2) The uncer-
-tainty annotations are added to the objects by may, set, variable references, and
+(1) Reference elements represents the objects of the base model. (2) The uncertainty annotations are added to the objects by may, set, variable references, and
 to the partial model itself by the open attribute. (3) Finally, the new reference
 helps gain more control over the open uncertainty: new contains prototypical
 elements for each concrete (non-abstract) class of the metamodel that can be
 instantiated if *open* is true.
 
+
+
 # References
-[1] Salay, R., Chechik, M., Famelis, M., Gorzny, J.: A methodology for verifying refinements of partial models. Journal of Object Technology 14(3), 3:1â€“31 (2015)
+[1]  Famelis, M., Salay, R., Chechik, M.: Partial models: Towards modeling and reasoning with uncertainty. In: Proceedings of the 34th International Conference on Software Engineering. pp. 573–583. IEEE Press, Piscataway, NJ, USA (2012)
