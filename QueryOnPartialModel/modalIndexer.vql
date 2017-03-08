@@ -1,0 +1,413 @@
+package hu.bme.mit.inf.dslreasoner.partialsnapshot_mavo.trainbenchmark_runner.generated
+
+import epackage "http://www.semanticweb.org/ontologies/2015/trainbenchmark"
+import epackage "hu.bme.mit.inf.dslreasoner.partialsnapshot_mavo"
+import epackage "http://www.eclipse.org/emf/2002/Ecore"
+import hu.bme.mit.inf.dslreasoner.partialsnapshot_mavo.queries.element
+import hu.bme.mit.inf.dslreasoner.partialsnapshot_mavo.queries.newElements
+import hu.bme.mit.inf.dslreasoner.partialsnapshot_mavo.queries.may
+import hu.bme.mit.inf.dslreasoner.partialsnapshot_mavo.queries.set
+import hu.bme.mit.inf.dslreasoner.partialsnapshot_mavo.queries.variable
+
+pattern mustExist(pm__,e){
+	find element(pm__,e);
+	neg find may(pm__,e); }
+
+pattern mayExist(pm__,e){
+	PartialModel.open(pm__,true); find newElements(pm__,e);
+} or {
+	find element(pm__,e); find may(pm__,e);
+} or {
+	find mustExist(pm__,e);
+}
+
+
+// Must reference indexers
+pattern mustReference_semaphores(p, s, t) {
+	find mustExist(p,s); find mustExist(p,t); Segment.semaphores(s, t);
+}
+pattern mustReference_neighbors(p, s, t) {
+	find mustExist(p,s); find mustExist(p,t); Segment.neighbors(s, t);
+}
+pattern mustReference_monitoredBy(p, s, t) {
+	find mustExist(p,s); find mustExist(p,t); TrackElement.monitoredBy(s, t);
+}
+pattern mustReference_positions(p, s, t) {
+	find mustExist(p,s); find mustExist(p,t); Switch.positions(s, t);
+}
+pattern mustReference_left(p, s, t) {
+	find mustExist(p,s); find mustExist(p,t); Switch.left(s, t);
+}
+pattern mustReference_right(p, s, t) {
+	find mustExist(p,s); find mustExist(p,t); Switch.right(s, t);
+}
+pattern mustReference_from(p, s, t) {
+	find mustExist(p,s); find mustExist(p,t); Switch.from(s, t);
+}
+pattern mustReference_entry(p, s, t) {
+	find mustExist(p,s); find mustExist(p,t); Route.entry(s, t);
+}
+pattern mustReference_follows(p, s, t) {
+	find mustExist(p,s); find mustExist(p,t); Route.follows(s, t);
+}
+pattern mustReference_exit(p, s, t) {
+	find mustExist(p,s); find mustExist(p,t); Route.exit(s, t);
+}
+pattern mustReference_gathers(p, s, t) {
+	find mustExist(p,s); find mustExist(p,t); Route.gathers(s, t);
+}
+pattern mustReference_target(p, s, t) {
+	find mustExist(p,s); find mustExist(p,t); SwitchPosition.target(s, t);
+}
+pattern mustReference_route(p, s, t) {
+	find mustExist(p,s); find mustExist(p,t); SwitchPosition.route(s, t);
+}
+pattern mustReference_monitors(p, s, t) {
+	find mustExist(p,s); find mustExist(p,t); Sensor.monitors(s, t);
+}
+pattern mustReference_routes(p, s, t) {
+	find mustExist(p,s); find mustExist(p,t); RailwayContainer.routes(s, t);
+}
+pattern mustReference_regions(p, s, t) {
+	find mustExist(p,s); find mustExist(p,t); RailwayContainer.regions(s, t);
+}
+pattern mustReference_elements(p, s, t) {
+	find mustExist(p,s); find mustExist(p,t); Region.elements(s, t);
+}
+pattern mustReference_sensors(p, s, t) {
+	find mustExist(p,s); find mustExist(p,t); Region.sensors(s, t);
+}
+
+pattern mustContains2(s:EObject,t:EObject)
+	{ find mustReference_semaphores(_,s,t);
+	 }or
+	{ find mustReference_follows(_,s,t);
+	 }or
+	{ find mustReference_routes(_,s,t);
+	 }or
+	{ find mustReference_regions(_,s,t);
+	 }or
+	{ find mustReference_elements(_,s,t);
+	 }or
+	{ find mustReference_sensors(_,s,t);
+	 }
+pattern mustContains3(p,s,t)
+			{ find mustReference_semaphores(p,s,t);
+			 }or
+			{ find mustReference_follows(p,s,t);
+			 }or
+			{ find mustReference_routes(p,s,t);
+			 }or
+			{ find mustReference_regions(p,s,t);
+			 }or
+			{ find mustReference_elements(p,s,t);
+			 }or
+			{ find mustReference_sensors(p,s,t);
+			 }
+pattern mustTransitiveContains(s:EObject,t:EObject) {
+	find mustContains2+(s,t);
+}
+
+// May reference indexers
+pattern mayReference_semaphores(p, s, t) {
+	// If the model is openworld, any two object with the correct types can be connected with the reference
+	PartialModel.open(p,true);Segment(s);Semaphore(t);
+	// The reference is containment, then a new reference cannot be create if:
+	// 1. Multiple parents
+	neg find mustContains3(p,_,t);
+	// 2. Circle in the containment hierarchy
+	neg find mustTransitiveContains(t,s);
+} or {
+	find mustReference_semaphores(p, s, t);
+}
+pattern mayReference_neighbors(p, s, t) {
+	// If the model is openworld, any two object with the correct types can be connected with the reference
+	PartialModel.open(p,true);Segment(s);TrackElement(t);
+	// There are "numberOfExistingReferences" currently existing instances of the reference from the source,
+	// the upper bound of the multiplicity should be considered.
+	numberOfExistingReferences == count find mustReference_neighbors(p, s, _);
+	check(numberOfExistingReferences < 1);
+} or {
+	find mustReference_neighbors(p, s, t);
+}
+pattern mayReference_monitoredBy(p, s, t) {
+	// If the model is openworld, any two object with the correct types can be connected with the reference
+	PartialModel.open(p,true);TrackElement(s);Sensor(t);
+} or {
+	find mustReference_monitoredBy(p, s, t);
+}
+pattern mayReference_positions(p, s, t) {
+	// If the model is openworld, any two object with the correct types can be connected with the reference
+	PartialModel.open(p,true);Switch(s);SwitchPosition(t);
+	// There are "numberOfExistingReferences" currently existing instances of the reference to the target,
+	// the upper bound of the opposite reference multiplicity should be considered.
+	numberOfExistingOppositeReferences == count find mustReference_positions(p, _, t);
+	check(numberOfExistingOppositeReferences < 1);
+} or {
+	find mustReference_positions(p, s, t);
+}
+pattern mayReference_left(p, s, t) {
+	// If the model is openworld, any two object with the correct types can be connected with the reference
+	PartialModel.open(p,true);Switch(s);TrackElement(t);
+	// There are "numberOfExistingReferences" currently existing instances of the reference from the source,
+	// the upper bound of the multiplicity should be considered.
+	numberOfExistingReferences == count find mustReference_left(p, s, _);
+	check(numberOfExistingReferences < 1);
+} or {
+	find mustReference_left(p, s, t);
+}
+pattern mayReference_right(p, s, t) {
+	// If the model is openworld, any two object with the correct types can be connected with the reference
+	PartialModel.open(p,true);Switch(s);TrackElement(t);
+	// There are "numberOfExistingReferences" currently existing instances of the reference from the source,
+	// the upper bound of the multiplicity should be considered.
+	numberOfExistingReferences == count find mustReference_right(p, s, _);
+	check(numberOfExistingReferences < 1);
+} or {
+	find mustReference_right(p, s, t);
+}
+pattern mayReference_from(p, s, t) {
+	// If the model is openworld, any two object with the correct types can be connected with the reference
+	PartialModel.open(p,true);Switch(s);TrackElement(t);
+	// There are "numberOfExistingReferences" currently existing instances of the reference from the source,
+	// the upper bound of the multiplicity should be considered.
+	numberOfExistingReferences == count find mustReference_from(p, s, _);
+	check(numberOfExistingReferences < 1);
+} or {
+	find mustReference_from(p, s, t);
+}
+pattern mayReference_entry(p, s, t) {
+	// If the model is openworld, any two object with the correct types can be connected with the reference
+	PartialModel.open(p,true);Route(s);Semaphore(t);
+	// There are "numberOfExistingReferences" currently existing instances of the reference from the source,
+	// the upper bound of the multiplicity should be considered.
+	numberOfExistingReferences == count find mustReference_entry(p, s, _);
+	check(numberOfExistingReferences < 1);
+} or {
+	find mustReference_entry(p, s, t);
+}
+pattern mayReference_follows(p, s, t) {
+	// If the model is openworld, any two object with the correct types can be connected with the reference
+	PartialModel.open(p,true);Route(s);SwitchPosition(t);
+	// There are "numberOfExistingReferences" currently existing instances of the reference to the target,
+	// the upper bound of the opposite reference multiplicity should be considered.
+	numberOfExistingOppositeReferences == count find mustReference_follows(p, _, t);
+	check(numberOfExistingOppositeReferences < 1);
+	// The reference is containment, then a new reference cannot be create if:
+	// 1. Multiple parents
+	neg find mustContains3(p,_,t);
+	// 2. Circle in the containment hierarchy
+	neg find mustTransitiveContains(t,s);
+} or {
+	find mustReference_follows(p, s, t);
+}
+pattern mayReference_exit(p, s, t) {
+	// If the model is openworld, any two object with the correct types can be connected with the reference
+	PartialModel.open(p,true);Route(s);Semaphore(t);
+	// There are "numberOfExistingReferences" currently existing instances of the reference from the source,
+	// the upper bound of the multiplicity should be considered.
+	numberOfExistingReferences == count find mustReference_exit(p, s, _);
+	check(numberOfExistingReferences < 1);
+} or {
+	find mustReference_exit(p, s, t);
+}
+pattern mayReference_gathers(p, s, t) {
+	// If the model is openworld, any two object with the correct types can be connected with the reference
+	PartialModel.open(p,true);Route(s);Sensor(t);
+} or {
+	find mustReference_gathers(p, s, t);
+}
+pattern mayReference_target(p, s, t) {
+	// If the model is openworld, any two object with the correct types can be connected with the reference
+	PartialModel.open(p,true);SwitchPosition(s);Switch(t);
+	// There are "numberOfExistingReferences" currently existing instances of the reference from the source,
+	// the upper bound of the multiplicity should be considered.
+	numberOfExistingReferences == count find mustReference_target(p, s, _);
+	check(numberOfExistingReferences < 1);
+} or {
+	find mustReference_target(p, s, t);
+}
+pattern mayReference_route(p, s, t) {
+	// If the model is openworld, any two object with the correct types can be connected with the reference
+	PartialModel.open(p,true);SwitchPosition(s);Route(t);
+	// There are "numberOfExistingReferences" currently existing instances of the reference from the source,
+	// the upper bound of the multiplicity should be considered.
+	numberOfExistingReferences == count find mustReference_route(p, s, _);
+	check(numberOfExistingReferences < 1);
+	// The eOpposite of the reference is containment, then a referebce cannot be created if
+	// 1. Multiple parents
+	neg find mustContains3(p,s,_);
+	// 2. Circle in the containment hierarchy
+	neg find mustTransitiveContains(s,t);
+} or {
+	find mustReference_route(p, s, t);
+}
+pattern mayReference_monitors(p, s, t) {
+	// If the model is openworld, any two object with the correct types can be connected with the reference
+	PartialModel.open(p,true);Sensor(s);TrackElement(t);
+} or {
+	find mustReference_monitors(p, s, t);
+}
+pattern mayReference_routes(p, s, t) {
+	// If the model is openworld, any two object with the correct types can be connected with the reference
+	PartialModel.open(p,true);RailwayContainer(s);Route(t);
+	// The reference is containment, then a new reference cannot be create if:
+	// 1. Multiple parents
+	neg find mustContains3(p,_,t);
+	// 2. Circle in the containment hierarchy
+	neg find mustTransitiveContains(t,s);
+} or {
+	find mustReference_routes(p, s, t);
+}
+pattern mayReference_regions(p, s, t) {
+	// If the model is openworld, any two object with the correct types can be connected with the reference
+	PartialModel.open(p,true);RailwayContainer(s);Region(t);
+	// The reference is containment, then a new reference cannot be create if:
+	// 1. Multiple parents
+	neg find mustContains3(p,_,t);
+	// 2. Circle in the containment hierarchy
+	neg find mustTransitiveContains(t,s);
+} or {
+	find mustReference_regions(p, s, t);
+}
+pattern mayReference_elements(p, s, t) {
+	// If the model is openworld, any two object with the correct types can be connected with the reference
+	PartialModel.open(p,true);Region(s);TrackElement(t);
+	// The reference is containment, then a new reference cannot be create if:
+	// 1. Multiple parents
+	neg find mustContains3(p,_,t);
+	// 2. Circle in the containment hierarchy
+	neg find mustTransitiveContains(t,s);
+} or {
+	find mustReference_elements(p, s, t);
+}
+pattern mayReference_sensors(p, s, t) {
+	// If the model is openworld, any two object with the correct types can be connected with the reference
+	PartialModel.open(p,true);Region(s);Sensor(t);
+	// The reference is containment, then a new reference cannot be create if:
+	// 1. Multiple parents
+	neg find mustContains3(p,_,t);
+	// 2. Circle in the containment hierarchy
+	neg find mustTransitiveContains(t,s);
+} or {
+	find mustReference_sensors(p, s, t);
+}
+
+// Must attribute indexers
+pattern mustAttribute_length(p, s, t) {
+	find mustExist(p,s); Segment.length(s, t);
+}
+pattern mustAttribute_currentPosition(p, s, t) {
+	find mustExist(p,s); Switch.currentPosition(s, t);
+}
+pattern mustAttribute_signal(p, s, t:Signal) {
+	find mustExist(p,s); Semaphore.signal(s, t);
+}
+pattern mustAttribute_position(p, s, t) {
+	find mustExist(p,s); SwitchPosition.position(s, t);
+}
+pattern mustAttribute_id(p, s, t) {
+	find mustExist(p,s); RailwayElement.id(s, t);
+}
+
+// May attribute indexers
+pattern mayAttribute_length(p, s, t) {
+	// If the model is openworld, any two object with the correct types can be connected with the reference
+	PartialModel.open(p,true);Segment(s);
+	EInt(t);
+	// There are "numberOfExistingReferences" currently existing instances of the reference from the source,
+	// the upper bound of the multiplicity should be considered.
+	numberOfExistingAttributes == count find mustAttribute_length(p, s, _);
+	check(numberOfExistingAttributes < 1);
+} or {
+	find mustAttribute_length(p, s, t);
+}
+pattern mayAttribute_currentPosition(p, s, t) {
+	// If the model is openworld, any two object with the correct types can be connected with the reference
+	PartialModel.open(p,true);Switch(s);
+	Position(t);
+	// There are "numberOfExistingReferences" currently existing instances of the reference from the source,
+	// the upper bound of the multiplicity should be considered.
+	numberOfExistingAttributes == count find mustAttribute_currentPosition(p, s, _);
+	check(numberOfExistingAttributes < 1);
+} or {
+	find mustAttribute_currentPosition(p, s, t);
+}
+pattern mayAttribute_signal(p, s, t) {
+	// If the model is openworld, any two object with the correct types can be connected with the reference
+	PartialModel.open(p,true);Semaphore(s);
+	Signal(t);
+	// There are "numberOfExistingReferences" currently existing instances of the reference from the source,
+	// the upper bound of the multiplicity should be considered.
+	numberOfExistingAttributes == count find mustAttribute_signal(p, s, _);
+	check(numberOfExistingAttributes < 1);
+} or {
+	find mustAttribute_signal(p, s, t);
+}
+pattern mayAttribute_position(p, s, t) {
+	// If the model is openworld, any two object with the correct types can be connected with the reference
+	PartialModel.open(p,true);SwitchPosition(s);
+	Position(t);
+	// There are "numberOfExistingReferences" currently existing instances of the reference from the source,
+	// the upper bound of the multiplicity should be considered.
+	numberOfExistingAttributes == count find mustAttribute_position(p, s, _);
+	check(numberOfExistingAttributes < 1);
+} or {
+	find mustAttribute_position(p, s, t);
+}
+pattern mayAttribute_id(p, s, t) {
+	// If the model is openworld, any two object with the correct types can be connected with the reference
+	PartialModel.open(p,true);RailwayElement(s);
+	EInt(t);
+	// There are "numberOfExistingReferences" currently existing instances of the reference from the source,
+	// the upper bound of the multiplicity should be considered.
+	numberOfExistingAttributes == count find mustAttribute_id(p, s, _);
+	check(numberOfExistingAttributes < 1);
+} or {
+	find mustAttribute_id(p, s, t);
+}
+
+pattern mustEqual(p:PartialModel,e1,e2) {
+	find element(p,e1);
+	e1 == e2;
+	neg find may(p,e1);
+	neg find set(p,e1);
+} /*or {
+	EInt(e1); e1 == e2;
+}*/
+/*
+or	
+{PartialModel(p); Signal(e1); e1 == e2;}or
+{PartialModel(p); Position(e1); e1 == e2;}
+*/
+
+pattern compatible(p,e1,e2)
+{ find variable(p,e1); Segment(e1); Segment(e2); } or 
+{ find variable(p,e1); TrackElement(e1); TrackElement(e2); } or 
+{ find variable(p,e1); Switch(e1); Switch(e2); } or 
+{ find variable(p,e1); Route(e1); Route(e2); } or 
+{ find variable(p,e1); Semaphore(e1); Semaphore(e2); } or 
+{ find variable(p,e1); SwitchPosition(e1); SwitchPosition(e2); } or 
+{ find variable(p,e1); RailwayElement(e1); RailwayElement(e2); } or 
+{ find variable(p,e1); Sensor(e1); Sensor(e2); } or 
+{ find variable(p,e1); RailwayContainer(e1); RailwayContainer(e2); } or 
+{ find variable(p,e1); Region(e1); Region(e2); }
+
+pattern mayEqual(p,e1:EObject,e2:EObject) {
+	find element(p,e1);
+	e1 == e2;
+	find set(p,e1);
+} or {
+	find variable(p,e1);
+	find compatible(p,e1,e2);
+} or {
+	find variable(p,e2);
+	find compatible(p,e2,e1);
+} or {
+	PartialModel.open(p,true);
+	find newElements(p,e2);
+	e1 == e2;
+} or {
+	find mustEqual(p,e1,e2);
+}
+

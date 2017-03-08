@@ -1,0 +1,352 @@
+package hu.bme.mit.inf.dslreasoner.partialsnapshot_mavo.trainbenchmark_runner.generated
+import epackage "http://www.semanticweb.org/ontologies/2015/trainbenchmark"
+import "hu.bme.mit.inf.dslreasoner.partialsnapshot_mavo"
+
+// Must and May queries for hu.bme.mit.trainbenchmark.benchmark.viatra.ConnectedSegments
+pattern mustPattern_hu_bme_mit_trainbenchmark_benchmark_viatra_ConnectedSegments(pm___:PartialModel,sensor,segment1,segment2,segment3,segment4,segment5,segment6)
+{
+	// sensor is exported
+	// segment1 is exported
+	// segment2 is exported
+	// segment3 is exported
+	// segment4 is exported
+	// segment5 is exported
+	// segment6 is exported
+	Segment(segment1);find mustExist(pm___,segment1);
+	find mustReference_neighbors(pm___,segment1,virtual0);
+	find mustEqual(pm___,virtual0,segment2);
+	Segment(segment2);find mustExist(pm___,segment2);
+	find mustReference_neighbors(pm___,segment2,virtual1);
+	find mustEqual(pm___,virtual1,segment3);
+	Segment(segment3);find mustExist(pm___,segment3);
+	find mustReference_neighbors(pm___,segment3,virtual2);
+	find mustEqual(pm___,virtual2,segment4);
+	Segment(segment4);find mustExist(pm___,segment4);
+	find mustReference_neighbors(pm___,segment4,virtual3);
+	find mustEqual(pm___,virtual3,segment5);
+	Segment(segment5);find mustExist(pm___,segment5);
+	find mustReference_neighbors(pm___,segment5,virtual4);
+	find mustEqual(pm___,virtual4,segment6);
+	Segment(segment1);find mustExist(pm___,segment1);
+	find mustReference_monitoredBy(pm___,segment1,virtual5);
+	find mustEqual(pm___,virtual5,sensor);
+	Segment(segment2);find mustExist(pm___,segment2);
+	find mustReference_monitoredBy(pm___,segment2,virtual6);
+	find mustEqual(pm___,virtual6,sensor);
+	Segment(segment3);find mustExist(pm___,segment3);
+	find mustReference_monitoredBy(pm___,segment3,virtual7);
+	find mustEqual(pm___,virtual7,sensor);
+	Segment(segment4);find mustExist(pm___,segment4);
+	find mustReference_monitoredBy(pm___,segment4,virtual8);
+	find mustEqual(pm___,virtual8,sensor);
+	Segment(segment5);find mustExist(pm___,segment5);
+	find mustReference_monitoredBy(pm___,segment5,virtual9);
+	find mustEqual(pm___,virtual9,sensor);
+	Segment(segment6);find mustExist(pm___,segment6);
+	find mustReference_monitoredBy(pm___,segment6,virtual10);
+	find mustEqual(pm___,virtual10,sensor);
+}
+pattern mayPattern_hu_bme_mit_trainbenchmark_benchmark_viatra_ConnectedSegments(pm___:PartialModel,sensor,segment1,segment2,segment3,segment4,segment5,segment6)
+{
+	// sensor is exported
+	// segment1 is exported
+	// segment2 is exported
+	// segment3 is exported
+	// segment4 is exported
+	// segment5 is exported
+	// segment6 is exported
+	Segment(segment1);
+	find mayReference_neighbors(pm___,segment1,virtual0);
+	find mayEqual(pm___,virtual0,segment2);
+	Segment(segment2);
+	find mayReference_neighbors(pm___,segment2,virtual1);
+	find mayEqual(pm___,virtual1,segment3);
+	Segment(segment3);
+	find mayReference_neighbors(pm___,segment3,virtual2);
+	find mayEqual(pm___,virtual2,segment4);
+	Segment(segment4);
+	find mayReference_neighbors(pm___,segment4,virtual3);
+	find mayEqual(pm___,virtual3,segment5);
+	Segment(segment5);
+	find mayReference_neighbors(pm___,segment5,virtual4);
+	find mayEqual(pm___,virtual4,segment6);
+	Segment(segment1);
+	find mayReference_monitoredBy(pm___,segment1,virtual5);
+	find mayEqual(pm___,virtual5,sensor);
+	Segment(segment2);
+	find mayReference_monitoredBy(pm___,segment2,virtual6);
+	find mayEqual(pm___,virtual6,sensor);
+	Segment(segment3);
+	find mayReference_monitoredBy(pm___,segment3,virtual7);
+	find mayEqual(pm___,virtual7,sensor);
+	Segment(segment4);
+	find mayReference_monitoredBy(pm___,segment4,virtual8);
+	find mayEqual(pm___,virtual8,sensor);
+	Segment(segment5);
+	find mayReference_monitoredBy(pm___,segment5,virtual9);
+	find mayEqual(pm___,virtual9,sensor);
+	Segment(segment6);
+	find mayReference_monitoredBy(pm___,segment6,virtual10);
+	find mayEqual(pm___,virtual10,sensor);
+}
+// Must and May queries for hu.bme.mit.trainbenchmark.benchmark.viatra.inverseGathers
+pattern mustPattern_hu_bme_mit_trainbenchmark_benchmark_viatra_inverseGathers(pm___:PartialModel,sensor,route)
+{
+	// sensor is exported
+	// route is exported
+	Route(route);find mustExist(pm___,route);
+	find mustReference_gathers(pm___,route,virtual0);
+	find mustEqual(pm___,virtual0,sensor);
+}
+pattern mayPattern_hu_bme_mit_trainbenchmark_benchmark_viatra_inverseGathers(pm___:PartialModel,sensor,route)
+{
+	// sensor is exported
+	// route is exported
+	Route(route);
+	find mayReference_gathers(pm___,route,virtual0);
+	find mayEqual(pm___,virtual0,sensor);
+}
+// Must and May queries for hu.bme.mit.trainbenchmark.benchmark.viatra.RouteSensor
+pattern mustPattern_hu_bme_mit_trainbenchmark_benchmark_viatra_RouteSensor(pm___:PartialModel,route,sensor,swP,sw)
+{
+	// route is exported
+	// sensor is exported
+	// swP is exported
+	// sw is exported
+	Route(route);find mustExist(pm___,route);
+	find mustReference_follows(pm___,route,virtual0);
+	find mustEqual(pm___,virtual0,swP);
+	SwitchPosition(swP);find mustExist(pm___,swP);
+	find mustReference_target(pm___,swP,virtual1);
+	find mustEqual(pm___,virtual1,sw);
+	TrackElement(sw);find mustExist(pm___,sw);
+	find mustReference_monitoredBy(pm___,sw,virtual2);
+	find mustEqual(pm___,virtual2,sensor);
+	neg find mayPattern_hu_bme_mit_trainbenchmark_benchmark_viatra_inverseGathers(pm___,sensor,route);
+}
+pattern mayPattern_hu_bme_mit_trainbenchmark_benchmark_viatra_RouteSensor(pm___:PartialModel,route,sensor,swP,sw)
+{
+	// route is exported
+	// sensor is exported
+	// swP is exported
+	// sw is exported
+	Route(route);
+	find mayReference_follows(pm___,route,virtual0);
+	find mayEqual(pm___,virtual0,swP);
+	SwitchPosition(swP);
+	find mayReference_target(pm___,swP,virtual1);
+	find mayEqual(pm___,virtual1,sw);
+	TrackElement(sw);
+	find mayReference_monitoredBy(pm___,sw,virtual2);
+	find mayEqual(pm___,virtual2,sensor);
+	neg find mustPattern_hu_bme_mit_trainbenchmark_benchmark_viatra_inverseGathers(pm___,sensor,route);
+}
+// Must and May queries for hu.bme.mit.trainbenchmark.benchmark.viatra.entrySemaphore
+pattern mustPattern_hu_bme_mit_trainbenchmark_benchmark_viatra_entrySemaphore(pm___:PartialModel,route,semaphore)
+{
+	// route is exported
+	// semaphore is exported
+	Route(route);find mustExist(pm___,route);
+	find mustReference_entry(pm___,route,virtual0);
+	find mustEqual(pm___,virtual0,semaphore);
+}
+pattern mayPattern_hu_bme_mit_trainbenchmark_benchmark_viatra_entrySemaphore(pm___:PartialModel,route,semaphore)
+{
+	// route is exported
+	// semaphore is exported
+	Route(route);
+	find mayReference_entry(pm___,route,virtual0);
+	find mayEqual(pm___,virtual0,semaphore);
+}
+// Must and May queries for hu.bme.mit.trainbenchmark.benchmark.viatra.connectsTo
+pattern mustPattern_hu_bme_mit_trainbenchmark_benchmark_viatra_connectsTo(pm___:PartialModel,t1,t2)
+{
+	// t1 is exported
+	// t2 is exported
+	Segment(t1);find mustExist(pm___,t1);
+	find mustReference_neighbors(pm___,t1,virtual0);
+	find mustEqual(pm___,virtual0,t2);
+}or{
+	// t1 is exported
+	// t2 is exported
+	Switch(t1);find mustExist(pm___,t1);
+	find mustReference_left(pm___,t1,virtual0);
+	find mustEqual(pm___,virtual0,t2);
+}or{
+	// t1 is exported
+	// t2 is exported
+	Switch(t1);find mustExist(pm___,t1);
+	find mustReference_right(pm___,t1,virtual0);
+	find mustEqual(pm___,virtual0,t2);
+}or{
+	// t1 is exported
+	// t2 is exported
+	Switch(t1);find mustExist(pm___,t1);
+	find mustReference_from(pm___,t1,virtual0);
+	find mustEqual(pm___,virtual0,t2);
+}
+pattern mayPattern_hu_bme_mit_trainbenchmark_benchmark_viatra_connectsTo(pm___:PartialModel,t1,t2)
+{
+	// t1 is exported
+	// t2 is exported
+	Segment(t1);
+	find mayReference_neighbors(pm___,t1,virtual0);
+	find mayEqual(pm___,virtual0,t2);
+}or{
+	// t1 is exported
+	// t2 is exported
+	Switch(t1);
+	find mayReference_left(pm___,t1,virtual0);
+	find mayEqual(pm___,virtual0,t2);
+}or{
+	// t1 is exported
+	// t2 is exported
+	Switch(t1);
+	find mayReference_right(pm___,t1,virtual0);
+	find mayEqual(pm___,virtual0,t2);
+}or{
+	// t1 is exported
+	// t2 is exported
+	Switch(t1);
+	find mayReference_from(pm___,t1,virtual0);
+	find mayEqual(pm___,virtual0,t2);
+}
+// Must and May queries for hu.bme.mit.trainbenchmark.benchmark.viatra.semaphoreNeighbor
+pattern mustPattern_hu_bme_mit_trainbenchmark_benchmark_viatra_semaphoreNeighbor(pm___:PartialModel,semaphore,route1,route2,sensor1,sensor2,te1,te2)
+{
+	// semaphore is exported
+	// route1 is exported
+	// route2 is exported
+	// sensor1 is exported
+	// sensor2 is exported
+	// te1 is exported
+	// te2 is exported
+	Route(route1);find mustExist(pm___,route1);
+	find mustReference_exit(pm___,route1,virtual0);
+	find mustEqual(pm___,virtual0,semaphore);
+	Route(route1);find mustExist(pm___,route1);
+	find mustReference_gathers(pm___,route1,virtual1);
+	find mustEqual(pm___,virtual1,sensor1);
+	TrackElement(te1);find mustExist(pm___,te1);
+	find mustReference_monitoredBy(pm___,te1,virtual2);
+	find mustEqual(pm___,virtual2,sensor1);
+	find mustPattern_hu_bme_mit_trainbenchmark_benchmark_viatra_connectsTo(pm___,te1,te2);
+	TrackElement(te2);find mustExist(pm___,te2);
+	find mustReference_monitoredBy(pm___,te2,virtual3);
+	find mustEqual(pm___,virtual3,sensor2);
+	Route(route2);find mustExist(pm___,route2);
+	find mustReference_gathers(pm___,route2,virtual4);
+	find mustEqual(pm___,virtual4,sensor2);
+	neg find mayPattern_hu_bme_mit_trainbenchmark_benchmark_viatra_entrySemaphore(pm___,route2,semaphore);
+	neg find mayEqual(pm___,route1,route2);
+}
+pattern mayPattern_hu_bme_mit_trainbenchmark_benchmark_viatra_semaphoreNeighbor(pm___:PartialModel,semaphore,route1,route2,sensor1,sensor2,te1,te2)
+{
+	// semaphore is exported
+	// route1 is exported
+	// route2 is exported
+	// sensor1 is exported
+	// sensor2 is exported
+	// te1 is exported
+	// te2 is exported
+	Route(route1);
+	find mayReference_exit(pm___,route1,virtual0);
+	find mayEqual(pm___,virtual0,semaphore);
+	Route(route1);
+	find mayReference_gathers(pm___,route1,virtual1);
+	find mayEqual(pm___,virtual1,sensor1);
+	TrackElement(te1);
+	find mayReference_monitoredBy(pm___,te1,virtual2);
+	find mayEqual(pm___,virtual2,sensor1);
+	find mayPattern_hu_bme_mit_trainbenchmark_benchmark_viatra_connectsTo(pm___,te1,te2);
+	TrackElement(te2);
+	find mayReference_monitoredBy(pm___,te2,virtual3);
+	find mayEqual(pm___,virtual3,sensor2);
+	Route(route2);
+	find mayReference_gathers(pm___,route2,virtual4);
+	find mayEqual(pm___,virtual4,sensor2);
+	neg find mustPattern_hu_bme_mit_trainbenchmark_benchmark_viatra_entrySemaphore(pm___,route2,semaphore);
+	neg find mustEqual(pm___,route1,route2);
+}
+// Must and May queries for hu.bme.mit.trainbenchmark.benchmark.viatra.hasSensor
+pattern mustPattern_hu_bme_mit_trainbenchmark_benchmark_viatra_hasSensor(pm___:PartialModel,sw)
+{
+	// sw is exported
+	TrackElement(sw);find mustExist(pm___,sw);
+	find mustReference_monitoredBy(pm___,sw,virtual0);
+	find mustEqual(pm___,virtual0,_0);
+}
+pattern mayPattern_hu_bme_mit_trainbenchmark_benchmark_viatra_hasSensor(pm___:PartialModel,sw)
+{
+	// sw is exported
+	TrackElement(sw);
+	find mayReference_monitoredBy(pm___,sw,virtual0);
+	find mayEqual(pm___,virtual0,_0);
+}
+// Must and May queries for hu.bme.mit.trainbenchmark.benchmark.viatra.SwitchMonitored
+pattern mustPattern_hu_bme_mit_trainbenchmark_benchmark_viatra_SwitchMonitored(pm___:PartialModel,sw)
+{
+	// sw is exported
+	Switch(sw);find mustExist(pm___,sw);
+	neg find mayPattern_hu_bme_mit_trainbenchmark_benchmark_viatra_hasSensor(pm___,sw);
+}
+pattern mayPattern_hu_bme_mit_trainbenchmark_benchmark_viatra_SwitchMonitored(pm___:PartialModel,sw)
+{
+	// sw is exported
+	Switch(sw);
+	neg find mustPattern_hu_bme_mit_trainbenchmark_benchmark_viatra_hasSensor(pm___,sw);
+}
+// Must and May queries for hu.bme.mit.trainbenchmark.benchmark.viatra.switchSet
+pattern mustPattern_hu_bme_mit_trainbenchmark_benchmark_viatra_switchSet(pm___:PartialModel,semaphore,route,swP,sw)
+{
+	// semaphore is exported
+	// route is exported
+	// swP is exported
+	// sw is exported
+	Route(route);find mustExist(pm___,route);
+	find mustReference_entry(pm___,route,virtual0);
+	find mustEqual(pm___,virtual0,semaphore);
+	Route(route);find mustExist(pm___,route);
+	find mustReference_follows(pm___,route,virtual1);
+	find mustEqual(pm___,virtual1,swP);
+	SwitchPosition(swP);find mustExist(pm___,swP);
+	find mustReference_target(pm___,swP,virtual2);
+	find mustEqual(pm___,virtual2,sw);
+	//virtual3 == GO;
+	Semaphore(semaphore);find mustExist(pm___,semaphore);
+	find mustAttribute_signal(pm__,semaphore,Signal::GO);
+	//find mustEqual(pm___,virtual4,virtual3);
+	SwitchPosition(swP);find mustExist(pm___,swP);
+	find mustAttribute_position(pm__,swP,virtual5);
+	find mustEqual(pm___,virtual5,swpPosition);
+	Switch(sw);find mustExist(pm___,sw);
+	find mustAttribute_currentPosition(pm__,sw,virtual6);
+	find mustEqual(pm___,virtual6,swCurrentPosition);
+	neg find mayEqual(pm___,swpPosition,swCurrentPosition);
+}
+pattern mayPattern_hu_bme_mit_trainbenchmark_benchmark_viatra_switchSet(pm___:PartialModel,semaphore,route,swP,sw)
+{
+	// semaphore is exported
+	// route is exported
+	// swP is exported
+	// sw is exported
+	Route(route);
+	find mayReference_entry(pm___,route,virtual0);
+	find mayEqual(pm___,virtual0,semaphore);
+	Route(route);
+	find mayReference_follows(pm___,route,virtual1);
+	find mayEqual(pm___,virtual1,swP);
+	SwitchPosition(swP);
+	find mayReference_target(pm___,swP,virtual2);
+	find mayEqual(pm___,virtual2,sw);
+	Semaphore(semaphore);
+	find mayAttribute_signal(pm__,semaphore,Signal::GO);
+	SwitchPosition(swP);
+	find mayAttribute_position(pm__,swP,virtual5);
+	find mayEqual(pm___,virtual5,swpPosition);
+	Switch(sw);
+	find mayAttribute_currentPosition(pm__,sw,virtual6);
+	find mayEqual(pm___,virtual6,swCurrentPosition);
+	neg find mustEqual(pm___,swpPosition,swCurrentPosition);
+}
+
