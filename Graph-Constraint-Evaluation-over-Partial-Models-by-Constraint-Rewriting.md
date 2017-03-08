@@ -171,13 +171,13 @@ and a parameter *p* is added for the PartialModel object. For example, as illust
 
 The only remaining task is to replace constraints of the original
 match by calling the must or may variant of the corresponding constraint:
-– **Existence:** each variable is checked by *mustExist* or *mayExist* patterns.
-– **Classifier Constraint:** As mentioned at the base indexers, type constraints
+* **Existence:** each variable is checked by *mustExist* or *mayExist* patterns.
+* **Classifier Constraint:** As mentioned at the base indexers, type constraints
 can be directly checked *C(o)*.
-– **Path Constraint:** We split path expressions to single reference and at-
+* **Path Constraint:** We split path expressions to single reference and at-
 tribute constraints, and replace all occurrences of a single *R(s,t)* constraint
 to either find *mustReference_R(p,s,t)* or find *mayReference_R(p,s,t)*.
-– **Equality Constraints:** in case of equality constraints, we replace all *a==b*
+* **Equality Constraints:** in case of equality constraints, we replace all *a==b*
 with find *mustEqual(p,a,b)* or *find mayEqual(p,a,b)*. However, in case
 of inequality *a!=b*, the modality has to be changed to the dual:
   * Underapproximated *a!=b* is replaced by neg find *mayEqual(p,a,b)*
@@ -188,12 +188,12 @@ of inequality *a!=b*, the modality has to be changed to the dual:
   entries can be mapped to the same element. However, in the may version
   of the pattern, it is replaced with *neg find mustEqual(p,e1,e2)*, which
   excludes matches only where it is ensured that the two matches are equal.
-– **Pattern Call Constraints:** There are different rules to map pattern calls:
+* **Pattern Call Constraints:** There are different rules to map pattern calls:
   * **Positive call:** a positively called pattern find patt(par) is mapped
 to find must_patt(p,par) or find may_patt(p,par). For example, the
 call find entryInRegion(r, e1); in line 22 of Figure 5 is replaced with
 find must_entryInRegion(p,r,e1) in the must variant of the pattern.
-- **Negative call:** In case of negative pattern call (*neg find*) the modality
+* **Negative call:** In case of negative pattern call (*neg find*) the modality
 of the called pattern has to be changed to the opposite:
   * Underapproximation of *neg find patt(par)* replaced with *neg find may_patt(p,par)*
   * Overapproximation of *neg find patt(par)* replaced with *neg find must_patt(p,par)*
