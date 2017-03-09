@@ -220,13 +220,14 @@ the queries in seconds with a timeout of 2 minutes using a laptop computer
 * Instance models: [[QueryOnPartialModel/instances.zip]]
 
 * Translated queries:
-  * Modal indexers: [[QueryOnPartialModel/modalIndexer.vql]]
-  * Translated graph queries: [[QueryOnPartialModel/modalQueries.vql]]
+  * Modal indexers: [[https://github.com/FTSRG/publication-pages/QueryOnPartialModel/modalIndexer.vql]]
+  * Translated graph queries: [[https://github.com/FTSRG/publication-pages/QueryOnPartialModel/modalQueries.vql]]
   
-* Runtimes available at: [[QueryOnPartialModel/modalQueries.vql]]
+* Runtimes available at: [[https://github.com/FTSRG/publication-pages/QueryOnPartialModel/modalQueries.vql]]
 
 # References
 [1]  Famelis, M., Salay, R., Chechik, M.: Partial models: Towards modeling and reasoning with uncertainty. In: Proceedings of the 34th International Conference on Software Engineering. pp. 573–583. IEEE Press, Piscataway, NJ, USA (2012)
+
 [2] Száarnyas, G., Semeráth, O., Ráth, I., Varró, D.: The TTC 2015 train benchmark
 case for incremental model validation. In: 8th Transformation Tool Contest, (STAF
 2015). pp. 129–141 (2015)
