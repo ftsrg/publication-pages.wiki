@@ -205,5 +205,28 @@ in the checked region. Conversely, in the may version, it is transformed to
 neg find *must_entryInRegion(p,r,_)*, which filters the matches only
 where it must be an entry in the region.
 
+#Measurements
+
+We carried out an initial scalability evaluation 1 of our approach using 3 models (with 157, 347 and 1765 objects, respectively) and 5 queries available from
+the open TrainBenchmark [3]. We generated randomly assigned MAVO annotations for 5% of the the model elements (e.g. with 7, 17, 88 uncertainties).
+We evaluated the performance of (1) each graph query individually for (2) both
+may- and must-patterns (may/must) using (3) two pattern matching strategies (incremental/local-search) with (4) open world or closed world assumption
+(open/closed) after an optional (5) fault injection step (valid/invalid) to introduce some constraint violations. We measured the execution time for evaluating
+the queries in seconds with a timeout of 2 minutes using a laptop computer
+(CPU: Intel Core-i5-m310M, MEM: 16GB, OS: Windows 10 Pro). Our experiments were executed 10 times and the median of execution time is reported in below:
+
+* The TrainBenchmark project available at: [[https://github.com/FTSRG/trainbenchmark]]
+* Original graph quieries: [[https://github.com/FTSRG/trainbenchmark/tree/master/trainbenchmark-tool-viatra-patterns/queries]]
+* Instance models: [[QueryOnPartialModel/instances.zip]]
+
+* Translated queries:
+  * Modal indexers: [[QueryOnPartialModel/modalIndexer.vql]]
+  * Translated graph queries: [[QueryOnPartialModel/modalQueries.vql]]
+  
+* Runtimes available at: [[QueryOnPartialModel/modalQueries.vql]]
+
 # References
 [1]  Famelis, M., Salay, R., Chechik, M.: Partial models: Towards modeling and reasoning with uncertainty. In: Proceedings of the 34th International Conference on Software Engineering. pp. 573–583. IEEE Press, Piscataway, NJ, USA (2012)
+[2] Száarnyas, G., Semeráth, O., Ráth, I., Varró, D.: The TTC 2015 train benchmark
+case for incremental model validation. In: 8th Transformation Tool Contest, (STAF
+2015). pp. 129–141 (2015)
