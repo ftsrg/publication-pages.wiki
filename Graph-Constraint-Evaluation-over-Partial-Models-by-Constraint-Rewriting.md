@@ -223,7 +223,7 @@ the queries in seconds with a timeout of 2 minutes using a laptop computer
   * Modal indexers: [[https://github.com/FTSRG/publication-pages/QueryOnPartialModel/modalIndexer.vql]]
   * Translated graph queries: [[https://github.com/FTSRG/publication-pages/QueryOnPartialModel/modalQueries.vql]]
   
-* Runtimes available at: [[https://github.com/FTSRG/publication-pages/QueryOnPartialModel/modalQueries.vql]]
+* Runtimes available at: [[https://github.com/FTSRG/publication-pages/QueryOnPartialModel/measurements.xlsx]]
 
 # References
 [1]  Famelis, M., Salay, R., Chechik, M.: Partial models: Towards modeling and reasoning with uncertainty. In: Proceedings of the 34th International Conference on Software Engineering. pp. 573–583. IEEE Press, Piscataway, NJ, USA (2012)
