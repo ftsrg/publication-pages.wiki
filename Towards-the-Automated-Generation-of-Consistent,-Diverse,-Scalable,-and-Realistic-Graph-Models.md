@@ -1,4 +1,8 @@
-This page contains supplementary material for the measurements taken in book chapter "Towards the Automated Generation of Consistent, Diverse, Scalable, and Realistic Graph Models".
+This page contains supplementary material for the measurements taken in book chapter "Towards the Automated Generation of Consistent, Diverse, Scalable, and Realistic Graph Models". For more details, ask the authors: 
+* varro@mit.bme.hu
+* semerath@mit.bme.hu
+* szarnyas@mit.bme.hu
+* ahorvath@mit.bme.hu
 
 # Yakindu Metamodel
 
@@ -105,6 +109,5 @@ pattern choiceHasNoIncoming(c: Choice) {
 ```
 
 # Instance Models
-## Generated
-## Realistic
-Anonimised
+We have generated several instance models using Alloy and VIATRA-Solver. The models are available here: 
+https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/FMHE/models-generated
