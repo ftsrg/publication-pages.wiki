@@ -110,4 +110,4 @@ pattern choiceHasNoIncoming(c: Choice) {
 
 # Instance Models
 We have generated several instance models using Alloy and VIATRA-Solver. The models are available here: 
-https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/FMHE/models-generated
+https://github.com/FTSRG/publication-pages/tree/master/FMHE-Models
