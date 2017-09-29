@@ -1,4 +1,4 @@
-######_Tags: benchmarking EMF-IncQuery publication_
+###### _Tags: benchmarking EMF-IncQuery publication_
 
 * SOSYM publication (10 tools, three models): [The Train Benchmark: cross-technology performance evaluation of continuous model queries](http://link.springer.com/article/10.1007/s10270-016-0571-8)
 * SCP publication (3 tools, one model): [Benchmarking query technologies in EMF based model-validation scenarios](https://github.com/FTSRG/publication-pages/wiki/Benchmarking-query-technologies-in-EMF-based-model-validation-scenarios)
