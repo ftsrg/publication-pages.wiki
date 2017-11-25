@@ -1,15 +1,15 @@
-######_Tags:benchmarking EMF-IncQuery_
+###### _Tags:benchmarking EMF-IncQuery_
 
 Model Driven Development systems exploit the benefit of instance model validation and model transformation. Ever-growing model sizes used for example in critical embedded systems development require more and more efficient tools. The most time consuming step during model validation or model transformation is the model query step. This benchmark aims to measure batch style query and incremental style query of existing OWL (or RDF) and EMF based tools.
  
 **Authors**: [Benedek Izsó](https://www.inf.mit.bme.hu/members/izso), [Zoltán Szatmári](https://www.inf.mit.bme.hu/members/szatmari), [István Ráth](https://www.inf.mit.bme.hu/members/rath), [Ákos Horváth](http://mit.bme.hu/~ahorvath), [Gábor Bergmann](http://mit.bme.hu/~bergmann/en), [Balázs Polgár](https://www.inf.mit.bme.hu/members/polgar), [Gergely Varró](http://www.es.tu-darmstadt.de/mitarbeiter/gergely-varro/) and [Dániel Varró](https://www.inf.mit.bme.hu/members/varro)
 
 
-###Case Study Overview
+### Case Study Overview
 
 Our experimental validation uses a domain-specific model of a railway system to demonstrate that instance-level ontology validation can be carried out orders of magnitude faster along this mapping compared to ontology reasoner tools. We demonstrate our approach using an example from the railway domain. The domain metamodel originates from the MOGENTES EU FP7 project, and the requirements were defined by railway domain experts.
  
-####Metamodel
+#### Metamodel
 
 The metamodel is defined in EMF language:
 
@@ -17,12 +17,12 @@ The metamodel is defined in EMF language:
 
 A train _route_ can be defined by a set of _sensors_ between two neighboring _signals_. The state of a _signal_ can be _stop_ (when it is red), _go_ (when it is green) or _failure_. Sensors are associated with track _elements_, which can be a track segment or a _switch_. The status of a switch can be _left_, _right_, _straight_ or _failure_. A route can have associated _switch positions_, which describe the required state of a switch belonging to the route. Different route definitions can specify different states for a specific switch.
  
-####Constraints
+#### Constraints
 
 Several high-level requirements can be specified that must hold for any valid instance models of a train system. The queries of the following constraints must return constraint _violating_ elements.
 
 
-#####Requirement 1
+##### Requirement 1
 
 <table border="1" cellpadding="1" cellspacing="1" style="height:445px; width:832px">
 <tbody>
@@ -62,7 +62,7 @@ Several high-level requirements can be specified that must hold for any valid in
 </tbody>
 </table>
 
-#####Requirement 2
+##### Requirement 2
 
 <table border="1" cellpadding="1" cellspacing="1" style="height:245px; width:834px">
 <tbody>
@@ -96,7 +96,7 @@ Several high-level requirements can be specified that must hold for any valid in
 </tbody>
 </table>
 
-#####Requirement 3
+##### Requirement 3
 
 <table border="1" cellpadding="1" cellspacing="1" style="height:505px; width:835px">
 <tbody>
@@ -142,7 +142,7 @@ Several high-level requirements can be specified that must hold for any valid in
 </tbody>
 </table>
 
-#####Requirement 4
+##### Requirement 4
 
 <table border="1" cellpadding="1" cellspacing="1" style="height:111px; width:835px">
 <tbody>
@@ -242,7 +242,7 @@ Several high-level requirements can be specified that must hold for any valid in
 </tbody>
 </table>
 
-#####Instance model generation
+##### Instance model generation
 
 The model generator instantiates the metamodel and generates EMF instance models, with size ranging from a few thousand elements (nodes and edges) up to approx. 14*109. The generator randomly introduced faulty element configurations into the model (with low percentage). The distribution of nodes belonging to a type and outgoing degree of typed edges are depicted in the following diagram:
 
@@ -253,7 +253,7 @@ The model generator instantiates the metamodel and generates EMF instance models
 The benchmark simulates a typical model validation scenario in a model-driven system development process where small and local modifications are applied to large models (i.e. the knowledge base changes), and well-formedness constraints are continuously re-evaluated to check the correctness of the result model and highlight design flaws for engineers. A benchmark scenario is built up from well defined phases.
 
 
-####Phases:
+#### Phases
 
 * **Read**: In the first phase, the previously generated instance model is loaded from hard drive to memory. This includes parsing of the input, as well as initializing data structures of the tool. The latter can consume minimal time for a tool that performs only local search, but for incremental tools indexes or in-memory caches are initialized.
 * **Check, re-check**: In the check phases the instance model is queried for invalid elements. This can be as simple as reading the results from cache, or the model can be traversed based on some index. Theoretically, cache or index building can be deferred from the read phase to the check phase, but it depends on the actual tool implementation. To the end of this phase, erroneous objects must be available in a list.
@@ -261,9 +261,9 @@ The benchmark simulates a typical model validation scenario in a model-driven sy
 
 During the benchmark, the time of each phase is measured using nanotime precision (which does not mean nanotime accuracy). This is why the highest resolution is 1 ms in the presented diagrams.
 
-###Technical details
+### Technical details
 
-####Measurement environment
+#### Measurement environment
 
 The exact versions of the used software tools and parameters of the measurement hardware are shown in the following list.
 
@@ -294,12 +294,12 @@ The exact versions of the used software tools and parameters of the measurement 
   * CPU: Intel(R) Xeon(R) CPU L5420 @2.50 GHz
   * 32 GB RAM
 
-####Sources:
+#### Sources:
 
 Metamodels, tool specific benchmark codes and helping Linux scripts are available for download from SVN.
 
 
-###Measurement results
+### Measurement results
 
 Benchmark diagrams can be downloaded from here. The following four diagram types are defined:
 * **Batch validation**: is the sum of the read and first check phase
@@ -307,7 +307,7 @@ Benchmark diagrams can be downloaded from here. The following four diagram types
 * **Batch Transformation**: is the total time of all phases (read+first check+10*edit+re-check)
 * **Memory usage**: heap memory usage measured at the end of the execution
 
-####Batch validation
+#### Batch validation
 
 **SwitchSensor query**
 
@@ -325,7 +325,7 @@ Benchmark diagrams can be downloaded from here. The following four diagram types
 
 ![](https://github.com/FTSRG/publication-pages/wiki/Efficient/trainBenchmark_BatchValid_SignalNeighbor.png)
 
-####Incremental validation
+#### Incremental validation
 
 **SwitchSensor query**
 
@@ -344,7 +344,7 @@ Benchmark diagrams can be downloaded from here. The following four diagram types
 ![](https://github.com/FTSRG/publication-pages/wiki/Efficient/trainBenchmark_IncQuery_SignalNeighbor.png)
 
 
-####Batch transformation
+#### Batch transformation
 
 **SwitchSensor query**
 
@@ -363,7 +363,7 @@ Benchmark diagrams can be downloaded from here. The following four diagram types
 ![](https://github.com/FTSRG/publication-pages/wiki/Efficient/trainBenchmark_BatchTrafo_SignalNeighbor.png)
 
 
-####Memory usage
+#### Memory usage
 
 **SwitchSensor query**
 
