@@ -248,7 +248,7 @@ The model generator instantiates the metamodel and generates EMF instance models
 
 ![](https://github.com/FTSRG/publication-pages/wiki/Efficient/instanceCharacteristic8.png)
 
-###Benchmark description
+### Benchmark description
 
 The benchmark simulates a typical model validation scenario in a model-driven system development process where small and local modifications are applied to large models (i.e. the knowledge base changes), and well-formedness constraints are continuously re-evaluated to check the correctness of the result model and highlight design flaws for engineers. A benchmark scenario is built up from well defined phases.
 
@@ -294,7 +294,7 @@ The exact versions of the used software tools and parameters of the measurement 
   * CPU: Intel(R) Xeon(R) CPU L5420 @2.50 GHz
   * 32 GB RAM
 
-#### Sources:
+#### Sources
 
 Metamodels, tool specific benchmark codes and helping Linux scripts are available for download from SVN.
 
