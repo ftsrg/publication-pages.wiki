@@ -12,6 +12,8 @@
 
 [Visualization of Traceability Models](https://github.com/FTSRG/publication-pages/wiki/Visualization-of-Traceability-Models)
 
+[Incremental View Model Synchronization Using Partial Models](https://github.com/FTSRG/publication-pages/wiki/Incremental View-Model-Synchronization-Using-Partial-Models)
+
 #### EMF-IncQuery
 
 [Towards the Automated Generation of Consistent, Diverse, Scalable and Realistic Graph Models](https://github.com/FTSRG/publication-pages/wiki/Towards-the-Automated-Generation-of-Consistent,-Diverse,-Scalable,-and-Realistic-Graph-Models)
