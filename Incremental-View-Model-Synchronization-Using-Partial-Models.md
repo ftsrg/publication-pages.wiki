@@ -84,3 +84,42 @@ Table 3. Change mixes.
 | Set switch operational | 15 | 0 | 33 | 16 | 0 |
 
 Each experiment was executed 30 times after 10 warmup runs on a cloud-based virtual environment (with 4 CPU, 16 GB memory and 8 GB disk size, `m5.xlarge`) on Amazon AWS. Heap space of the Java virtual machine was limited to 15 GB.
+
+## Results
+
+Our evaluation results comparing the performance of core reactive VIATRA transformations and our view model approach are presented in Fig. 1-3, where the two VIATRA transformations (source vs. trace-reactive)  have very similar behavior. The two key internal phases of our approach separating the source-to-partial model (S2PT) transformation and partial-model-to-target (PT2T) materialization stages (with propagation and concretization) are presented in Fig. 4.
+
+Since the *VirtualSwitch* case is dominated by the size of the source model while the *Dependability* case is dominated by size of the target model, the logarithmic horizontal (x) axis presents a combined model size as the geometric mean (`sqrt(|src| * |trg|)`) of source and target model sizes (i.e. number of objects) which is compatible with the logarithmic scale of the plots. The logarithmic vertical (y) axis presents the execution times (in ms).
+
+![Comparison plot 1](https://github.com/FTSRG/viewmodel/blob/models2018/benchmarks/figures/comparison_plot_1.png?raw=true)
+
+Fig. 1. Comparison of our approach with VIATRA reactive transformations.
+
+![Comparison plot 2](https://github.com/FTSRG/viewmodel/blob/models2018/benchmarks/figures/comparison_plot_2.png?raw=true)
+
+Fig. 2. Comparison of our approach with VIATRA reactive transformations (continued).
+
+![Comparison plot 3](https://github.com/FTSRG/viewmodel/blob/models2018/benchmarks/figures/comparison_plot_3.png?raw=true)
+
+Fig. 3. Comparison of our approach with VIATRA reactive transformations (continued).
+
+![Instrumented batch transformation plot](https://github.com/FTSRG/viewmodel/blob/models2018/benchmarks/figures/instr_plot.png?raw=true)
+
+Fig. 4. Comparison of the S2PT and PT2T stages.
+
+The intermediate partial model for the largest source models had (1) 38K partial model variables and 58K partial model atomic statements which represents 8K target objects (*VirtualSwitch*) and (2) 222K partial model variables and 401K partial model atomic statements to represent 72K target objects (*Dependability*).
+
+Table 4. Partial model sizes.
+
+| Scale factor|Case study    | Partial model variables| Partial model constraints|
+|------------:|:-------------|-----------------------:|-------------------------:|
+|            1|Dependability |                    9023|                     16277|
+|            2|Dependability |                   18137|                     32719|
+|            4|Dependability |                   40413|                     72907|
+|            8|Dependability |                  107689|                    194285|
+|           16|Dependability |                  222231|                    400936|
+|           16|VirtualSwitch |                    2135|                      3280|
+|           32|VirtualSwitch |                    4536|                      6992|
+|           64|VirtualSwitch |                    8920|                     13720|
+|          128|VirtualSwitch |                   18429|                     28360|
+|          256|VirtualSwitch |                   38021|                     58520|
