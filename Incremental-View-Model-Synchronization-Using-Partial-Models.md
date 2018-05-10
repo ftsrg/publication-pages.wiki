@@ -91,19 +91,19 @@ Our evaluation results comparing the performance of core reactive VIATRA transfo
 
 Since the *VirtualSwitch* case is dominated by the size of the source model while the *Dependability* case is dominated by size of the target model, the logarithmic horizontal (x) axis presents a combined model size as the geometric mean (`sqrt(|src| * |trg|)`) of source and target model sizes (i.e. number of objects) which is compatible with the logarithmic scale of the plots. The logarithmic vertical (y) axis presents the execution times (in ms).
 
-![Comparison plot 1](https://github.com/FTSRG/viewmodel/blob/models2018/benchmarks/figures/comparison_plot_1.png?raw=true)
+![Comparison plot 1](https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/Models2018ViewModel/comparison_plot_1.png)
 
 Fig. 1. Comparison of our approach with VIATRA reactive transformations.
 
-![Comparison plot 2](https://github.com/FTSRG/viewmodel/blob/models2018/benchmarks/figures/comparison_plot_2.png?raw=true)
+![Comparison plot 2](https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/Models2018ViewModel/comparison_plot_2.png)
 
 Fig. 2. Comparison of our approach with VIATRA reactive transformations (continued).
 
-![Comparison plot 3](https://github.com/FTSRG/viewmodel/blob/models2018/benchmarks/figures/comparison_plot_3.png?raw=true)
+![Comparison plot 3](https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/Models2018ViewModel/comparison_plot_3.png)
 
 Fig. 3. Comparison of our approach with VIATRA reactive transformations (continued).
 
-![Instrumented batch transformation plot](https://github.com/FTSRG/viewmodel/blob/models2018/benchmarks/figures/instr_plot.png?raw=true)
+![Instrumented batch transformation plot](https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/Models2018ViewModel/instr_plot.png)
 
 Fig. 4. Comparison of the S2PT and PT2T stages.
 
