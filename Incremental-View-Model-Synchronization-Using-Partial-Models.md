@@ -1,6 +1,6 @@
 This is the publication page for the paper "Incremental View Model Synchronization Using Partial Models".
 
-_Currently under construction_
+_The source code is under legal revision and will be available as open source software soon._
 
 # Evaluation
 
@@ -20,7 +20,7 @@ We selected two substantially different view transformation challenges for our i
 
 1. *VirtualSwitch* is a filtering transformation taken from the VAO'14 paper [Query-driven incremental synchronization of view models](https://dl.acm.org/citation.cfm?id=2631677) (see the [publication page](https://github.com/FTSRG/publication-pages/wiki/Query-driven-synchronization) for details). The implementation of this case study is available in the [ViewModel repository](https://github.com/FTSRG/viewmodel/blob/models2018/benchmarks/plugins/hu.bme.mit.inf.viewmodel.benchmarks.viewmodel/src/hu/bme/mit/inf/viewmodel/benchmarks/viewmodel/virtualswitchview/RailwayModel2VirtualSwitchModel.viewmodel).
 
-2. *Dependability is an extended version of the case study used in this paper which aims to compose two separate transformations in a way that the target Petri net model is significantly larger than any of the two source models.
+2. *Dependability* is an extended version of the case study used in this paper which aims to compose two separate transformations in a way that the target Petri net model is significantly larger than any of the two source models. The implementation of this case study is available in the [ViewModel repository](https://github.com/FTSRG/viewmodel/blob/models2018/benchmarks/plugins/hu.bme.mit.inf.viewmodel.benchmarks.viewmodel/src/hu/bme/mit/inf/viewmodel/benchmarks/viewmodel/dependability/Dependability2PetriNet.viewmodel).
 
 We believe that these transformations are representative for key practical applications of view transformations: the *VirtualSwitch* scenario is typical for in traditional view models with information loss while the transformation challenges in the *Dependability* case are common for the formal analysis of extra-functional properties of systems.
 
