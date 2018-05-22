@@ -1,6 +1,6 @@
 This is the publication page for the paper "Incremental View Model Synchronization Using Partial Models".
 
-_The source code is under legal revision and will be available as open source software soon._
+_The source code is available under the terms of the Eclipse Public License, version 1.0 at https://github.com/FTSRG/viewmodel_
 
 # Evaluation
 
