@@ -16,7 +16,7 @@
 
 #### EMF-IncQuery and Viatra Query
 
-[Diversity of Graph Models and Graph Generators in Mutation Testing](https://github.com/FTSRG/publication-pages/wiki/Diversity-of-Graph-Models-and-Graph-Generators-in-Mutation-Testing)
+[Diversity of Graph Models and Graph Generators in Mutation Testing](https://github.com/FTSRG/publication-pages/wiki/Diversity-STTT-2019)
 
 [Towards the Automated Generation of Consistent, Diverse, Scalable and Realistic Graph Models](https://github.com/FTSRG/publication-pages/wiki/Towards-the-Automated-Generation-of-Consistent,-Diverse,-Scalable,-and-Realistic-Graph-Models)
 
