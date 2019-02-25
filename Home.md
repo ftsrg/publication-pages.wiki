@@ -14,7 +14,9 @@
 
 [Incremental View Model Synchronization Using Partial Models](https://github.com/FTSRG/publication-pages/wiki/Incremental-View-Model-Synchronization-Using-Partial-Models)
 
-#### EMF-IncQuery
+#### EMF-IncQuery and Viatra Query
+
+[Diversity of Graph Models and Graph Generators in Mutation Testing](https://github.com/FTSRG/publication-pages/wiki/Diversity-of-Graph-Models-and-Graph-Generators-in-Mutation-Testing)
 
 [Towards the Automated Generation of Consistent, Diverse, Scalable and Realistic Graph Models](https://github.com/FTSRG/publication-pages/wiki/Towards-the-Automated-Generation-of-Consistent,-Diverse,-Scalable,-and-Realistic-Graph-Models)
 
@@ -60,7 +62,7 @@
 
 [The Train Benchmark: cross-technology performance evaluation of continuous model queries](http://link.springer.com/article/10.1007/s10270-016-0571-8)
 
-###Other
+#### Other
 
 [Realtime gesture recognition with Jnect and Esper](https://github.com/FTSRG/publication-pages/wiki/Realtime-gesture-recognition-with-Jnect-and-Esper)
 
