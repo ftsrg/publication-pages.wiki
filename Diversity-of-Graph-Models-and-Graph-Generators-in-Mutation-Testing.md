@@ -6,4 +6,4 @@ This page contains supplementary material for the measurements taken in our 2019
 
 ## Appendix on Case Study Details: Test Generation for Wind Turbine Access Control Policies
 
-See attached document.
+See attached [document](https://github.com/FTSRG/publication-pages/blob/master/sttt19-appendix-extracted.pdf).
