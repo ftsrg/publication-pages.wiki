@@ -16,7 +16,7 @@
 
 #### EMF-IncQuery and Viatra Query
 
-[Automated Generation of Consistent, Diverse and Structurally Realistic Graph Models](https://github.com/FTSRG/publication-pages/wiki/Realistic-Sosym-2021)
+[Automated Generation of Consistent, Diverse and Structurally Realistic Graph Models](https://github.com/FTSRG/publication-pages/wiki/Automated-Generation-of-Consistent,-Diverse-and-Structurally-Realistic-Graph-Models)
 
 [Diversity of Graph Models and Graph Generators in Mutation Testing](https://github.com/FTSRG/publication-pages/wiki/Diversity-STTT-2019)
 
