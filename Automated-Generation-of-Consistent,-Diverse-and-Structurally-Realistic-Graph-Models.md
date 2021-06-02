@@ -21,7 +21,7 @@ We compared different model generation approaches to evaluate how realistic are 
 4. We evaluated our realistic graph generator (Real) guided with the graph metrics OD, NA, MPC, NTD and VIO (see Table 1) using the appropriate distances (KS, MD, AD). Moreover, we used a combined metric Comb that measures all these metrics simultaneously, with or without the number of violations (Comb+V vs. Comb−V).
 
 # Generated Models
-Generated Models are available to download from [here](https://drive.google.com/file/d/1nVeojq4YrESVqwTl5htryNOWl7WxfURj/view?usp=sharing)
+Generated Models are available to download from [the repository](https://github.com/ftsrg/publication-pages/blob/master/REAL-Models.zip)
 
 
 ***
