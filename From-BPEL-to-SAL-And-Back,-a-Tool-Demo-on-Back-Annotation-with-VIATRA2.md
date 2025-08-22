@@ -29,11 +29,11 @@ The business process execution animation
 
 After the execution trace is loaded, the business process animation is set in the initial state. The "Step Forward" button can be used for navigating forwards in the trace and the "Step back" button becomes active if there is an earlier step.
 
-![](https://github.com/FTSRG/publication-pages/wiki/FromBpel/initial state.png)
+![](https://github.com/FTSRG/publication-pages/wiki/FromBpel/initial%20state.png)
 
 Animation Initial State
 
-![](https://github.com/FTSRG/publication-pages/wiki/FromBpel/3rd step state.png)
+![](https://github.com/FTSRG/publication-pages/wiki/FromBpel/3rd%20step%20state.png)
 
 Animation Middle State
 
@@ -42,15 +42,15 @@ Animation Middle State
 
 With the "Fast stepping" button enabled, longer execution traces can be easier navigated as the "Step Forward" and "Step Backward" functions move 5 steps in the trace instead of one.
 
-![](https://github.com/FTSRG/publication-pages/wiki/FromBpel/fast step 0.png)
+![](https://github.com/FTSRG/publication-pages/wiki/FromBpel/fast%20step%200.png)
 
 Fast stepping - Step 0
 
-![](https://github.com/FTSRG/publication-pages/wiki/FromBpel/fast step 5.png)
+![](https://github.com/FTSRG/publication-pages/wiki/FromBpel/fast%20step%205.png)
 
 Fast stepping - Step 5
 
-![](https://github.com/FTSRG/publication-pages/wiki/FromBpel/fast step 10.png)
+![](https://github.com/FTSRG/publication-pages/wiki/FromBpel/fast%20step%2010.png)
 
 Fast stepping - Step 10
 
@@ -59,7 +59,7 @@ Fast stepping - Step 10
 
 Instead of clicking on the "Step Forward" button over and over again, the execution can be animated continuously with our implementation. The animation steps forward in the trace with a given time interval as long as the trace lasts. Currently, the animation keeps playing as long as it remains enabled, starting from the beginning after the trace is finished.
 
-![](https://github.com/FTSRG/publication-pages/wiki/FromBpel/animate state.png)
+![](https://github.com/FTSRG/publication-pages/wiki/FromBpel/animate%20state.png)
 
 Continuous animation
 
