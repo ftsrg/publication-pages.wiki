@@ -1,10 +1,13 @@
-######_Tags:EMF-IncQuery publication_ 
+# A Demonstration of the EMF-IncQuery Development Environment
+
+**Publication:** [EMF-IncQuery: An integrated development environment for live model queries](https://www.sciencedirect.com/science/article/pii/S0167642314000082). Science of Computer Programming, Volume 98, Part 1, February 2015, Pages 80-99.
+
+**Tags:** EMF-IncQuery, publication
+
+This page is created to supplement the paper **EMF-IncQuery: An Integrated Development Environment for Live Model Queries** by _Zoltán Ujhelyi, Ábel Hegedüs, Gábor Bergmann, Ákos Horváth, István Ráth_ and _Dániel Varró_.
 
 
-This page is created as to supplement the proposed paper **EMF-IncQuery: An Integrated Development Environment for Live Model Queries** by _Zoltán Ujhelyi, Ábel Hegedüs, Gábor Bergmann, Ákos Horváth, István Ráth_ and _Dániel Varró_.
-
-
-###Installation
+## Installation
 
 To evaluate the example of the paper (and EMF-IncQuery in general), the following prerequisites are to be installed:
 * **JDK 6** (JDK7 will also work)
@@ -22,14 +25,14 @@ For reproducibility, a composite update site has been created from all dependenc
 However, in general we recommend following the steps of the [Getting Started with EMF-IncQuery guide](http://viatra.inf.mit.bme.hu/node/107) for installation.
 
 
-###Obtaining the Source Code for EMF-IncQuery
+## Obtaining the Source Code for EMF-IncQuery
 
 As of 16th November, 2012 all source code is managed in the projects Github page. In the near future it is planned to move all source code to the [projects new site](http://eclipse.org/incquery) at eclipse.org.
 To set up the development environment of EMF-IncQuery with source code directly from Github, please consult [the developer guide](http://viatra.inf.mit.bme.hu/content/setting-emf-incquery-development-environment).
 For reproducibility, we also attached a [zipped version](https://github.com/FTSRG/publication-pages/wiki/A-Demonstration/EMF-IncQuery-Release-0.6.8.zip) (5,4 MB) of the source code to this page.
 
 
-###Evaluating the EMF-IncQuery Development Environment
+## Evaluating the EMF-IncQuery Development Environment
 
 To get started with EMF-IncQuery, please consult either our [school example](http://viatra.inf.mit.bme.hu/incquery/examples/school), that features a step-by-step introduction to the usage. Otherwise, we have created a Cheat sheet inside Eclipse: select Help/Cheat sheets, and look for the Getting started sheet.
 
