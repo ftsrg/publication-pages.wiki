@@ -1,12 +1,24 @@
-**!Currently Under Construction!**
+# Incremental Backward Change Propagation of View Models by Logic Solvers
 
-This page is dedicated to the measurement results of the research paper "Incremental Backward Change Propagation of View Models by Logic Solvers". For more information please write to semerath@mit.bme.hu.
+**Tags:** backward change propagation, view models, logic solvers, model synchronization, SAT solvers, Alloy Analyzer, delta-based transformations, bidirectional transformations
+
+**Authors:** Oszkár Semeráth, Csaba Debreceni, Ákos Horváth, and Dániel Varró
+
+## Publication
+
+Oszkár Semeráth, Csaba Debreceni, Ákos Horváth, and Dániel Varró: Incremental Backward Change Propagation of View Models by Logic Solvers. In *Proceedings of the ACM/IEEE 19th International Conference on Model Driven Engineering Languages and Systems*, MODELS '16, Saint-Malo, France, October 2-7, 2016, pp. 306-316, ACM, New York, NY, USA, 2016.
+
+## Abstract
+
+This paper introduces a novel delta-based backward transformation technique using SAT solvers to synthesize valid and consistent change candidates in the source model, where only forward transformation rules are specified for the view models. The approach proposes an iterative process for generating valid instance models by calling existing logic solvers as black-box components using various approximations of metamodels and constraints to improve overall scalability. Key contributions include enhanced metamodel pruning, partial instance models, and constraint approximation techniques to reduce model generation complexity.
+
+**Note:** This page is dedicated to the measurement results of the research paper. For more information please write to semerath@mit.bme.hu.
 
 In order to evaluate the performance of the key step of our backward change propagation technique we have conducted initial measurements on a prototype implementation in the context of the running example as case study (taken from the CONCERTO project). Our evaluation exclusively focuses on assessing the performance of the model generation step for the source model
 (detailed in Sec. 3.3), and excludes the performance evaluation of change partitioning (Sec. 3.2). In our initial experiments, we experienced that both the change partitioning time (i.e. the selection of affected source elements) and the
 forward transformation time is negligible (less than 1 second for the largest problems we measured) compared to the time required to solve the logic problem by Alloy. Thus performance limitations are dominated by the latter.
 
-# Change propagation problem generator
+## Change Propagation Problem Generator
 In order to measure the performance of our technique we extended the running example of the paper to a change
 propagation benchmark, which can be parametrized and scaled by the size (**s**) of the source model and the number of
 changes (**c**) in the views. We have created valid health care models in the following five steps:
@@ -106,12 +118,12 @@ There are two size 2 models with *c*=1 and *c=2*, where red model elements are r
 
 As a result, we obtain non-trivial source and view models, while the random changes of the view model remain semantically meaningful.
 
-# Measurement Setup
+## Measurement Setup
 Each model generation task was executed on the generated healthcare change propagation problems using the [Alloy Analyzer](http://alloy.mit.edu/alloy/downloads/alloy4.2.jar) with SAT4j-solver (available at the link). Each change propagation problem is solved with our incremental solution which generates only the affected part in the source model. As a baseline, we compare it to a solution which generates full models for a view model. The full model generation is achieved as a corner case of the incremental generation where the changed view models are interpreted as if they were newly created, and no part of the source model is preserved.
 
 We measured the runtime of Alloy Analyzer, which consists of an initial conversion to a conjunctive normal form and then solving the SAT-problem by the back-end solver. We executed each measurement 5 times, then the average of the execution times was calculated. The measurements were executed with a 120 second timeout on an average personal computer.
 
-# Measurement Cases
+## Measurement Cases
 
 For the sake of reproducability, we uploaded the cases presented in the paper.
 * [This file](https://github.com/FTSRG/publication-pages/wiki/bx_modelgenerator/Measurements.xlsx) contains results measured by us.
