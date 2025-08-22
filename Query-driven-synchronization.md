@@ -1,10 +1,36 @@
-######_Tags: EMF-IncQuery query-based object view models_
+# Query-driven Synchronization
 
-This page contains additional information about the VAO 2012 paper [Query-driven incremental synchronization of view models](http://dl.acm.org/citation.cfm?id=2631677).
-
-**Authors:** [Debreceni Csaba](http://inf.mit.bme.hu/en/members/debrecenics), [Ákos Horváth](http://inf.mit.bme.hu/en/members/ahorvath), [Ábel Hegedüs](http://inf.mit.bme.hu/en/members/hegedusa), [Zoltán Ujhelyi](http://inf.mit.bme.hu/en/members/ujhelyiz), [István Ráth](http://inf.mit.bme.hu/en/members/rath) and [Dániel Varró](http://inf.mit.bme.hu/en/members/varro)
+## Abstract
 
 Views are key concepts of domain-specific modeling in order to provide specific focus of the designers by abstracting from unnecessary details of the underlying abstract model. Usually, these views are represented as models themselves (view models), computed from the source model. However, the efficient maintenance of views when the source model changes is challenging, as recalculation from scratch has to be avoided to achieve scalability. This benchmark aims to measure query-based view model creation performance from detailed source models with the EMF-IncQuery framework.
+
+## Publication
+
+**Paper:** Query-driven incremental synchronization of view models  
+**Authors:** Csaba Debreceni, Ákos Horváth, Ábel Hegedüs, Zoltán Ujhelyi, István Ráth, Dániel Varró  
+**Workshop:** 2nd Workshop on View-Based, Aspect-Oriented and Orthographic Software Modelling (VAO 2014)  
+**Date:** July 22, 2014  
+**Location:** York, United Kingdom (co-located with STAF 2014)  
+**Pages:** 31:31–31:38  
+**Publisher:** ACM  
+**DOI:** [10.1145/2631675.2631677](https://doi.org/10.1145/2631675.2631677)
+
+## Citation
+
+```bibtex
+@inproceedings{debreceni2014query,
+  title={Query-driven incremental synchronization of view models},
+  author={Debreceni, Csaba and Horv{\'a}th, {\'A}kos and Heged{\H{u}}s, {\'A}bel and Ujhelyi, Zolt{\'a}n and R{\'a}th, Istv{\'a}n and Varr{\'o}, D{\'a}niel},
+  booktitle={Proceedings of the 2nd Workshop on View-Based, Aspect-Oriented and Orthographic Software Modelling},
+  pages={31:31--31:38},
+  year={2014},
+  publisher={ACM},
+  location={York, United Kingdom},
+  doi={10.1145/2631675.2631677}
+}
+```
+
+**Tags:** `view-models`, `model-synchronization`, `incremental-queries`, `EMF-IncQuery`, `view-based-modeling`, `railway-system`
 
 ## Case Study Overview
 
@@ -321,7 +347,7 @@ pattern connectedSwitchesInFailure(source : Switch, target : Switch) {
 
 ## Measurement
 
-All measurements were executed on a developer PC with a 3.5 GHz Core i7 processor, 16 GB RAM, Windows 7 and Java 7\. To avoid interference between different executions, each time a new JVM was created with a 2 GB heap limit. The time to start up and shut down the JVM was not included in the measurement results.
+All measurements were executed on a developer PC with a 3.5 GHz Core i7 processor, 16 GB RAM, Windows 7 and Java 7. To avoid interference between different executions, each time a new JVM was created with a 2 GB heap limit. The time to start up and shut down the JVM was not included in the measurement results.
 
 ### Runtime Performance
 
