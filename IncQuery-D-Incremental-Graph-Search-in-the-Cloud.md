@@ -7,10 +7,10 @@
 ## Publication
 
 **Workshop version:**
-Benedek Izsó, Gábor Szárnyas, István Ráth, and Dániel Varró: IncQuery-D: Incremental Graph Search in the Cloud. In *Proceedings of the Workshop on Scalability in Model Driven Engineering*, BigMDE 2013, pp. 4:1–4:4, ACM, New York, 2013.
+Benedek Izsó, Gábor Szárnyas, István Ráth, and Dániel Varró: [IncQuery-D: Incremental Graph Search in the Cloud](https://dl.acm.org/doi/10.1145/2520911.2520915). In *Proceedings of the Workshop on Scalability in Model Driven Engineering*, BigMDE 2013, pp. 4:1–4:4, ACM, New York, 2013.
 
 **Extended conference version:**
-Benedek Izsó, Gábor Szárnyas, István Ráth, and Dániel Varró: IncQuery-D: A Distributed Incremental Model Query Framework in the Cloud. In *Model-Driven Engineering Languages and Systems*, MODELS 2014, Lecture Notes in Computer Science, vol 8767, Springer, Cham, 2014.
+Benedek Izsó, Gábor Szárnyas, István Ráth, and Dániel Varró: [IncQuery-D: A Distributed Incremental Model Query Framework in the Cloud](https://link.springer.com/chapter/10.1007/978-3-319-11653-2_40). In *Model-Driven Engineering Languages and Systems*, MODELS 2014, Lecture Notes in Computer Science, vol 8767, Springer, Cham, 2014.
 
 ## Abstract
 
