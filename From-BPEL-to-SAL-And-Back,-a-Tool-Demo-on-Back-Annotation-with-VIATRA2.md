@@ -1,16 +1,22 @@
-######Tags: _publication VIATRA2_
+# From BPEL to SAL And Back: a Tool Demo on Back Annotation with VIATRA2
+
+**Publication**: Hegedűs, Á., Ráth, I., Varró, D. (2009). From BPEL to SAL and Back: A Tool Demo on Back-Annotation with VIATRA2. In: *Proceedings of SEFM Posters and Tool Demo Session Track*, pages 35-42, September 2009.
+
+**Abstract**: This paper presents an end-to-end back-annotation tool including an execution trace metamodel and a technique for replaying a simulation run according to the persisted execution trace model. The tool is implemented using the VIATRA2 model transformation framework and demonstrates animation capabilities for BPEL business processes within the Eclipse BPEL Designer environment.
+
+**Tags**: `VIATRA2` `back-annotation` `BPEL` `model-transformation` `execution-traces` `animation` `tool-demo` `publication`
 
 **Authors:** Ábel Hegedüs, István Ráth, Dániel Varró
 
-In the proposed SEFM Tool demo we proposed the presentation of an end-to-end back-annotation tool including an execution trace metamodel and a technique for replaying a simulation run according to the persisted execution trace model.1
+In the proposed SEFM Tool demo we proposed the presentation of an end-to-end back-annotation tool including an execution trace metamodel and a technique for replaying a simulation run according to the persisted execution trace model.¹
 
-### Implementation details
+## Implementation details
 
 Here, some further details along with screenshots of the tool are presented. The tool is implemented in Java and the VIATRA2 model transformation framework.
 The execution trace models are stored in the model space of the VIATRA2 framework along with the trace manipulator transformation. The framework can be accessed from the Eclipse environment through graphical user interface and through native Java code as well. Our tool uses a model controller which invokes the VIATRA2 framework and assembles the parameters for the execution trace manipulation transformation.
 The tool includes an animation controller with a graphical interface and underlying program code. Here, the high-level trace manipulation operators are visible as buttons of the graphical view. We used execution traces of BPEL business processes and extended the Eclipse BPEL Designer to animate the processes. Click on the images to view the full sized version.
 
-###The execution trace controller graphical view
+## The execution trace controller graphical view
 
 The graphical view can be used to load an existing execution trace model, navigate in the trace forwards and backwards. It is possible to reset the trace to the beginning and enable fast stepping (for jumping through 5 steps at a time instead of one). Finally, continuous animation can be started and stopped.
 
@@ -58,7 +64,7 @@ Instead of clicking on the "Step Forward" button over and over again, the execut
 Continuous animation
 
 
-### The execution trace controller code fragment
+## The execution trace controller code fragment
 
 The below code fragment is from the implementation of the trace controller view. The "modelC" is the reference to the model controller. The return value signals whether the trace had another step or if the trace is ended. This is required fto correctly display the current step index.
 
@@ -67,7 +73,7 @@ The below code fragment is from the implementation of the trace controller view.
 Animation controller class
 
 
-### Transformation framework
+## Transformation framework
 
 The VIATRA2 model space can be viewed using the user interface of the model transformation framework as well. The execution trace and the dynamic model are both visible in the tree structure of the model space.
 
@@ -84,6 +90,7 @@ Model transformation fragment
 
 
 The complete implementation and any related details are available on request. Please do not hesitate to ask.
-Footnotes:
 
-1. This work was partially supported by the SENSORIA (IST-3-016004) European project and the CertiMoT project.
+**Footnotes:**
+
+¹ This work was partially supported by the SENSORIA (IST-3-016004) European project and the CertiMoT project.
