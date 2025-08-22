@@ -17,7 +17,7 @@ GRaTS implements a framework to run discrete-event stochastic simulations of sem
 
 ## Technical Implementation
 
-GRaTS is implemented in Java as a functionality of [VIATRA2](/node/1), a rule-based language interpreter based on abstract state machines and incremental pattern matching, available as an Eclipse plugin. GRaTS relies on the implementation of graph transformation given by VIATRA2, taking advantage of incremental pattern matching to deal efficiently with semi-Markov processes.
+GRaTS is implemented in Java as a functionality of [VIATRA](https://eclipse.dev/viatra), a rule-based language interpreter based on abstract state machines and incremental pattern matching, available as an Eclipse plugin. GRaTS relies on the implementation of graph transformation given by VIATRA2, taking advantage of incremental pattern matching to deal efficiently with semi-Markov processes.
 
 ### Key Features
 
