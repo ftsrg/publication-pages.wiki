@@ -1,4 +1,15 @@
-###Overview
+# Realtime Gesture Recognition with Jnect and Esper
+
+**Tags:** realtime, gesture-recognition, EMF-IncQuery, Jnect, Esper, Kinect, complex-event-processing, EclipseCon
+
+## Abstract
+
+This page presents a realtime gesture recognition system demonstrated at EclipseCon Europe 2012. The system integrates Microsoft Kinect with Eclipse technologies to recognize both static gestures and dynamic gesture sequences in realtime. The demonstration showcases how Eclipse technologies and EMF-IncQuery can be embedded into high-performance applications while retaining the benefits of model-driven approaches.
+
+**Tech Demo Presented at:** EclipseCon Europe 2012  
+**Presenter:** [István Ráth](https://www.inf.mit.bme.hu/members/rath)
+
+## Overview
 
 This page is about a tech demo for EclipseCon Europe 2012. We connect Microsoft Kinect with Eclipse technologies using:
 * the [Jnect](https://code.google.com/a/eclipselabs.org/p/jnect/) plugin for processing Kinect Data
@@ -10,12 +21,11 @@ The overall goal is to demonstrate that the combination of these technologies yi
 
 We are aware that gesture recognition can be implemented in many different (more efficient) ways, however the aim is to highlight the fact that Eclipse technologies and EMF(-IncQuery) in particular can be embedded into high performance applications, while retaining the well-known benefits of the model-driven/model-assisted approach.
 
-####Acknowledgements
+## Acknowledgements
 
 We wish to thank [István Dávid](http://msdl.cs.mcgill.ca/people/istvan) for help with Esper and [Dr. Jonas Helming](http://eclipsesource.com/blogs/author/jhelming/) for providing the original idea for the "YMCA" demo.
 
-
-####Presentation
+## Presentation
 
 The following video illustrates the system in action as it was presented at EclipseCon Europe 2012:
  
@@ -24,18 +34,18 @@ The following slideshow contains a high-level overview of the architecture:
  
 **[Gesture recognition with Jnect, EMF-IncQuery, Esper and GEF3D](http://www.slideshare.net/IstvanRath/gesture-recognition-with-jnect-emfincquery-esper-and-gef3d)** from **[Istvan Rath](http://www.slideshare.net/IstvanRath)**
 
-###Trying the demo
+## Trying the Demo
 
-####Getting the code
+### Getting the Code
 
 The complete source code for this demo is available under open source licences at Github.
 
 Please note that several modifications were required to the original Jnect source to make this work, so the Github repository contains all necessary sources for running the software - the original Jnect should not be present in your configuration.
 
 
-####Additional videos
+### Additional Videos
 
-####YMCA
+#### YMCA
 
 
 [![YMCA](https://github.com/FTSRG/publication-pages/wiki/Realtime/JnectVideo1.png)](https://vimeo.com/51812970)
@@ -47,7 +57,7 @@ This video demonstrates the system in action. A test user performs the complete 
 Each character is recognized as a graph pattern match on the live body model, and converted into an " atomic recognition event". (Shown as e.g. "[Y]" in the upper text field.) The Esper CEP engine continuously analyzes the event stream (managing time windows while doing so) and whenever the complete "YMCA" (or "IQ") sequence is recognized the "[  YMCA  ]" character sequence is displayed.
 
 
-####The Robot Demo
+#### The Robot Demo
 
 
 [![The Robot Demo](https://github.com/FTSRG/publication-pages/wiki/Realtime/JnectVideo2.png)](https://vimeo.com/51812969)
@@ -57,12 +67,12 @@ This video demonstrates two features:
 * this gesture sequence is then translated to operating system-level keypresses so that an external tool (Powerpoint) can be controlled.
 
 
-###How it works
+## How It Works
 
 The basis for this demo is the live EMF model maintained by the Jnect plugin. Essentially, Jnect converts the XML stream coming from the Microsoft Kinect SDK into an EMF instance model. In each "frame", the XML document contents are copied into the EMF model - these informations mostly contain coordinates of body parts. Approximately 20 such frames are processed per second.
 
 
-####Realtime pattern matching by EMF-IncQuery
+### Realtime Pattern Matching by EMF-IncQuery
 
 Jnect's live EMF model is processed by EMF-IncQuery. EMF-IncQuery is an incremental query engine that instantiates complex graph-pattern based queries over EMF instance models, and automatically processes the model's changes (using the EMF Notification API) so that the query results are always kept up-to-date.
 
@@ -144,12 +154,12 @@ pattern upperArmsInY(LE:LeftElbow,
 The "upperArmsInY" pattern may be of particular interest. This pattern is used to define a geometrical constraint on the upper arms of the user. EMF-IncQuery allows the developer to include Xbase expressions (that will be compiled to Java code) and here this feature is heavily used to wire vector math calculations into the query.
 
 
-####Complex event detection by Esper
+### Complex Event Detection by Esper
 
 EMF-IncQuery not only keeps the result/match set of queries up-to-date all the time, but it also provides event-driven deltas through its DeltaMonitor API that allows the developer to process changes in the query results in an efficient, event-driven way. 
 
 
-#####Feeding IncQuery pattern match events into Esper's event stream
+#### Feeding IncQuery Pattern Match Events into Esper's Event Stream
 
 ```
 /**
@@ -182,7 +192,7 @@ public class EsperAdapter {
 This code snippet demonstrates how the DeltaMonitor API can be used. In each turn (the callbackAfterUpdates callback Runnable is called ONLY if there is a change in the result set of the query -- that is, the body state has changed enough so that gestures need to be updated), the .matchFoundEvents and .matchLostEvents collections are processed and each newly found match is converted into a PatternMatchEvent DTO that will be pushed into the Event stream.
 
 
-#####Recognizing IncQuery pattern match events in discrete time windows
+#### Recognizing IncQuery Pattern Match Events in Discrete Time Windows
 
 The Esper complex event processor is then used to process the stream of such events.
 
@@ -211,7 +221,7 @@ public class EsperPatternListenerFeedback extends EsperPatternListener {
 EventPatternListener provides feedback into the Esper event stream, turning the isolated low-level PatternMatchEvent into an EsperMatchEvent.
 
 
-#####Recognizing complex event patterns
+#### Recognizing Complex Event Patterns
 
 Finally, complex event filters such as YMCAFilterWithWindowFeedback are used to search the stream of higher level EsperMatchEvents for complete gesture sequences like "YMCA".
 
