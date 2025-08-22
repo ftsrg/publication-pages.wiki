@@ -1,4 +1,4 @@
-#### VIATRA2
+#### VIATRA
 
 [From BPEL to SAL And Back, a Tool Demo on Back Annotation with VIATRA2](https://github.com/FTSRG/publication-pages/wiki/From-BPEL-to-SAL-And-Back,-a-Tool-Demo-on-Back-Annotation-with-VIATRA2)
 
@@ -14,7 +14,7 @@
 
 [Incremental View Model Synchronization Using Partial Models](https://github.com/FTSRG/publication-pages/wiki/Incremental-View-Model-Synchronization-Using-Partial-Models)
 
-#### EMF-IncQuery and Viatra Query
+#### EMF-IncQuery and VIATRA Query
 
 [Automated Generation of Consistent, Diverse and Structurally Realistic Graph Models](https://github.com/FTSRG/publication-pages/wiki/Automated-Generation-of-Consistent,-Diverse-and-Structurally-Realistic-Graph-Models)
 
@@ -42,9 +42,9 @@
 
 [Using queries for derived features (ECMFA12)](https://github.com/FTSRG/publication-pages/wiki/Using-queries-for-derived-features-(ECMFA12))
 
-[ASE 2011 : Incremental Evaluation of Model Queries over EMF Models: a Tutorial on EMF-IncQuery] (https://github.com/FTSRG/publication-pages/wiki/ASE-2011--Incremental-Evaluation-of-Model-Queries-over-EMF-Models,-a-Tutorial-on-EMF-IncQuery)
+[ASE 2011 : Incremental Evaluation of Model Queries over EMF Models: a Tutorial on EMF-IncQuery](https://github.com/FTSRG/publication-pages/wiki/ASE-2011--Incremental-Evaluation-of-Model-Queries-over-EMF-Models,-a-Tutorial-on-EMF-IncQuery)
 
-[ECMFA2011: Incremental Evaluation of Model Queries over EMF Models: a Tutorial on EMF-IncQuery] (https://github.com/FTSRG/publication-pages/wiki/ECMFA2011--Incremental-Evaluation-of-Model-Queries-over-EMF-Models,-a-Tutorial-on-EMF-IncQuery)
+[ECMFA2011: Incremental Evaluation of Model Queries over EMF Models: a Tutorial on EMF-IncQuery](https://github.com/FTSRG/publication-pages/wiki/ECMFA2011--Incremental-Evaluation-of-Model-Queries-over-EMF-Models,-a-Tutorial-on-EMF-IncQuery)
 
 [Benchmarking query technologies in model-driven scenarios](https://github.com/FTSRG/publication-pages/wiki/Benchmarking-query-technologies-in-model-driven-scenarios)
 
