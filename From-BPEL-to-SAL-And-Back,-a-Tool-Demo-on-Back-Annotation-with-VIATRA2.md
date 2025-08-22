@@ -1,6 +1,6 @@
 # From BPEL to SAL And Back: a Tool Demo on Back Annotation with VIATRA2
 
-**Publication**: Hegedűs, Á., Ráth, I., Varró, D. (2009). [From BPEL to SAL and Back: A Tool Demo on Back-Annotation with VIATRA2](https://ieeexplore.ieee.org/xpl/conhome/5292849/proceeding). In: *Proceedings of SEFM 2009: Seventh IEEE International Conference on Software Engineering and Formal Methods*, pages 35-42, IEEE Computer Society, November 2009.
+**Publication**: Hegedűs, Á., Ráth, I., Varró, D. (2009). From BPEL to SAL and Back: A Tool Demo on Back-Annotation with VIATRA2. In: *Proceedings of SEFM Posters and Tool Demo Session Track*, pages 35-42, September 2009.
 
 **Abstract**: This paper presents an end-to-end back-annotation tool including an execution trace metamodel and a technique for replaying a simulation run according to the persisted execution trace model. The tool is implemented using the VIATRA2 model transformation framework and demonstrates animation capabilities for BPEL business processes within the Eclipse BPEL Designer environment.
 
