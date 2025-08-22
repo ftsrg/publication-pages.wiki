@@ -1,10 +1,29 @@
-This page contains supplementary material for the measurements taken in book chapter "Towards the Automated Generation of Consistent, Diverse, Scalable, and Realistic Graph Models". For more details, ask the authors: 
+# Towards the Automated Generation of Consistent, Diverse, Scalable, and Realistic Graph Models
+
+## Publication Reference
+
+**Title:** Towards the Automated Generation of Consistent, Diverse, Scalable, and Realistic Graph Models  
+**Authors:** Dániel Varró, Oszkár Semeráth, Gábor Szárnyas, Ákos Horváth  
+**Publication:** Graph Transformation, Specifications, and Nets - In Memory of Hartmut Ehrig  
+**Publisher:** Springer  
+**Series:** Lecture Notes in Computer Science, vol 10800  
+**Year:** 2018  
+**Pages:** 285-312  
+**DOI:** https://doi.org/10.1007/978-3-319-75396-6_16
+
+## Abstract
+
+This chapter presents a long-term research challenge on how to generate graph models specific to a domain which are consistent, diverse, scalable and realistic at the same time. The work provides foundations for a class of model generators along a refinement relation which operates over partial models with 3-valued representation and ensures that subsequently derived partial models preserve the truth evaluation of well-formedness constraints in the domain. The approach aims to address the need for automated model generation in various application scenarios including software tool certification, validation of cyber-physical systems, and benchmarking graph databases.
+
+## Contact
+
+For more details, contact the authors:
 * varro@mit.bme.hu
 * semerath@mit.bme.hu
 * szarnyas@mit.bme.hu
 * ahorvath@mit.bme.hu
 
-# Yakindu Metamodel
+## Yakindu Metamodel
 
 We have extraced a simplified (pruned) metamodel from the Yakindu Statechart tool, which only contains elements relevant to the state hierarchy and transitions (excluding namespace management and action language). The simplified metamodel is illustrated below:
 
@@ -12,7 +31,7 @@ We have extraced a simplified (pruned) metamodel from the Yakindu Statechart too
 
 The **.ecore** metamodel is downloadable from [here](https://raw.githubusercontent.com/wiki/FTSRG/publication-pages/FMHE/yakindu_simplified.ecore).
 
-# Well-Formedness Constraints
+## Well-Formedness Constraints
 
 We have implemented several well-formedness constraint as graph patterns from the actual validation rules of the Yakindu developement environment. Patterns annoted by `@Constraint` indicate an error pattern.
 
@@ -108,6 +127,10 @@ pattern choiceHasNoIncoming(c: Choice) {
 }
 ```
 
-# Instance Models
+## Instance Models
 We have generated several instance models using Alloy and VIATRA-Solver. The models are available here: 
 https://github.com/FTSRG/publication-pages/tree/master/FMHE-Models
+
+---
+
+**Tags:** graph-models, model-generation, metamodel, viatra-solver, alloy, consistency, diversity, scalability, realistic-models, partial-models, well-formedness-constraints, yakindu, state-charts, publication
