@@ -1,4 +1,10 @@
-######_Tags: EMF-IncQuery publication_
+# Graph patterns from OCL: a performance evaluation
+
+**Publication**: Bergmann, G. (2014). Translating OCL to Graph Patterns. In: Dingel, J., Schulte, W., Ramos, I., Abrahão, S., Insfran, E. (eds) *Model-Driven Engineering Languages and Systems*. MODELS 2014. Lecture Notes in Computer Science, vol 8767. Springer, Cham. doi:10.1007/978-3-319-11653-2_41
+
+**Abstract**: This paper presents an automated mapping (OCL2IQ) that transforms a large sublanguage of OCL expressions to equivalent graph patterns in the dialect of EMF-IncQuery. The work demonstrates that efficient, incremental query evaluation can be delivered for OCL expressions by transforming them to graph patterns of equivalent semantics. Performance measurements using the Train Benchmark show that automatically generated graph patterns perform similarly to manually written EMF-IncQuery code, outperforming pure Java as well as stateless or incremental OCL-based approaches.
+
+**Tags**: `OCL` `graph-patterns` `EMF-IncQuery` `performance-evaluation` `model-queries` `Train-Benchmark` `query-optimization` `publication`
 
 Model-driven tools use model queries for many purposes, including validation of well-formedness rules and specification of derived features. The majority of declarative model query corpus available in industry appears to use the OCL language. Graph pattern based queries, however, would have a number of advantages due to their more abstract specification, such as performance improvements through advanced query evaluation techniques. As query performance can be a key issue with large models, evaluating graph patterns instead of OCL queries could be useful in practice. The measurements presented here give justification to automatically mapping OCL to equivalent graph patterns by showing that one can deliver efficient, incremental query evaluation for a subset of OCL expressions.
 
@@ -7,7 +13,7 @@ Model-driven tools use model queries for many purposes, including validation of 
 This benchmark page was created to supplement the article: [Translating OCL to Graph Patterns](https://inf.mit.bme.hu/research/publications/translating-ocl-graph-patterns), accepted into the programme of MODELS'14.
 
 
-###Overview of the approach
+## Overview of the approach
 
 Since the majority of declarative model query corpus available in industry appears to be OCL, the above mentioned benefits can only be reaped by translating OCL queries into graph patterns. This is not always possible, as OCL is more expressive. Nevertheless, by  extending prior work, an automated mapping **OCL2IQ** is presented in the paper that transforms a large sublanguage of OCL expressions to equivalent graph patterns in the dialect of [EMF-IncQuery](http://www.eclipse.org/incquery/).
 
@@ -16,7 +22,7 @@ The justification of the proposed mapping is that one can deliver efficient, inc
 The [Train Benchmark](http://incquery.net/publications/trainbenchmark-scp) defines a number of well-formedness constraints (of which only **SignalNeighbor** is used here) in a custom metamodel, and measures the constraint checking performance of various model query tools as they process automatically generated instance models of various sizes conforming to the metamodel. The goal is to provide near instantaneous feedback on constraint violations as the (simulated) user is editing a large model. The workload and measured performance indicators involve: (phase 1) reading the model, (phase 2) checking it for any inconsistencies as defined by the well-formedness constraint, (phase 3) simulating a transformation / manual editing of the model that performs a predefined sequence of modifications, and (phase 4) checking the updated model as well for inconsistencies. For fair comparison of stateless tools against incremental ones, the most relevant performance indicators are phase 1+2 ("Batch Validation") execution time and phase 3+4 ("Continuous Validation") execution time (and of course the memory footprint).
 
 
-###Translating OCL to Graph Patterns
+## Translating OCL to Graph Patterns
 
 The procedure of mapping OCL expressions to graph patterns has been presented in the MODELS'14 paper [Translating OCL to Graph Patterns](https://inf.mit.bme.hu/research/publications/translating-ocl-graph-patterns). Due to restrictions on paper length, not all OCL elements could be discussed in the paper; complete treatment of the OCL Standard Library is available in this extended on-line version:
 
@@ -24,13 +30,13 @@ The procedure of mapping OCL expressions to graph patterns has been presented in
   * Extended version of the MODELS 2014 paper, containing an appendix with complete coverage of the built-in OCL operations (OCL Standard Library) defined in the [OMG OCL Standard 2.4.](http://www.omg.org/spec/OCL/2.4/)
 
 
-###Case study
+## Case study
 
 The following case study description reuses content [from this Train Benchmark site](http://incquery.net/publications/trainbenchmark-scp).
 The benchmark uses a domain-specific model of a railway system that contains most typical class diagram constructs. This metamodel will be instantiated, and concepts of the metamodel can be used in queries.
 
 
-**Metamodel**
+### Metamodel
 
 The metamodel is defined as an EMF metamodel:
 
@@ -39,7 +45,7 @@ The metamodel is defined as an EMF metamodel:
 A train _route_ can be defined by a set of _sensors_ between two neighboring _signals_. The state of a _signal_ can be _stop_ (when it is red), go (when it is green) or _failure_. Sensors are associated with _track elements_, which can be a track _segment_ or a _switch_. The status of a switch can be _left_, _right_, _straight_ or _failure_. A route can have associated _switch positions_, which describe the required state of a switch belonging to the route. Different route definitions can specify different states for a specific switch.
 
 
-**Constraints**
+### Constraints
 
 Several high-level requirements can be specified that must hold for any valid instance models of a train system. The queries of  constraints return the set of constraint violating elements. The current benchmark evaluation is restricted in scope to **SignalNeighbor**, which is the most complex of Train Benchmark constraints.
 
@@ -141,7 +147,7 @@ Several high-level requirements can be specified that must hold for any valid in
 </tbody>
 </table>
 
-**Instance model generation**
+### Instance model generation
 
 The model generator instantiates the metamodel and generates EMF instance models, with size ranging from a few thousand elements (nodes and edges) up to approx. 14*109. The generator randomly introduced faulty element configurations into the model (with low percent). The distribution of nodes belonging to a type and outgoing degree of typed edges are depicted in the following diagram:
 
@@ -150,12 +156,12 @@ The model generator instantiates the metamodel and generates EMF instance models
 The current measurements were restricted to four instance model sizes, with respectively 113K, 213K, 435K and 867K model elements. All tools were evaluated on at least two different model sizes, allowing for extrapolation of scalability.
 
 
-###Benchmark description
+## Benchmark description
 
 The benchmark simulates a typical model validation scenario in a model-driven system development process where small and local modifications are applied to large models (i.e. the knowledge base changes), and well-formedness constraints are continuously re-evaluated to check the correctness of the result model and highlight design flaws for engineers. A benchmark scenario is built up from well defined phases.
 
 
-**Phases:**
+### Phases
 
 * **Phase 1 - Read:** In the first phase, the previously generated instance model is loaded from hard drive to memory. This includes parsing of the input, as well as initializing data structures of the tool. The latter can consume minimal time for a tool that performs only local search, but for incremental tools indexes or in-memory caches are initialized.
 * **Phase 2/4 - Check/re-check:** In the check phases the instance model is queried for invalid elements. This can be as simple as reading the results from cache (in case of incremental techniques), or the model can be traversed based on some index. Theoretically, cache or index building can be deferred from the read phase to the check phase, but it depends on the actual tool implementation. At the end of this phase, erroneous objects must be available in a list.
@@ -164,7 +170,7 @@ The benchmark simulates a typical model validation scenario in a model-driven sy
 During the benchmark, the time of each phase is measured using nanotime precision which does not mean nanosecond accuracy, this is why the highest resolution is 1 ms in the presented diagrams.
 
 
-###Model Manipulation Workload
+## Model Manipulation Workload
 
 The performance of incremental techniques may depend on what kind of change workload is performed in phase 3.
 
@@ -173,7 +179,7 @@ In the _UserScenario_, a developer is assumed to sit in front of a model editor.
 The _ModelXFormScenario_, on the other hand, attempts to simulate a transformation that applies an automated (albeit trivial) fix to some detected constraint violations. In particular, the edit step (_phase 3_) sets the exit reference of 10 randomly preselected violating _Routes_ to null, thereby satisfying these instances of the constraint. The edit is immediatelly followed by the _re-check_.
 
 
-**Tools**
+### Tools
 
 The run-time performance of the following solutions were compared:
 
@@ -185,14 +191,14 @@ The run-time performance of the following solutions were compared:
 * **OCL2IQ** graph patterns automatically derived from the same OCL expression by a prototype partial implementation of the proposed mapping, likewise interpreted incrementally by EMF-IncQuery (new contribution extending previous Train Benchmark reports).
 
 
-**Environment**
+### Environment
 
 Dell Latitude E5420 Laptop, Intel Core i5-2430M @ 2.4Ghz CPU, 16GB of DDR3-1066/1333 RAM, Samsung SSD 830; Eclipse Kepler on Java SE 1.7.0_05-b06 (with 2G maximum heap size) on Windows 7 x64; Eclipse OCL pre-release version 3.4.0.v20140124-1452, EMF-IncQuery 0.8.0 (nightly at 2014-03-05).
 
 
-###Results
+## Results
 
-**UserScenario measurements**
+### UserScenario measurements
 
 <table border="1" cellpadding="1" cellspacing="1">
 <tbody>
@@ -344,7 +350,7 @@ Dell Latitude E5420 Laptop, Intel Core i5-2430M @ 2.4Ghz CPU, 16GB of DDR3-1066/
 </tbody>
 </table>
 
-**ModelXFormScenario measurements**
+### ModelXFormScenario measurements
 
 <table border="1" cellpadding="1" cellspacing="1">
 <tbody>
@@ -494,7 +500,7 @@ Dell Latitude E5420 Laptop, Intel Core i5-2430M @ 2.4Ghz CPU, 16GB of DDR3-1066/
 </tbody>
 </table>
 
-**Analysis**
+### Analysis
 
 The incremental strategy of EMF-IncQuery performs extremely well in the "Continuous Validation" workload, delivering practically immediate feedback after model manipulation, at the cost of increased memory footprint. Furthermore, comparison against benchmark instances with different model sizes confirms the theoretical result that this "Continuous Validation" time is practically independent of the size of unchanging parts of the model;EMF-IncQuery memory consumption and "Batch Validation" time was found to scale approximately proportionally to model size, while OCL execution times are between a linear and quadratic proportion to model size. Finally, the graph queries automatically generated using the proposed transformation (OCL2IQ) perform similarly to manually written EMF-IncQuery code (EIQ), outperforming pure Java as well as stateless or incremental OCL-based approaches.
 
@@ -503,7 +509,7 @@ The advantage of graph patterns at "Batch Validation" time likely stems from aut
 The "Continuous Validation'' times for OCL-IA are significantly worse in case of the UserScenario workload than with the alternative model manipulation workload ModelXFormScenario. The reason is that ModelXFormScenario clears the exit reference, making OCL-IA re-evaluation quick after the change, leading to efficient incrementality; while UserScenario clears the entry reference, which makes re-evaluation expensive. EIQ and OCL2IQ are much less sensitive to this option, in line with theoretical predictions.
 
 
-**Remarks and Threats to Validity**
+### Remarks and Threats to Validity
 
 Diverging from previous Train Benchmark experiments at the suggestion of Eclipse OCL leader Ed Willink, OCL evaluation was not invoked by substituting each model element as self, but only on a prefiltered list of instances of the context type of the constraint.  
 
@@ -512,22 +518,22 @@ Note that the OCL query was produced by non-experts. Hand-optimized queries may 
 The benchmark scenario was deliberately chosen as one where incremental approaches have potential advantages, and the selected query was complex to increase the role of automatic query optimization. Therefore the results do not show universal superiority of one tool over another, merely produce evidence that the proposed approach has legitimate use cases.  
 
 
-###Reproduction
+## Reproduction
 
-**OCL2IQ transformation**
+### OCL2IQ transformation
 
 A prototype partial implementation of the proposed transformation is available as an Eclipse plug-in project at github, with examples of usage here. Important notes:
 *Currently only a subset of the transformation is actually implemented, sufficient for some tests as well as the benchmark presented [here](https://github.com/ujhelyiz/EMF-IncQuery-Examples/tree/master/ocl2iq/).
 *In most cases, the transformation will indicate if the input OCL expression is not supported. This check, however, is currently incomplete; there are cases where the tool produces an output despite it not being a proper translation of the input. In particular, the set semantics of collection operations are not currently checked.
 *In addition to the main graph pattern corresponding to the input OCL expression and auxiliary patterns called from it, the tool may output some unused auxiliary patterns due to sloppy software engineering. These superflous patterns are not transitively reachable from the main output patterns, and thus do not influence evaluation results or query performance. In the future, additional effort is required to tidy up the transformation code, so that no such auxiliary patterns are generated needlessly.
 
-**Downloadable measurement setup**
+### Downloadable measurement setup
 
 The attached [TrainBenchmark zip archive](https://github.com/FTSRG/publication-pages/wiki/Graph/trainbenchmark.zip) contains Eclipse project exports of the case study metamodel and instance models, benchmark implementations in the various tools, and the benchmark driver code. The code was largely the work of Benedek Izsó (except for the addition of OCL2IQ content), reused for this paper.
 The additional download contains a replacement for the hu.bme.mit.Train.constraintCheck.incQuery.0.6 project, in order to run the OCL2IQ generated graph patterns in EMF-IncQuery instead of the original hand-written ones (EIQ), which was the original purpose of this project in the Train Benchmark.
 
 
-###Acknowledgement
+## Acknowledgement
 
 **This work was partially supported by the European Union and the State of Hungary, co-financed by the European Social Fund in the framework of TÁMOP 4.2.4. A/-11-1-2012-0001 ‘National Excellence Program’, and by the CERTIMOT (ERC\_HU-09-01-2010-0003) and EU FP7 MONDO (ICT-2013.1.2) projects.**
 
