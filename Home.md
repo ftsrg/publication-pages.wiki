@@ -1,4 +1,8 @@
-#### VIATRA
+# Publication Pages
+
+This repository contains supplementary materials and documentation for publications by the Fault Tolerant Systems Research Group (FTSRG).
+
+## VIATRA
 
 [From BPEL to SAL And Back, a Tool Demo on Back Annotation with VIATRA2](https://github.com/FTSRG/publication-pages/wiki/From-BPEL-to-SAL-And-Back,-a-Tool-Demo-on-Back-Annotation-with-VIATRA2)
 
@@ -14,7 +18,7 @@
 
 [Incremental View Model Synchronization Using Partial Models](https://github.com/FTSRG/publication-pages/wiki/Incremental-View-Model-Synchronization-Using-Partial-Models)
 
-#### EMF-IncQuery and VIATRA Query
+## EMF-IncQuery and VIATRA Query
 
 [Automated Generation of Consistent, Diverse and Structurally Realistic Graph Models](https://github.com/FTSRG/publication-pages/wiki/Automated-Generation-of-Consistent,-Diverse-and-Structurally-Realistic-Graph-Models)
 
@@ -50,7 +54,7 @@
 
 [MODELS2010: Incremental Model Queries over EMF Models](https://github.com/FTSRG/publication-pages/wiki/MODELS2010-Incremental-Model-Queries-over-EMF-Models)
 
-#### [Train Benchmark](https://github.com/FTSRG/publication-pages/wiki/Benchmarking-query-technologies-in-model-driven-scenarios)
+## Train Benchmark
 
 [[Benchmarking query technologies in EMF based model-validation scenarios]]
 
@@ -64,7 +68,7 @@
 
 [The Train Benchmark: cross-technology performance evaluation of continuous model queries](http://link.springer.com/article/10.1007/s10270-016-0571-8)
 
-#### Other
+## Other
 
 [Realtime gesture recognition with Jnect and Esper](https://github.com/FTSRG/publication-pages/wiki/Realtime-gesture-recognition-with-Jnect-and-Esper)
 
