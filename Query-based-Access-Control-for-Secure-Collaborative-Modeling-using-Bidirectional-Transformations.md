@@ -1,18 +1,52 @@
-# Abstract
+# Query-based Access Control for Secure Collaborative Modeling using Bidirectional Transformations
+
+## Abstract
 
 Large-scale model-driven system engineering projects are carried out collaboratively. Engineering artifacts stored in model repositories are developed in either offline (checkout-modify-commit) or online (GoogleDoc-style) scenarios. Complex systems frequently integrate models and components developed by different teams, vendors and suppliers. Thus confidentiality and integrity of design artifacts need to be protected by access control policies. 
  
 We propose a technique for secure collaborative modeling where (1) fine-grained access control for models can be defined by model queries, and (2) such access control policies are strictly enforced by bidirectional model transformations. Each collaborator obtains a filtered local copy of the model containing only those model elements which they are allowed to read; write access control policies are checked on the server upon submitting model changes. We illustrate the approach and carry out an initial scalability assessment using a case study of the MONDO EU project.
 
-# Evaluation
+## Publication
 
-## Reproducable Measurement
+**Conference Paper:** Query-based access control for secure collaborative modeling using bidirectional transformations  
+**Authors:** Csaba Debreceni, Gábor Bergmann, István Ráth, Dániel Varró  
+**Conference:** ACM/IEEE 19th International Conference on Model Driven Engineering Languages and Systems (MODELS 2016)  
+**Pages:** 351-361  
+**Year:** 2016  
+**DOI:** [10.1145/2976767.2976793](https://doi.org/10.1145/2976767.2976793)
+
+**Extended Journal Version:**  
+**Title:** Enforcing fine-grained access control for secure collaborative modelling using bidirectional transformations  
+**Journal:** Software and Systems Modeling  
+**Volume:** 18(3), pages 1737-1769  
+**Year:** 2019  
+**Published Online:** November 21, 2017  
+**DOI:** [10.1007/s10270-017-0631-8](https://doi.org/10.1007/s10270-017-0631-8)
+
+## Citation
+
+```bibtex
+@inproceedings{debreceni2016query,
+  title={Query-based access control for secure collaborative modeling using bidirectional transformations},
+  author={Debreceni, Csaba and Bergmann, G{\'a}bor and R{\'a}th, Istv{\'a}n and Varr{\'o}, D{\'a}niel},
+  booktitle={Proceedings of the ACM/IEEE 19th International Conference on Model Driven Engineering Languages and Systems},
+  pages={351--361},
+  year={2016},
+  doi={10.1145/2976767.2976793}
+}
+```
+
+**Tags:** `access-control`, `collaborative-modeling`, `bidirectional-transformations`, `model-security`, `MONDO`, `version-control`
+
+## Evaluation
+
+### Reproducible Measurement
 
 This github [project](https://github.com/debrecenics/MODELS16) contains well-detailed instructions how to setup the measurement environment to reproduce our evaluation.
 
-## Results
+### Results
 
-### Raw Data
+#### Raw Data
 
 * Model Size: 25
 
