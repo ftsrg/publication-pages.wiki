@@ -1,10 +1,26 @@
-This is the publication page for the paper "Incremental View Model Synchronization Using Partial Models".
+# Incremental View Model Synchronization Using Partial Models
 
-_The source code is available under the terms of the Eclipse Public License, version 1.0 at https://github.com/FTSRG/viewmodel_
+**Tags:** view models, model synchronization, partial models, incremental transformations, graph queries, VIATRA, compositional transformations, reactive transformations
 
-# Evaluation
+**Authors:** Kristóf Marussy, Oszkár Semeráth, and Dániel Varró
 
-## Research questions
+## Publication
+
+Kristóf Marussy, Oszkár Semeráth, and Dániel Varró: Incremental View Model Synchronization Using Partial Models. In *Proceedings of the 21st ACM/IEEE International Conference on Model Driven Engineering Languages and Systems*, MODELS '18, Copenhagen, Denmark, October 14-19, 2018, pp. 323-333, ACM, New York, NY, USA, 2018.
+
+**DOI:** https://doi.org/10.1145/3239372.3239412
+
+## Abstract
+
+This paper proposes a view model transformation approach that provides a fully compositional transformation language built on an existing graph query language to declaratively compose source and target patterns into transformation rules. The approach provides a reactive, incremental, validating and inconsistency-tolerant transformation engine that reacts to changes of the source model and maintains an intermediate partial model by merging the results of composable view transformations followed by incremental updates of the target view. An initial scalability evaluation of an open source prototype tool built on top of VIATRA demonstrates the feasibility of the approach using two case studies.
+
+## Source Code
+
+The source code is available under the terms of the Eclipse Public License, version 1.0 at https://github.com/FTSRG/viewmodel
+
+## Evaluation
+
+### Research Questions
 
 Our view transformation approach is fully implemented as an [open source project](https://github.com/FTSRG/viewmodel). We carried out an experimental evaluation to address three research questions: 
 
@@ -14,7 +30,7 @@ Our view transformation approach is fully implemented as an [open source project
 
 **RQ3.** What is the performance overhead for change-driven behavior of our view transformation engine compared to reactive imperative transformations with explicit traceability?
 
-## Case studies
+### Case Studies
 
 We selected two substantially different view transformation challenges for our investigation.
 
@@ -24,14 +40,14 @@ We selected two substantially different view transformation challenges for our i
 
 We believe that these transformations are representative for key practical applications of view transformations: the *VirtualSwitch* scenario is typical for in traditional view models with information loss while the transformation challenges in the *Dependability* case are common for the formal analysis of extra-functional properties of systems.
 
-## Compared approaches
+### Compared Approaches
 
 First, we instrumented our *ViewModel* transformation approach to enable the clear separation of different transformation phases to address **RQ1.** Then we compare our approach with two different view transformation styles available in VIATRA. These solutions use an *explicit traceability model* (vs. implicit traceability in our approach) and *imperative actions* in transformation rules using Java/Xtend (vs. declarative query-based templates). However, differences in query performance can be mitigated to a large extent.
 (1.a) The [*source-reactive* solution](https://github.com/FTSRG/viewmodel/blob/models2018/benchmarks/plugins/hu.bme.mit.inf.viewmodel.benchmarks.viatra.driver/src/hu/bme/mit/inf/viewmodel/benchmarks/viatra/transformation/DependabilityModel2StochasticPetriNetPrioritised.xtend) uses exactly the same source queries as our view transformation approach, but rule priorities had to be set carefully. (1.b) The [*trace-reactive* solution](https://github.com/FTSRG/viewmodel/blob/models2018/benchmarks/plugins/hu.bme.mit.inf.viewmodel.benchmarks.viatra.driver/src/hu/bme/mit/inf/viewmodel/benchmarks/viatra/transformation/DependabilityModel2StochasticPetriNet.xtend) uses queries with both source and traceability elements as part of its precondition. Since both the level of compositionality and the properties of the view transformation engine are different in these approaches compared to our view transformation approach, our evaluation may reveal the performance trade-offs  of the increased expressiveness of our approach.
 
 Our repository contains an implementation of the transformations in [batch ATL](https://github.com/FTSRG/viewmodel/tree/models2018/benchmarks/plugins/hu.bme.mit.inf.viewmodel.benchmarks.atl/transformation) and a partial implementation in [eMoflon](https://github.com/FTSRG/viewmodel/tree/models2018/benchmarks/plugins/hu.bme.mit.inf.viewmodel.benchmarks.tgg.stochasticpetrinet), but the different performance optimizations in those tools would disallow to separate query performance from transformation performance.
 
-## Experiment setup
+### Experiment Setup
 
 To investigate the initial transformation runs **RQ2**, our measurement setup contains 5 source models of increasing size. For the *VirtualSwitch* case, the source models were ranging from 25K to 425K elements, while the target models were ranging from 500 to 9K elements. For the *Dependability* case, the source models ranged 1K to 25K while the target models ranged from 3K to 72K. In each case, we measured the initial time for populating the caches of queries and the execution time of the first transformation, while the load time of source models was excluded. To address **RQ1**, we measure how much time the different phases of our view transformation approach takes during this initial run. 
 
@@ -85,7 +101,7 @@ Table 3. Change mixes.
 
 Each experiment was executed 30 times after 10 warmup runs on a cloud-based virtual environment (with 4 CPU, 16 GB memory and 8 GB disk size, `m5.xlarge`) on Amazon AWS. Heap space of the Java virtual machine was limited to 15 GB.
 
-## Results
+### Results
 
 Our evaluation results comparing the performance of core reactive VIATRA transformations and our view model approach are presented in Fig. 1-3, where the two VIATRA transformations (source vs. trace-reactive)  have very similar behavior. The two key internal phases of our approach separating the source-to-partial model (S2PT) transformation and partial-model-to-target (PT2T) materialization stages (with propagation and concretization) are presented in Fig. 4.
 
