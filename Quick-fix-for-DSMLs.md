@@ -4,7 +4,7 @@
 
 **Authors:** Ábel Hegedüs, Ákos Horváth, István Ráth, Moisés Castelo Branco and Dániel Varró
 
-This page contains additional information for our paper Quick fix for DSMLs. We include here a simplified BPMN metamodel, the list of inconsistency rules and operations for the BPMN case study used in the paper.
+This page contains additional information for our paper [Quick fix generation for DSMLs](https://ieeexplore.ieee.org/document/6070373/), published in the Proceedings of the IEEE Symposium on Visual Languages and Human-Centric Computing (VL/HCC 2011). We include here a simplified BPMN metamodel, the list of inconsistency rules and operations for the BPMN case study used in the paper.
 
 ## BPMN Metamodel (Simplified)
 
