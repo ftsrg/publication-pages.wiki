@@ -1,11 +1,17 @@
-######_Tags: EMF-IncQuery publication_
+# Extended Program Query Evaluation
+
+**Publication**: Ujhelyi, Z., Horváth, Á., Varró, D., Csiszár, N.I., Szőke, G., Vidács, L., Ferenc, R. (2015). Performance comparison of query-based techniques for anti-pattern detection. *Information and Software Technology*, 65, 147-165. doi:10.1016/j.infsof.2015.01.003
+
+**Abstract**: Program queries play an important role in several software evolution tasks like program comprehension, impact analysis, or the automated identification of anti-patterns. This paper investigates the costs and benefits of using the Eclipse Modeling Framework (EMF) as an underlying representation of program models processed by four different general-purpose model query techniques based on native Java code, OCL evaluation and (incremental) graph pattern matching. The study provides an in-depth comparison of these techniques on the source code of 28 Java projects using anti-pattern queries taken from refactoring operations in different usage profiles.
+
+**Tags**: `EMF-IncQuery` `model-queries` `anti-pattern-detection` `performance-evaluation` `OCL` `graph-patterns` `publication`
 
 
 **Authors**: Zoltán Ujhelyi, Ákos Horváth, Dániel Varró, Norbert István Csiszár, Gábor Szőke, László Vidács, Rudolf Ferenc
 
 In the proposed Information and Software Technology journal paper "Performance Comparison of Query-based Techniques for Anti-Pattern Detection" we compare four different approaches for evaluating program queries. This page details all measurements done for the paper; the measures itself extend on the CSMR-WCRE 2014 paper "[Anti-pattern Detection with Model Queries: A Comparison of Approaches](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6747181)" (detailed measurement results).
 
-###Model metrics
+## Model metrics
 
 <table border="1">
 <tbody>
@@ -388,7 +394,7 @@ In the proposed Information and Software Technology journal paper "Performance C
 </tr>
 </tbody>
 </table>
-###Query metrics
+## Query metrics
 
 In case of visitors we are calculating the lines of Java code required to- gether with its cyclomatic complexity. The six original queries were written in less than 100 lines of code, and had a cyclomatic complexity of 10–20. The two new queries were more complex both in lines of code and cyclomatic complexity.
 
@@ -400,7 +406,7 @@ In the current paper, we calculate a lower bound of this metric by underestimati
 The complexity of the queries over the different aproaches behave similarly for almost all cases except for the following three: (i) the no default switch case uses the most simple pattern and OCL query, while in case of vis- itors, (ii) the concatenatation case uses the simplest visitor. (iii) Conversely, the calculation of cyclomatic complexity is clearly the most complex query in the graph patterns formalism and OCL, while its visitor is considerably simpler than the avoid rethrow. We believe, this difference is based on the fact that calculation cyclomatic complexity needs only the traversal of the containment hierarchy that visitors excel in.
 
 
-###Number of matches
+## Number of matches
 
 <table border="1">
 <tbody>
@@ -755,7 +761,7 @@ The complexity of the queries over the different aproaches behave similarly for 
 </tbody>
 </table>
 
-###Measurement results
+## Measurement results
 
 **Memory usage**
 
@@ -2063,7 +2069,7 @@ The complexity of the queries over the different aproaches behave similarly for 
 </tbody>
 </table>
 
-###Additional Evaluation Diagrams
+## Additional Evaluation Diagrams
 
 Detailed diagrams were created for showing the load and search times and the memory usage of the various approaches on the different models. [All the different diagrams are attached in an archive.](https://github.com/FTSRG/publication-pages/wiki/Extended/its-journal-upload.zip)
 
