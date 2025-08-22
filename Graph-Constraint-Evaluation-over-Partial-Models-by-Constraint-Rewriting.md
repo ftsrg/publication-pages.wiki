@@ -1,8 +1,15 @@
-This page discusses the measurement for the paper "Graph Constraint Evaluation over
-Partial Models by Constraint Rewriting".
+# Graph Constraint Evaluation over Partial Models by Constraint Rewriting
 
-# Target Metamodel
-# Representation of MAVO uncertainty
+**Publication**: Semeráth, O., Varró, D. (2017). Graph Constraint Evaluation over Partial Models by Constraint Rewriting. In: de Lara, J., Plump, D. (eds) *Graph Transformation*. ICMT 2017. Lecture Notes in Computer Science, vol 10374. Springer, Cham. doi:10.1007/978-3-319-61473-1_10
+
+**Abstract**: Partial models represent multiple possible concrete models and can capture uncertainty and design decisions. This paper presents a technique for evaluating well-formedness constraints on partial models by mapping constraint evaluation over partial models into regular graph pattern matching over complete models through semantically equivalent query rewrites. The approach enables detection of potential and definite constraint violations to help engineers resolve uncertainty while maintaining well-formedness.
+
+**Tags**: `partial-models` `MAVO` `graph-constraints` `model-checking` `uncertainty` `graph-patterns` `constraint-rewriting` `publication`
+
+This page discusses the measurement for the paper "Graph Constraint Evaluation over Partial Models by Constraint Rewriting".
+
+## Target Metamodel
+## Representation of MAVO uncertainty
 In our approach, standard Ecore models are used to define
 partial models enriched with special annotations on model elements which are
 adapted from [1]. A simple metamodel for partial modeling is visible below. This partial model representation has three important characteristics:
@@ -14,12 +21,12 @@ instantiated if *open* is true.
 
 ![](https://github.com/FTSRG/publication-pages/wiki/QueryOnPartialModel/mavodsl.png)
 
-# Representation of Uncertainty
+## Representation of Uncertainty
 
 In our approach, must- and may-matches are calculated by (1) constructing uncertain model indexers, which collect the possible and necessary
 elements of the concretizations, and (2) deriving approximated patterns with the help of uncertain model indexers. These patterns can be evaluated over partial models as a regular graph pattern matching problem, and the matches are interpreted as may- and must-matches of the original pattern p with MAVO semantics.
 
-## Modal Indexing of Partial Model Elements
+### Modal Indexing of Partial Model Elements
 Similarly to the role of model indexers in graph query tools, an uncertain property indexer for a partial model *P* collects basic properties of each model *M*
 that *M∈ P*. In our approach four properties are indexed: (1) what can be
 the objects (2) what can be the types of objects in the model
@@ -28,7 +35,7 @@ attribute values can be in the model. In the following, we describe
 how those basic properties can be over- and under-approximated by appropriate
 graph patterns.
 
-### Object existence
+#### Object existence
 First, the set of objects in a concertized model (*Objects*)
 are either objects that are present in the base graph model (referred to by ele-
 ments) or newly created objects (contained by new). As defined in Section 2.3, an
@@ -56,7 +63,7 @@ pattern mayExist(p,e){
 }
 ```
 
-### Equivalence
+#### Equivalence
 An object of the base model not labeled by set will represent a
 unique single object in all concretizations. Therefore, variables *o1* and *o2* referring
 to this object must be equals (creating *o1 = o2*). For over-approximation there
@@ -90,11 +97,11 @@ pattern mayEqual(p,e1,e2) {
 }
 ```
 
-### Types
+#### Types
 As the type of an object cannot change during refinement or creation,
 a type predicate can be simply evaluated by checking *C(o)*.
 
-### References and Attributes.
+#### References and Attributes
 The indexing of potential and necessary references and attributes is a more complex, as illustrated in the pattern template
 in below. First, *R(s,t)* must hold if there is reference in the base model be-
 tween two elements that must exist. However, possible pairs of objects included
@@ -123,7 +130,7 @@ pattern mayReference_R(p, s, t) {
 }
 ```
 
-## Modal Indexing of Patterns
+### Modal Indexing of Patterns
  Newly created patterns are prefixed with *must_* or *may_*
 and a parameter *p* is added for the PartialModel object. For example, as illustrated below, *must_noEntry(p,r)* is the under-approximated version of
 *noEntry(r)*.
@@ -205,7 +212,7 @@ in the checked region. Conversely, in the may version, it is transformed to
 neg find *must_entryInRegion(p,r,_)*, which filters the matches only
 where it must be an entry in the region.
 
-#Measurements
+## Measurements
 
 We carried out an initial scalability evaluation 1 of our approach using 3 models (with 157, 347 and 1765 objects, respectively) and 5 queries available from
 the open TrainBenchmark [2]. We generated randomly assigned MAVO annotations for 5% of the the model elements (e.g. with 7, 17, 88 uncertainties).
@@ -225,7 +232,7 @@ the queries in seconds with a timeout of 2 minutes using a laptop computer
   
 * Runtimes available at: [[https://github.com/FTSRG/publication-pages/wiki/QueryOnPartialModel/measurements.xlsx]]
 
-# References
+## References
 [1]  Famelis, M., Salay, R., Chechik, M.: Partial models: Towards modeling and reasoning with uncertainty. In: Proceedings of the 34th International Conference on Software Engineering. pp. 573–583. IEEE Press, Piscataway, NJ, USA (2012)
 
 [2] Szárnyas, G., Semeráth, O., Ráth, I., Varró, D.: The TTC 2015 train benchmark
