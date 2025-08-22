@@ -1,6 +1,6 @@
 # Graph patterns from OCL: a performance evaluation
 
-**Publication**: Bergmann, G. (2014). Translating OCL to Graph Patterns. In: Dingel, J., Schulte, W., Ramos, I., Abrahão, S., Insfran, E. (eds) *Model-Driven Engineering Languages and Systems*. MODELS 2014. Lecture Notes in Computer Science, vol 8767. Springer, Cham. doi:10.1007/978-3-319-11653-2_41
+**Publication**: Bergmann, G. (2014). [Translating OCL to Graph Patterns](https://link.springer.com/chapter/10.1007/978-3-319-11653-2_41). In: Dingel, J., Schulte, W., Ramos, I., Abrahão, S., Insfran, E. (eds) *Model-Driven Engineering Languages and Systems*. MODELS 2014. Lecture Notes in Computer Science, vol 8767. Springer, Cham. doi:10.1007/978-3-319-11653-2_41
 
 **Abstract**: This paper presents an automated mapping (OCL2IQ) that transforms a large sublanguage of OCL expressions to equivalent graph patterns in the dialect of EMF-IncQuery. The work demonstrates that efficient, incremental query evaluation can be delivered for OCL expressions by transforming them to graph patterns of equivalent semantics. Performance measurements using the Train Benchmark show that automatically generated graph patterns perform similarly to manually written EMF-IncQuery code, outperforming pure Java as well as stateless or incremental OCL-based approaches.
 
