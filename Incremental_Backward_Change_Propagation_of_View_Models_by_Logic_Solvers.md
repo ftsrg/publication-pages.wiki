@@ -6,7 +6,7 @@
 
 ## Publication
 
-Oszkár Semeráth, Csaba Debreceni, Ákos Horváth, and Dániel Varró: Incremental Backward Change Propagation of View Models by Logic Solvers. In *Proceedings of the ACM/IEEE 19th International Conference on Model Driven Engineering Languages and Systems*, MODELS '16, Saint-Malo, France, October 2-7, 2016, pp. 306-316, ACM, New York, NY, USA, 2016.
+Oszkár Semeráth, Csaba Debreceni, Ákos Horváth, and Dániel Varró: [Incremental Backward Change Propagation of View Models by Logic Solvers](https://dl.acm.org/doi/10.1145/2976767.2976793). In *Proceedings of the ACM/IEEE 19th International Conference on Model Driven Engineering Languages and Systems*, MODELS '16, Saint-Malo, France, October 2-7, 2016, pp. 306-316, ACM, New York, NY, USA, 2016.
 
 ## Abstract
 
