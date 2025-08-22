@@ -1,7 +1,16 @@
-######Tags: _publication rete stochastic simulation transitive closure VIATRA2_
+# Incremental Pattern Matching for the Efficient Computation of Transitive Closure
 
+**Tags:** incremental pattern matching, transitive closure, RETE algorithm, graph transformations, VIATRA2, stochastic simulation, strongly connected components
 
-### Introduction
+## Publication
+
+Gábor Bergmann, Ákos Horváth, István Ráth, Dániel Varró, András Balogh, Zoltán Balogh, and András Ökrös: Incremental Pattern Matching for the Efficient Computation of Transitive Closure. In *Graph Transformations*, 4th International Conference, ICGT 2008, Leicester, UK, September 7-13, 2008. Proceedings, Lecture Notes in Computer Science, vol 5214, Springer, Berlin, Heidelberg, 2008, pp. 386-400.
+
+## Abstract
+
+Pattern matching plays a central role in graph transformations as a key technology for computing local contexts in which transformation rules are to be applied. Incremental matching techniques offer a performance advantage over the search-based approach in scenarios including on-the-fly model synchronization, model simulation, view maintenance, well-formedness checking and state space traversal. However, incremental computation of transitive closure in graph pattern matching has only recently been investigated. This paper proposes multiple algorithms for efficient computation of generalized transitive closures, capable of computing reachability regions defined by simple graph edges and logical binary relationships defined by graph patterns for a wide spectrum of modeling problems. Experimental evaluation of the prototypical implementation is reported within the context of a stochastic system modeling case study.
+
+## Introduction
 
 Pattern matching plays a central role in graph transformations as a key technology for computing local contexts in which transformation rules are to be applied.
 
@@ -10,7 +19,7 @@ Incremental matching techniques offer a performance advantage over the search-ba
 We also report on experimental evaluation of our prototypical implementation, carried out within the context of a stochastic system modeling case study.
 
 
-### How to obtain the source code
+## How to Obtain the Source Code
 
 Download an Eclipse Helios (3.6) Modeling product from http://www.eclipse.org.
 
@@ -24,7 +33,7 @@ Download the following source plug-ins:
 * StructNet from https://viatra.inf.mit.bme.hu/svn/transformations/collab/trunk/stochasti.... This plug-in contains the demonstrating example for the case study which we used during the performance measurements.
 
 
-### Structure of the StructNet project
+## Structure of the StructNet Project
 
 * Distributions folder: contains all the necessary xml files to configure the simulation
 * ioA: log files will be placed here during simulation
@@ -36,13 +45,13 @@ Download the following source plug-ins:
 * root.StoSimPars.ioPath (for example C:\Users\Default\runtime-stochsim\StructNet).
 * snetRules_reduced_optimized.vtcl: conatins the patterns used for the VoIP case study.
 
-### How to run the simulation
+## How to Run the Simulation
 
 For more information about how to use the VIATRA2 framework please visit http://wiki.eclipse.org/VIATRA2.
 
 One can run the simulation as a console application or with GUI support in a Runtime Eclipse.
 
-### Running the simulation with GUI support
+### Running the Simulation with GUI Support
 
 * Create a new Eclipse Application Run Configuration and add all the plug-ins to the config mentioned earlier.
 * Run the Application.
@@ -53,7 +62,7 @@ One can run the simulation as a console application or with GUI support in a Run
 * If you right click on the label of the file (inside the Model Spaces view) you can choose 'Run stochastic simulation' from the context menu.
 
 
-### Running the simulation as a console application
+### Running the Simulation as a Console Application
 
 * Create a new Eclipse Application Run Configuration and add all the plug-ins to the config mentioned earlier.
 * Set the Run a product to 'org.eclipse.viatra2.console.stochsim.stochsim_console' in the Main tab.
@@ -61,7 +70,7 @@ One can run the simulation as a console application or with GUI support in a Run
 * Set the working directory to the StructNet plug-in's folder (for example C:\Users\Default\runtime-stochsim\StructNet).
 
 
-### Detailed measurement results
+## Detailed Measurement Results
 
 Please see the attached zip archive, which contains all of the measurement results which we carried out during the experiments with the simulator. The archive contains an Excel file. 
 
