@@ -4,7 +4,7 @@
 
 ## Publication
 
-Gábor Bergmann, Ákos Horváth, István Ráth, Dániel Varró, András Balogh, Zoltán Balogh, and András Ökrös: Incremental Pattern Matching for the Efficient Computation of Transitive Closure. In *Graph Transformations*, 4th International Conference, ICGT 2008, Leicester, UK, September 7-13, 2008. Proceedings, Lecture Notes in Computer Science, vol 5214, Springer, Berlin, Heidelberg, 2008, pp. 386-400.
+Gábor Bergmann, Ákos Horváth, István Ráth, Dániel Varró, András Balogh, Zoltán Balogh, and András Ökrös: [Incremental Pattern Matching for the Efficient Computation of Transitive Closure](https://link.springer.com/chapter/10.1007/978-3-540-87405-8_26). In *Graph Transformations*, 4th International Conference, ICGT 2008, Leicester, UK, September 7-13, 2008. Proceedings, Lecture Notes in Computer Science, vol 5214, Springer, Berlin, Heidelberg, 2008, pp. 386-400.
 
 ## Abstract
 
