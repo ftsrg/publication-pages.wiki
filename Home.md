@@ -14,6 +14,8 @@ This repository contains supplementary materials and documentation for publicati
 
 [Slicing of Model Transformations](https://github.com/FTSRG/publication-pages/wiki/Slicing-of-Model-Transformations)
 
+[VIATRA2/GRaTS: Stochastic Graph Transformation System](https://github.com/FTSRG/publication-pages/wiki/VIATRA2-GRaTS-Stochastic-Graph-Transformation-System)
+
 [Visualization of Traceability Models](https://github.com/FTSRG/publication-pages/wiki/Visualization-of-Traceability-Models)
 
 [Incremental View Model Synchronization Using Partial Models](https://github.com/FTSRG/publication-pages/wiki/Incremental-View-Model-Synchronization-Using-Partial-Models)
