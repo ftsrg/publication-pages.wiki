@@ -1,6 +1,19 @@
-This page is dedicated to present the results of the paper **"Evaluating Well-Formedness Constraints on Partial Models"**.
+# Evaluating Well-Formedness Constraints on Partial Models
 
-**Under construction**
+## Publication Reference
+**Evaluating Well-Formedness Constraints on Incomplete Models**  
+*Oszkár Semeráth, Dániel Varró*  
+Acta Cybernetica, Volume 23, Issue 2, Pages 687–713, 2017  
+DOI: [10.14232/actacyb.23.2.2017.14](https://doi.org/10.14232/actacyb.23.2.2017.14)
+
+## Abstract
+While models are still under development, they are frequently partial and incomplete. Validating constraints on incomplete models may identify irrelevant problems, yet switching off validation may fail to reveal problematic cases. This paper presents an approach for evaluating well-formedness constraints on partial models using uncertainty annotations and approximated patterns.
+
+## Tags
+partial models, well-formedness constraints, model validation, uncertainty reasoning, Yakindu, EMF-IncQuery
+
+## Status
+**Under construction** - This page presents supplementary results and technical details for the paper.
 
 We illustrated our approach on a partial metamodel of Yakindu statechart modeling tool developed by Itemis. The partial metamodel we used is illustrated below:
 
