@@ -1,13 +1,29 @@
-######_Tags: IncQuery publication_
+# IncQuery-D: Incremental Graph Search in the Cloud
 
-Authors: [Benedek Izsó](https://inf.mit.bme.hu/members/izso), [Gábor Szárnyas](https://inf.mit.bme.hu/members/szarnyasg), [István Ráth](https://inf.mit.bme.hu/members/rath) and [Dániel Varró](https://inf.mit.bme.hu/members/varro)
-This benchmark page was created to supplement the article: [IncQuery-D: Incremental Graph Search in the Cloud](https://inf.mit.bme.hu/research/publications/incquery-d-incremental-graph-search-cloud).
-The benchmark is based on the [TrainBenchmark](http://viatra.inf.mit.bme.hu/publications/trainbenchmark)'s RouteSensor well-formedness constraint. See the [metamodel and the query description](http://viatra.inf.mit.bme.hu/publications/trainbenchmark-scp).
+**Tags:** IncQuery, distributed systems, incremental queries, cloud computing, graph databases, model-driven engineering, scalability
+
+**Authors:** [Benedek Izsó](https://inf.mit.bme.hu/members/izso), [Gábor Szárnyas](https://inf.mit.bme.hu/members/szarnyasg), [István Ráth](https://inf.mit.bme.hu/members/rath) and [Dániel Varró](https://inf.mit.bme.hu/members/varro)
+
+## Publication
+
+**Workshop version:**
+Benedek Izsó, Gábor Szárnyas, István Ráth, and Dániel Varró: IncQuery-D: Incremental Graph Search in the Cloud. In *Proceedings of the Workshop on Scalability in Model Driven Engineering*, BigMDE 2013, pp. 4:1–4:4, ACM, New York, 2013.
+
+**Extended conference version:**
+Benedek Izsó, Gábor Szárnyas, István Ráth, and Dániel Varró: IncQuery-D: A Distributed Incremental Model Query Framework in the Cloud. In *Model-Driven Engineering Languages and Systems*, MODELS 2014, Lecture Notes in Computer Science, vol 8767, Springer, Cham, 2014.
+
+## Abstract
+
+Queries are the foundations of data intensive applications, and in model-driven software engineering (MDE), model queries are core technologies of tools and transformations. As software models are rapidly increasing in size and complexity, traditional tools exhibit scalability issues. While NoSQL efforts have partially addressed scalability, this came at the cost of sacrificing powerful ad-hoc query capabilities of SQL, which is critical for MDE applications with significantly more complex queries than general database applications. This paper addresses this challenge by adapting incremental graph search techniques from the EMF-IncQuery framework to distributed cloud infrastructure, proposing IncQuery-D, a prototype system that scales from single-node tools to clusters handling very large models and complex incremental queries efficiently.
+
+## Benchmark Overview
+
+This benchmark page supplements the IncQuery-D publication. The benchmark is based on the [TrainBenchmark](http://viatra.inf.mit.bme.hu/publications/trainbenchmark)'s RouteSensor well-formedness constraint. See the [metamodel and the query description](http://viatra.inf.mit.bme.hu/publications/trainbenchmark-scp).
 
 
-###Benchmarking environment
+## Benchmarking Environment
 
-####Technical details
+### Technical Details
 
 The exact versions of the used software tools and parameters of the measurement hardware are shown in the following list. Execution times were recorded using the System.nanoTime() but in the diagrams only milliseconds are shown.
 * Software:
@@ -20,13 +36,13 @@ The exact versions of the used software tools and parameters of the measurement 
   * 16 GB RAM
 
 
-###Measurement process
+## Measurement Process
 
-####Generating instance models
+### Generating Instance Models
 
 We used the [TrainBenchmark](https://opensourceprojects.eu/p/mondo/trainbenchmark/)'s generator project to generate the Neo4j GraphML files in different sizes. The model generator instantiated generated the property graph models in different sizes ranging from a few thousand elements up to approx. 8×106, to scale the experiment up to large model sizes reported in the industry. The generator randomly introduced faulty element configurations into the model (with approx. hit rates of 10% for the RouteSensor requirement).
 
-###Generating graph segments
+### Generating Graph Segments
 
 To create different shards, we derived a unique graph ("graph segment") for each virtual machine. We generate the graph segments by appending a number in front of each "idx" (our custom surrogate-key identifier). Note that the maximum idx in the size 2048 file is 11382691, so if we append a 40000000 (20000000, ...) in front and we'll get 4000000011382691 (~2 pow 52), which fits easily in a long.
 
@@ -78,7 +94,7 @@ for f in *.graphml; do
 done
 ```
 
-###Settings
+## Settings
 
 * See Neo4j's Linux specific notes and set up your Linux servers accordingly:
 * Edit the /etc/security/limits.conf as root and add these two lines:
@@ -96,7 +112,7 @@ session    required   pam_limits.so
 * Restart the machine.
 
 
-#### Akka settings
+### Akka Settings
 
 Settings in the akka-2.1.2/config directory.
 
@@ -191,7 +207,7 @@ VM2 = 10.6.21.235
 VM3 = 10.6.21.237
 ```
 
-####Deploy 
+### Deploy 
 
 Script for deploying to the cloud:
 ```
@@ -230,7 +246,7 @@ cd
 echo Done.
 ```
 
-####Memory settings
+### Memory Settings
 
 * Akka: in the distributed-rete/akka-conf/bin/akka file:
 ```
@@ -245,7 +261,7 @@ wrapper.java.initmemory=3500
 wrapper.java.maxmemory=3500
 ```
 
-###Measurement results
+## Measurement Results
 
 ![](https://github.com/FTSRG/publication-pages/wiki/Incquery-D/Read_RouteSensor.png)
 
