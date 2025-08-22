@@ -1,8 +1,19 @@
-###### _Tags:benchmarking EMF-IncQuery_
+# Efficient Instance-level Model Validation by Incremental Query Techniques
 
+## Publication Reference
+**Towards precise metrics for predicting graph query performance**  
+*Benedek Izsó, Zoltán Szatmári, Gábor Bergmann, Ákos Horváth, István Ráth*  
+IEEE/ACM 28th International Conference on Automated Software Engineering (ASE), Pages 412–431, 2013  
+DOI: [10.1109/ASE.2013.6693100](https://doi.org/10.1109/ASE.2013.6693100)
+
+## Abstract
 Model Driven Development systems exploit the benefit of instance model validation and model transformation. Ever-growing model sizes used for example in critical embedded systems development require more and more efficient tools. The most time consuming step during model validation or model transformation is the model query step. This benchmark aims to measure batch style query and incremental style query of existing OWL (or RDF) and EMF based tools.
- 
-**Authors**: [Benedek Izsó](https://www.inf.mit.bme.hu/members/izso), [Zoltán Szatmári](https://www.inf.mit.bme.hu/members/szatmari), [István Ráth](https://www.inf.mit.bme.hu/members/rath), [Ákos Horváth](http://mit.bme.hu/~ahorvath), [Gábor Bergmann](http://mit.bme.hu/~bergmann/en), [Balázs Polgár](https://www.inf.mit.bme.hu/members/polgar), [Gergely Varró](http://www.es.tu-darmstadt.de/mitarbeiter/gergely-varro/) and [Dániel Varró](https://www.inf.mit.bme.hu/members/varro)
+
+## Tags
+benchmarking, EMF-IncQuery, model validation, incremental queries, graph query performance, train benchmark
+
+## Authors
+[Benedek Izsó](https://www.inf.mit.bme.hu/members/izso), [Zoltán Szatmári](https://www.inf.mit.bme.hu/members/szatmari), [István Ráth](https://www.inf.mit.bme.hu/members/rath), [Ákos Horváth](http://mit.bme.hu/~ahorvath), [Gábor Bergmann](http://mit.bme.hu/~bergmann/en), [Balázs Polgár](https://www.inf.mit.bme.hu/members/polgar), [Gergely Varró](http://www.es.tu-darmstadt.de/mitarbeiter/gergely-varro/) and [Dániel Varró](https://www.inf.mit.bme.hu/members/varro)
 
 
 ### Case Study Overview
