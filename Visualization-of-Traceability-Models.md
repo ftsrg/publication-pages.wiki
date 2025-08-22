@@ -1,4 +1,16 @@
-######_Tags: publication VIATRA2_
+# Visualization of Traceability Models
+
+## Publication Reference
+
+**Title:** Visualization of Traceability Models with Domain-specific Layouting  
+**Authors:** Ábel Hegedűs, Zoltán Ujhelyi, Ákos Horváth, István Ráth  
+**Workshop:** GraBaTs 2010 - Graph-Based Tools  
+**Year:** 2010  
+**Context:** International Conference on Graph Transformation (ICGT 2010)
+
+## Abstract
+
+This paper introduces a method for creating a usable graphical representation for traceability models using domain-specific layout algorithms. The approach addresses the need for effective visualization of traceability relationships in model-driven engineering contexts, particularly focusing on the visualization of traceability models generated during model transformations. The work demonstrates the application of domain-specific layouting techniques using BPEL-to-SAL transformation and Ecore-to-Genmodel transformation case studies.
 
 **Authors**: Ábel Hegedüs, Zoltán Ujhelyi, Ákos Horváth, István Ráth
 
@@ -7,13 +19,13 @@ In the GraBaTs 2010 article Visualization of Traceability Models with Domain-spe
 The core visualization component can be downloaded from the Viatra2 update site, and additional features for visualization presets of the BPEL and Ecore examples are available as well.
 
  
-###Case study: Traceability models of a transformation
+## Case Study: Traceability Models of a Transformation
 
 In the paper we described a transformation of BPEL models to the SAL model checker tool for model verification. The traceability models of this transformation are used to back-annotate the results of the model checker to the original BPEL model to provide feedback for the BPEL developer.
 As demonstration of our visualization result we use two BPEL models as a source model: a very simple workflow model with a single node, and the credit process BPEL case study defined in the Sensoria project2. The traceability models were created in the Viatra23 model transformation framework, and the same framework has been extended to create a visual representation of this model.
 
 
-###The traceability models of the simple BPEL workflow
+## The Traceability Models of the Simple BPEL Workflow
 
 Our simple workflow is the description of a format checker: first it receives an element in Rec1, decides whether if its correct, and if it is, it executes the fill output task, otherwise the transform task, then sends back the reply.
 
@@ -46,7 +58,7 @@ Domain-specific layout - Simple BPEL model
 
 
 
-###The Traceability Models of the Credit Process BPEL workflow
+## The Traceability Models of the Credit Process BPEL Workflow
 
 The credit process workflow from the Sensoria project describes a credit request process in BPEL. We used this process as a running example for generating the traceability model, and then visualizing it.
 
@@ -84,7 +96,7 @@ Domain-specific layout - Credit Process (part 1/2)
 Domain-specific layout - Credit Process (part 2/2)
 
 
-###Case Study: Ecore2Genmodel Transformation
+## Case Study: Ecore2Genmodel Transformation
 
 We evaluated our layout algorithm using the Ecore to Genmodel case study of the Transformation Tool Contest 2010. The Ecore models are the metamodels of the EMF modeling framework, and Genmodels are used to generate classes from a referenced metamodel.
 
@@ -106,7 +118,7 @@ Visualization of the Ecore to Genmodel traceability model
 Visualization of the Ecore to Genmodel traceability model with relations as nodes
 
 
-###Video demostration
+## Video Demonstration
 
 **Overview video**
 
@@ -121,8 +133,12 @@ This video illustrates how the proposed layout algorithm reacts to changes in th
 
 https://www.youtube.com/watch?feature=player_embedded&v=RR2SenFt2ag
 
-**Footnotes:**
+## Footnotes
 
 1. This work was partially supported by the <a href="http://www.securechange.eu/" target="_blank">SecureChange European project (ICT-FET-231101)</a> and the CERTIMOT project.
 2. Sensoria project: D8.3.a: <a href="http://www.pst.informatik.uni-muenchen.de/projekte/Sensoria/del_24/D8.3.a.pdf" target="_blank">Requirements modeling and analysis of selected scenarios Finance Case Study</a>
 3. <a href="http://www.eclipse.org/viatra/" target="_blank">Viatra2</a> Model Transformation Framework
+
+---
+
+**Tags:** traceability-models, visualization, domain-specific-layouting, model-transformations, viatra2, bpel, sal, ecore, genmodel, graph-layout, grabats, publication
