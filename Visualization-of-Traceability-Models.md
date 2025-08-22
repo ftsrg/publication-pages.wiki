@@ -2,11 +2,12 @@
 
 ## Publication Reference
 
-**Title:** Visualization of Traceability Models with Domain-specific Layouting  
+**Title:** [Visualization of Traceability Models with Domain-specific Layouting](https://www.academia.edu/14501117/Visualization_of_Traceability_Models_with_Domain_specific_Layouting)  
 **Authors:** Ábel Hegedűs, Zoltán Ujhelyi, Ákos Horváth, István Ráth  
 **Workshop:** GraBaTs 2010 - Graph-Based Tools  
 **Year:** 2010  
-**Context:** International Conference on Graph Transformation (ICGT 2010)
+**Context:** International Conference on Graph Transformation (ICGT 2010)  
+**Published in:** Electronic Notes in Theoretical Computer Science, Elsevier
 
 ## Abstract
 
