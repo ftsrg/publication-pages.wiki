@@ -1,15 +1,46 @@
-######_Tags: publication VIATRA2_
+# Model-driven Framework for Design Space Exploration
 
+## Abstract
 
 Design space exploration (DSE) aims at searching through various models representing different design candidates to support activities like configuration design of critical systems or automated maintenance of IT systems. In model-driven engineering, DSE is applied to find instance models that are (i) reachable from an initial model with a sequence of transformation rules and (ii) satisfy a set of structural and numerical constraints.
 
+## Publication
 
-### How to get it?
+**Paper:** A model-driven framework for guided design space exploration  
+**Authors:** Ábel Hegedüs, Ákos Horváth, István Ráth, Dániel Varró  
+**Conference:** 26th IEEE/ACM International Conference on Automated Software Engineering (ASE), 2011  
+**Pages:** 173–182  
+**Publisher:** IEEE Computer Society  
+**DOI:** [10.1109/ASE.2011.6100051](https://doi.org/10.1109/ASE.2011.6100051)  
+**Award:** ACM Distinguished Paper Award at ASE 2011
+
+**Extended Journal Version:**  
+**Journal:** Automated Software Engineering  
+**Volume:** 22, pages 399–436 (2015)  
+**DOI:** [10.1007/s10515-014-0163-1](https://doi.org/10.1007/s10515-014-0163-1)
+
+## Citation
+
+```bibtex
+@inproceedings{hegedus2011model,
+  title={A model-driven framework for guided design space exploration},
+  author={Heged{\H{u}}s, {\'A}bel and Horv{\'a}th, {\'A}kos and R{\'a}th, Istv{\'a}n and Varr{\'o}, D{\'a}niel},
+  booktitle={26th IEEE/ACM International Conference on Automated Software Engineering (ASE)},
+  pages={173--182},
+  year={2011},
+  organization={IEEE Computer Society},
+  doi={10.1109/ASE.2011.6100051}
+}
+```
+
+**Tags:** `design-space-exploration`, `model-driven-engineering`, `VIATRA2`, `transformation`, `optimization`
+
+
+## How to get it?
 
 The source code of the DSE framework is available for evaluation in the SVN repository of VIATRA2. If you have any questions, contact Ábel Hegedüs.
 
-
-**DSE core**
+### DSE core
 
 The common code base that defines the concepts of the DSE framework, such as the search tree, exploration strategy, solver environment, and the extensions for enabling DSE over VIATRA.
 
@@ -21,7 +52,7 @@ The common code base that defines the concepts of the DSE framework, such as the
   * e.hu/svn/core/branches/traceengine/org.eclipse.viatra2.core2: this is a modified version of core project of VIATRA2, it includes a tree-based transaction manager which helps the DSE engine 
 
 
-**Quick fix**
+### Quick fix
 
 We have developed an extension for the DSE framework to generate quick fixes for domain-specific modeling languages. You can find out about the details in our VL/HCC 2011 paper and this page.
 
@@ -35,7 +66,7 @@ We have developed an extension for the DSE framework to generate quick fixes for
   * org.eclipse.viatra2.dse.quickfix.gui
 
 
-**Guided DSE**
+### Guided DSE
 
 Since exhaustive exploration of the design space is infeasible for large models, the traversal is often guided by hints, derived by system analysis, to prioritize the next states to traverse (selection criteria) and to avoid searching unpromising states (cut-off criteria). In our ASE 2011 paper, we define an exploration approach where selection and cut-off criteria are defined using dependency analysis of transformation rules and an algebraic abstraction (details about the criteria and evaluation algorithm was published in our PNGT 2010 paper).
 
@@ -55,7 +86,7 @@ Since exhaustive exploration of the design space is infeasible for large models,
       * specify parameters in getSolvers, getDomains, getProblems
 
 
-**Example models**
+### Example models
 
 You can find the case study examples that were used to evaluate the framework on the publicly accessible SVN in the following project: https://viatra.inf.mit.bme.hu/svn/experimental/trunk/dseExtensions/org.eclipse.viatra2.dse.examples
 
