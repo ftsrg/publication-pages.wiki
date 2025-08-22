@@ -6,7 +6,7 @@
 
 ## Publication
 
-Gábor Bergmann, Ákos Horváth, István Ráth, Dániel Varró, András Balogh, Zoltán Balogh, and András Ökrös: Incremental Evaluation of Model Queries over EMF Models. In *Model Driven Engineering Languages and Systems*, 13th International Conference, MODELS 2010, Oslo, Norway, October 3-8, 2010, Part I, Lecture Notes in Computer Science, vol 6394, Springer, Berlin, Heidelberg, 2010, pp. 76-90.
+Gábor Bergmann, Ákos Horváth, István Ráth, Dániel Varró, András Balogh, Zoltán Balogh, and András Ökrös: [Incremental Evaluation of Model Queries over EMF Models](https://link.springer.com/chapter/10.1007/978-3-642-16145-2_6). In *Model Driven Engineering Languages and Systems*, 13th International Conference, MODELS 2010, Oslo, Norway, October 3-8, 2010, Part I, Lecture Notes in Computer Science, vol 6394, Springer, Berlin, Heidelberg, 2010, pp. 76-90.
 
 **Award:** Winner of the 10-year Most Influential Paper (MIP) Award at MODELS 2020 Conference.
 
