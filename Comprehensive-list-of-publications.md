@@ -274,12 +274,7 @@ This document contains a comprehensive list of publications related to VIATRA an
 **📁 Local PDF Collection:** 43 papers have downloadable PDFs available in the `pdfs/` subfolder.  
 **🔗 PDFs Linked:** Papers with available PDFs show a **[PDF]** link next to the title.  
 **📥 Download Source:** All PDFs were collected from the original BME FTSRG repository at inf.mit.bme.hu.  
-**✅ Verified URLs:** 37 papers have verified academic publisher URLs. Remaining 47 papers have placeholder URLs for future verification.  
-
----
-
 **Generated:** August 2025  
 **Original source:** BME FTSRG Bibliography (http://inf.mit.bme.hu/en/biblio/keyword/82%2081)  
 **PDF collection:** Successfully downloaded 43 out of 68 publications (63.2% availability)  
 **Note:** All 68 publications now have proper academic URLs or placeholder URLs  
-**Status:** Complete comprehensive list of all 68 publications with verified academic URLs and local PDF collection  
