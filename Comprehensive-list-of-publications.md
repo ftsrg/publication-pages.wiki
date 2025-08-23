@@ -41,10 +41,10 @@ This document contains a comprehensive list of publications related to VIATRA an
 **[VIATRA 3: A Reactive Model Transformation Platform](https://link.springer.com/chapter/10.1007/978-3-319-21155-8_8)** - Gábor Bergmann, István Dávid, Ábel Hegedüs, Ákos Horváth, István Ráth, Zoltán Ujhelyi, Dániel Varró  
 *Theory and Practice of Model Transformations (ICMT 2015)*, LNCS Vol. 9152, pp. 101-110, Springer, 2015
 
-**[EMF-IncQuery: An Integrated Development Environment for Live Model Queries](https://www.sciencedirect.com/science/article/pii/S0167642314000112)** - Zoltán Ujhelyi, Gábor Bergmann, Ábel Hegedüs, Ákos Horváth, Benedek Izsó, István Ráth, Zoltán Szatmári, Dániel Varró  
+**[EMF-IncQuery: An Integrated Development Environment for Live Model Queries](https://www.sciencedirect.com/science/article/pii/S0167642314000082)** - Zoltán Ujhelyi, Gábor Bergmann, Ábel Hegedüs, Ákos Horváth, Benedek Izsó, István Ráth, Zoltán Szatmári, Dániel Varró  
 *Science of Computer Programming*, Vol. 98, pp. 80-99, 2015
 
-**[Performance Comparison of Query-based Techniques for Anti-Pattern Detection](https://www.sciencedirect.com/science/article/pii/S0950584915000154)** - Zoltán Ujhelyi, Gábor Szőke, Ákos Horváth, Norbert Csiszár, László Vidács, Dániel Varró, Rudolf Ferenc  
+**[Performance Comparison of Query-based Techniques for Anti-Pattern Detection](https://www.sciencedirect.com/science/article/abs/pii/S0950584915000051)** - Zoltán Ujhelyi, Gábor Szőke, Ákos Horváth, Norbert Csiszár, László Vidács, Dániel Varró, Rudolf Ferenc  
 *Information and Software Technology*, Vol. 65, pp. 147-165, 2015
 
 **[A model-driven framework for guided design space exploration](https://link.springer.com/article/10.1007/s10515-014-0163-1)** - Ábel Hegedüs, Ákos Horváth, Dániel Varró  
@@ -76,7 +76,7 @@ This document contains a comprehensive list of publications related to VIATRA an
 **[Towards Precise Metrics for Predicting Graph Query Performance](https://ieeexplore.ieee.org/document/6693100)** - Benedek Izsó, Zoltán Szatmári, Gábor Bergmann, Ákos Horváth, István Ráth  
 *28th IEEE/ACM International Conference on Automated Software Engineering (ASE 2013)*, pp. 412-431, IEEE, 2013
 
-**[A survey and comparison of transformation tools based on the transformation tool contest](https://www.sciencedirect.com/science/article/pii/S0167642313002591)** - Edgar Jakumeit, Sebastian Buchwald, Dennis Wagelaar, Lei Dan, Ábel Hegedüs, Markus Herrmannsdörfer, Tassilo Horn, Elina Kalnina, Christian Krause, Kevin Lano, Massimo Tisi, Janis Barzdins, Mirco Trifonova, Edward Willink, Adrián Zulay  
+**[A survey and comparison of transformation tools based on the transformation tool contest](https://www.sciencedirect.com/science/article/pii/S0167642313002803)** - Edgar Jakumeit, Sebastian Buchwald, Dennis Wagelaar, Lei Dan, Ábel Hegedüs, Markus Herrmannsdörfer, Tassilo Horn, Elina Kalnina, Christian Krause, Kevin Lano, Massimo Tisi, Janis Barzdins, Mirco Trifonova, Edward Willink, Adrián Zulay  
 *Science of Computer Programming*, Vol. 85, Part A, pp. 41-99, 2013
 
 ---
@@ -157,7 +157,7 @@ This document contains a comprehensive list of publications related to VIATRA an
 
 ## 2007
 
-**[The Model Transformation Language of the VIATRA2 Framework](https://www.sciencedirect.com/science/article/pii/S0167642307000792)** - Dániel Varró, András Balogh  
+**[The Model Transformation Language of the VIATRA2 Framework](https://www.sciencedirect.com/science/article/pii/S016764230700127X)** - Dániel Varró, András Balogh  
 *Science of Computer Programming*, Vol. 68, No. 3, pp. 214-234, Elsevier, 2007
 
 ---
