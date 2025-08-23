@@ -95,7 +95,7 @@ This document contains a comprehensive list of publications related to VIATRA an
 **[Developing and Visualizing Live Model Queries](https://dl.acm.org/doi/10.1145/2432497.2432505)** - Zoltán Ujhelyi, Tamás Szabó, István Ráth, Dániel Varró  
 *1st Workshop on the Analysis of Model Transformations (AMT 2012)*, pp. 17-26, ACM, 2012
 
-**[Dynamic Backward Slicing of Model Transformations](https://ieeexplore.ieee.org/document/6200084)** - Zoltán Ujhelyi, Ákos Horváth, Dániel Varró  
+**[Dynamic Backward Slicing of Model Transformations](https://ieeexplore.ieee.org/document/6200091)** - Zoltán Ujhelyi, Ákos Horváth, Dániel Varró  
 *IEEE International Conference on Software Testing, Verification and Validation*, pp. 79-88, IEEE, 2012
 
 **[Incremental pattern matching for the efficient computation of transitive closure](https://link.springer.com/chapter/10.1007/978-3-642-33654-6_26)** - Gábor Bergmann, István Ráth, Tamás Szabó, Paolo Torrini, Dániel Varró  
