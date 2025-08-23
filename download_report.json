@@ -1,0 +1,1055 @@
+{
+  "total_publications": 84,
+  "successful_downloads": 62,
+  "failed_downloads": 1,
+  "no_pdf_available": 22,
+  "successful_list": [
+    {
+      "title": "The Train Benchmark: Cross-Technology Performance Evaluation of Continuous Model Queries",
+      "authors": [
+        "Szárnyas G",
+        "Izsó B",
+        "Ráth I",
+        "Varró D"
+      ],
+      "year": "2018",
+      "filename": "The_Train_Benchmark__Cross-Technology_Performance_Evaluation_of_Continuous_Model.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/sosym-trainbenchmark.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/train-benchmark-cross-technology-performance-evaluation-continuous-model-queri"
+    },
+    {
+      "title": "Effects of Graph Transformation Rules to Design Space Exploration Problems",
+      "authors": [
+        "Nagy A",
+        "Varró D"
+      ],
+      "year": "2017",
+      "filename": "Effects_of_Graph_Transformation_Rules_to_Design_Space_Exploration_Problems.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/minisy17-nasz-v3.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/effects-graph-transformation-rules-design-space-exploration-problems"
+    },
+    {
+      "title": "Local search-based pattern matching features in EMF-IncQuery",
+      "authors": [
+        "Búr M",
+        "Ujhelyi Z",
+        "Horváth Á",
+        "Varró D"
+      ],
+      "year": "2015",
+      "filename": "Local_search-based_pattern_matching_features_in_EMF-IncQuery.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/icgt15-ls-tooldemo.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/local-search-based-pattern-matching-features-emf-incquery"
+    },
+    {
+      "title": "Viatra 3 : A Reactive Model Transformation Platform",
+      "authors": [
+        "Bergmann G",
+        "Dávid I",
+        "Hegedüs Á",
+        "Horváth Á",
+        "Ráth I",
+        "Ujhelyi Z"
+      ],
+      "year": "2015",
+      "filename": "Viatra_3___A_Reactive_Model_Transformation_Platform.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/icmt15-viatra3-submitted.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/viatra-3-reactive-model-transformation-platform"
+    },
+    {
+      "title": "EMF-IncQuery: An Integrated Development Environment for Live Model Queries",
+      "authors": [
+        "Ujhelyi Z",
+        "Bergmann G",
+        "Hegedüs Á",
+        "Horváth Á",
+        "Izsó B",
+        "Ráth I"
+      ],
+      "year": "2015",
+      "filename": "EMF-IncQuery__An_Integrated_Development_Environment_for_Live_Model_Queries.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/scp2012-incquery.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/emf-incquery-integrated-development-environment-live-model-queries"
+    },
+    {
+      "title": "Performance Comparison of Query-based Techniques for Anti-Pattern Detection",
+      "authors": [
+        "Ujhelyi Z",
+        "Szőke G",
+        "Horváth Á",
+        "Csiszár N",
+        "Vidács L",
+        "Varró D"
+      ],
+      "year": "2015",
+      "filename": "Performance_Comparison_of_Query-based_Techniques_for_Anti-Pattern_Detection.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/csmr14-its-main.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/performance-comparison-query-based-techniques-anti-pattern-detection"
+    },
+    {
+      "title": "A model-driven framework for guided design space exploration",
+      "authors": [
+        "Hegedüs Á",
+        "Horváth Á",
+        "Varró D"
+      ],
+      "year": "2015",
+      "filename": "A_model-driven_framework_for_guided_design_space_exploration.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/ase-journal13.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/model-driven-framework-guided-design-space-exploration-1"
+    },
+    {
+      "title": "Translating OCL to Graph Patterns",
+      "authors": [
+        "Bergmann G"
+      ],
+      "year": "2014",
+      "filename": "Translating_OCL_to_Graph_Patterns.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/models2014-ocl2iq-vSubmit2.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/translating-ocl-graph-patterns"
+    },
+    {
+      "title": "Hardware-software allocation specification of IMA systems for early simulation",
+      "authors": [
+        "Horváth Á",
+        "Hegedüs Á",
+        "Búr M",
+        "Varró D",
+        "Starr R",
+        "Mirachi S"
+      ],
+      "year": "2014",
+      "filename": "Hardware-software_allocation_specification_of_IMA_systems_for_early_simulation.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/257horvasubmitted.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/hardware-software-allocation-specification-ima-systems-early-simulation"
+    },
+    {
+      "title": "Multi-Objective Optimization in Rule-Based Design Space Exploration",
+      "authors": [
+        "Abdeen H",
+        "Varró D",
+        "Sahraoui H",
+        "Nagy A",
+        "Hegedüs Á",
+        "Horváth Á"
+      ],
+      "year": "2014",
+      "filename": "Multi-Objective_Optimization_in_Rule-Based_Design_Space_Exploration.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/tp303-abdeen-final.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/multi-objective-optimization-rule-based-design-space-exploration"
+    },
+    {
+      "title": "Query-driven incremental synchronization of view models",
+      "authors": [
+        "Debreceni C",
+        "Horváth Á",
+        "Hegedüs Á",
+        "Ujhelyi Z",
+        "Ráth I",
+        "Varró D"
+      ],
+      "year": "2014",
+      "filename": "Query-driven_incremental_synchronization_of_view_models.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/vao_qbo_submitted.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/query-driven-incremental-synchronization-view-models"
+    },
+    {
+      "title": "Query-driven soft traceability links for models",
+      "authors": [
+        "Hegedüs Á",
+        "Horváth Á",
+        "Ráth I",
+        "Starr R",
+        "Varró D"
+      ],
+      "year": "2014",
+      "filename": "Query-driven_soft_traceability_links_for_models.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/Sosym-Traceability-Final.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/query-driven-soft-traceability-links-models"
+    },
+    {
+      "title": "Validation of Derived Features and Well-Formedness Constraints in DSLs by mapping graph queries to an SMT-solver",
+      "authors": [
+        "Semeráth O",
+        "Horváth Á",
+        "Varró D"
+      ],
+      "year": "2013",
+      "filename": "Validation_of_Derived_Features_and_Well-Formedness_Constraints_in_DSLs_by_mappin.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/models2013_validation_submitted.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/validation-derived-features-and-well-formedness-constraints-dsls-mapping-graph"
+    },
+    {
+      "title": "Towards Precise Metrics for Predicting Graph Query Performance",
+      "authors": [
+        "Izsó B",
+        "Szatmári Z",
+        "Bergmann G",
+        "Horváth Á",
+        "Ráth I"
+      ],
+      "year": "2013",
+      "filename": "Towards_Precise_Metrics_for_Predicting_Graph_Query_Performance.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/ase13_benchmark.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/towards-precise-metrics-predicting-graph-query-performance"
+    },
+    {
+      "title": "PN2SC Case Study: An EMF-IncQuery solution",
+      "authors": [
+        "Izsó B",
+        "Hegedüs Á",
+        "Bergmann G",
+        "Horváth Á",
+        "Ráth I"
+      ],
+      "year": "2013",
+      "filename": "PN2SC_Case_Study__An_EMF-IncQuery_solution.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/ttc13_pn2sc.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/pn2sc-case-study-emf-incquery-solution"
+    },
+    {
+      "title": "A survey and comparison of transformation tools based on the transformation tool contest",
+      "authors": [
+        "Jakumeit E",
+        "Buchwald S",
+        "Wagelaar D",
+        "Dan L",
+        "Hegedüs Á",
+        "Herrmannsdörfer M"
+      ],
+      "year": "2013",
+      "filename": "A_survey_and_comparison_of_transformation_tools_based_on_the_transformation_tool.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/2013_SCP-survey-ttc.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/survey-and-comparison-transformation-tools-based-transformation-tool-contest"
+    },
+    {
+      "title": "Integrating Efficient Model Queries in State-of-the-art EMF Tools",
+      "authors": [
+        "Bergmann G",
+        "Hegedüs Á",
+        "Horváth Á",
+        "Ujhelyi Z",
+        "Ráth I",
+        "Varró D"
+      ],
+      "year": "2012",
+      "filename": "Integrating_Efficient_Model_Queries_in_State-of-the-art_EMF_Tools.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/toolseurope2012-incquery_0.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/integrating-efficient-model-queries-state-art-emf-tools"
+    },
+    {
+      "title": "Query-driven soft interconnection of EMF models",
+      "authors": [
+        "Hegedüs Á",
+        "Horváth Á",
+        "Ráth I",
+        "Varró D"
+      ],
+      "year": "2012",
+      "filename": "Query-driven_soft_interconnection_of_EMF_models.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/models12_query-driven_interconnections.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/query-driven-soft-interconnection-emf-models"
+    },
+    {
+      "title": "Derived Features for EMF by Integrating Advanced Model Queries",
+      "authors": [
+        "Ráth I",
+        "Hegedüs Á",
+        "Varró D"
+      ],
+      "year": "2012",
+      "filename": "Derived_Features_for_EMF_by_Integrating_Advanced_Model_Queries.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/ecmfa2012_derived_features.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/derived-features-emf-integrating-advanced-model-queries"
+    },
+    {
+      "title": "Dynamic Backward Slicing of Model Transformations",
+      "authors": [
+        "Ujhelyi Z",
+        "Horváth Á",
+        "Varró D"
+      ],
+      "year": "2012",
+      "filename": "Dynamic_Backward_Slicing_of_Model_Transformations.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/icst12-slicing.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/dynamic-backward-slicing-model-transformations"
+    },
+    {
+      "title": "Incremental pattern matching for the efficient computation of transitive closure",
+      "authors": [
+        "Bergmann G",
+        "Ráth I",
+        "Szabó T",
+        "Torrini P",
+        "Varró D"
+      ],
+      "year": "2012",
+      "filename": "Incremental_pattern_matching_for_the_efficient_computation_of_transitive_closure.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/transitiveclosure.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/incremental-pattern-matching-efficient-computation-transitive-closure"
+    },
+    {
+      "title": "Replaying Execution Trace Models for Dynamic Modeling Languages",
+      "authors": [
+        "Hegedüs Á",
+        "Ráth I",
+        "Varró D"
+      ],
+      "year": "2012",
+      "filename": "Replaying_Execution_Trace_Models_for_Dynamic_Modeling_Languages.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/ac12_replaying_traces.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/replaying-execution-trace-models-dynamic-modeling-languages"
+    },
+    {
+      "title": "Dynamic constraint satisfaction problems over models",
+      "authors": [
+        "Horváth Á",
+        "Varró D"
+      ],
+      "year": "2012",
+      "filename": "Dynamic_constraint_satisfaction_problems_over_models.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/sosym_2010_HV.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/dynamic-constraint-satisfaction-problems-over-models"
+    },
+    {
+      "title": "Quick fix generation for DSMLs",
+      "authors": [
+        "Hegedüs Á",
+        "Horváth Á",
+        "Ráth I",
+        "Branco M",
+        "Varró D"
+      ],
+      "year": "2011",
+      "filename": "Quick_fix_generation_for_DSMLs.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/vlhcc11_quickfix4dsmls.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/quick-fix-generation-dsmls"
+    },
+    {
+      "title": "Solving the TTC 2011 Reengineering Case with VIATRA2",
+      "authors": [
+        "Hegedüs Á",
+        "Ujhelyi Z",
+        "Bergmann G"
+      ],
+      "year": "2011",
+      "filename": "Solving_the_TTC_2011_Reengineering_Case_with_VIATRA2.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/ttc11_reeng_arXiv201108310242.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/solving-ttc-2011-reengineering-case-viatra2"
+    },
+    {
+      "title": "Saying Hello World with VIATRA2 - A Solution to the TTC 2011 Instructive Case",
+      "authors": [
+        "Hegedüs Á",
+        "Ujhelyi Z",
+        "Bergmann G"
+      ],
+      "year": "2011",
+      "filename": "Saying_Hello_World_with_VIATRA2_-_A_Solution_to_the_TTC_2011_Instructive_Case.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/ttc11_helloworld_arXiv201108310229.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/saying-hello-world-viatra2-solution-ttc-2011-instructive-case"
+    },
+    {
+      "title": "A Model-driven Framework for Guided Design Space Exploration",
+      "authors": [
+        "Hegedüs Á",
+        "Horváth Á",
+        "Ráth I",
+        "Varró D"
+      ],
+      "year": "2011",
+      "filename": "A_Model-driven_Framework_for_Guided_Design_Space_Exploration.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/ase11_guided.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/model-driven-framework-guided-design-space-exploration"
+    },
+    {
+      "title": "Quick fix generation for DSMLs",
+      "authors": [
+        "Hegedüs Á",
+        "Horváth Á",
+        "Ráth I",
+        "Branco M",
+        "Varró D"
+      ],
+      "year": "2011",
+      "filename": "Quick_fix_generation_for_DSMLs.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/vlhcc11_quickfix4dsmls.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/quick-fix-generation-dsmls"
+    },
+    {
+      "title": "A Graph Query Language for EMF models",
+      "authors": [
+        "Bergmann G",
+        "Ujhelyi Z",
+        "Ráth I",
+        "Varró D"
+      ],
+      "year": "2011",
+      "filename": "A_Graph_Query_Language_for_EMF_models.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/icmt11.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/graph-query-language-emf-models"
+    },
+    {
+      "title": "Static Type Checking of Model Transformation Programs",
+      "authors": [
+        "Ujhelyi Z",
+        "Horváth Á",
+        "Varró D"
+      ],
+      "year": "2010",
+      "filename": "Static_Type_Checking_of_Model_Transformation_Programs.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/icgt-ds-typechecking.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/static-type-checking-model-transformation-programs-1"
+    },
+    {
+      "title": "Towards Guided Trajectory Exploration of Graph Transformation Systems",
+      "authors": [
+        "Hegedüs Á",
+        "Horváth Á",
+        "Varró D"
+      ],
+      "year": "2010",
+      "filename": "Towards_Guided_Trajectory_Exploration_of_Graph_Transformation_Systems.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/pngt2010_HegedusHorvathVarro.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/towards-guided-trajectory-exploration-graph-transformation-systems"
+    },
+    {
+      "title": "Visualization of Traceability Models with Domain-specific Layouting",
+      "authors": [
+        "Hegedüs Á",
+        "Ujhelyi Z",
+        "Ráth I",
+        "Horváth Á"
+      ],
+      "year": "2011",
+      "filename": "Visualization_of_Traceability_Models_with_Domain-specific_Layouting.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/510-1592-1-PB(1).pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/visualization-traceability-models-domain-specific-layouting"
+    },
+    {
+      "title": "Static Type Checking of Model Transformation Programs",
+      "authors": [
+        "Ujhelyi Z"
+      ],
+      "year": "2010",
+      "filename": "Static_Type_Checking_of_Model_Transformation_Programs.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/ICGT10-DS_13.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/static-type-checking-model-transformation-programs-0"
+    },
+    {
+      "title": "Static Type Checking of Model Transformation Programs",
+      "authors": [
+        "Ujhelyi Z"
+      ],
+      "year": "2010",
+      "filename": "Static_Type_Checking_of_Model_Transformation_Programs.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/ICGT10-DS_13.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/static-type-checking-model-transformation-programs-0"
+    },
+    {
+      "title": "Back-annotation of Simulation Traces with Change-Driven Model Transformations",
+      "authors": [
+        "Hegedüs Á",
+        "Bergmann G",
+        "Ráth I",
+        "Varró D"
+      ],
+      "year": "2010",
+      "filename": "Back-annotation_of_Simulation_Traces_with_Change-Driven_Model_Transformations.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/sefm10_back-annotation.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/back-annotation-simulation-traces-change-driven-model-transformations"
+    },
+    {
+      "title": "Incremental Evaluation of Model Queries over EMF Models",
+      "authors": [
+        "Bergmann G",
+        "Horváth Á",
+        "Ráth I",
+        "Varró D",
+        "Balogh A",
+        "Balogh Z"
+      ],
+      "year": "2010",
+      "filename": "Incremental_Evaluation_of_Model_Queries_over_EMF_Models.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/models10-submitted.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/incremental-evaluation-model-queries-over-emf-models"
+    },
+    {
+      "title": "Experimental Assessment of Combining Pattern Matching Strategies with VIATRA2",
+      "authors": [
+        "Horváth Á",
+        "Bergmann G",
+        "Ráth I",
+        "Varró D"
+      ],
+      "year": "2010",
+      "filename": "Experimental_Assessment_of_Combining_Pattern_Matching_Strategies_with_VIATRA2.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/sttt09-antworld-viatra.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/experimental-assessment-combining-pattern-matching-strategies-viatra2"
+    },
+    {
+      "title": "From BPEL to SAL and Back: a Tool Demo on Back-Annotation with VIATRA2",
+      "authors": [
+        "Hegedüs Á",
+        "Ráth I",
+        "Varró D"
+      ],
+      "year": "2010",
+      "filename": "From_BPEL_to_SAL_and_Back__a_Tool_Demo_on_Back-Annotation_with_VIATRA2.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/sefm-tooldemo.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/bpel-sal-and-back-tool-demo-back-annotation-viatra2"
+    },
+    {
+      "title": "Back-annotation framework for Simulation Traces of Discrete Event-based Languages",
+      "authors": [
+        "Hegedüs Á",
+        "Ráth I",
+        "Varró D"
+      ],
+      "year": "2010",
+      "filename": "Back-annotation_framework_for_Simulation_Traces_of_Discrete_Event-based_Language.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/Hegedus_TechRep_201004.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/back-annotation-framework-simulation-traces-discrete-event-based-languages"
+    },
+    {
+      "title": "Efficient Model Transformations by Combining Pattern Matching Strategies",
+      "authors": [
+        "Bergmann G",
+        "Horváth Á",
+        "Ráth I",
+        "Varró D"
+      ],
+      "year": "2009",
+      "filename": "Efficient_Model_Transformations_by_Combining_Pattern_Matching_Strategies.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/icmt2009.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/efficient-model-transformations-combining-pattern-matching-strategies"
+    },
+    {
+      "title": "BPMN to BPEL case study solution in VIATRA2",
+      "authors": [
+        "Bergmann G",
+        "Horváth Á"
+      ],
+      "year": "2009",
+      "filename": "BPMN_to_BPEL_case_study_solution_in_VIATRA2.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/grabats09.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/bpmn-bpel-case-study-solution-viatra2"
+    },
+    {
+      "title": "CSP(M): Constraint Satisfaction Problem over Models",
+      "authors": [
+        "Horváth Á",
+        "Varró D"
+      ],
+      "year": "2009",
+      "filename": "CSP_M___Constraint_Satisfaction_Problem_over_Models.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/5795_185.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/cspm-constraint-satisfaction-problem-over-models"
+    },
+    {
+      "title": "Static Type Checking of Model Transformations by Constraint Satisfaction Programming",
+      "authors": [
+        "Ujhelyi Z",
+        "Horváth Á",
+        "Varró D"
+      ],
+      "year": "2009",
+      "filename": "Static_Type_Checking_of_Model_Transformations_by_Constraint_Satisfaction_Program.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/TypeCheckingTR.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/static-type-checking-model-transformations-constraint-satisfaction-programming"
+    },
+    {
+      "title": "Generic Static Analysis of Transformation Programs",
+      "authors": [
+        "Ujhelyi Z",
+        "Horváth Á",
+        "Varró D"
+      ],
+      "year": "2009",
+      "filename": "Generic_Static_Analysis_of_Transformation_Programs.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/staticanalysisTR.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/generic-static-analysis-transformation-programs"
+    },
+    {
+      "title": "Static Analysis of Model Transformations",
+      "authors": [
+        "Ujhelyi Z"
+      ],
+      "year": "2009",
+      "filename": "Static_Analysis_of_Model_Transformations.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/ujhelyi_thesis_2009.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/static-analysis-model-transformations-0"
+    },
+    {
+      "title": "Incremental pattern matching in the VIATRA model transformation system",
+      "authors": [
+        "Bergmann G",
+        "Ökrös A",
+        "Ráth I",
+        "Varró D",
+        "Varró G"
+      ],
+      "year": "2008",
+      "filename": "Incremental_pattern_matching_in_the_VIATRA_model_transformation_system.pdf",
+      "pdf_url": "http://www.mit.bme.hu/ varro/publication/2008/gramot08-borvv.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/incremental-pattern-matching-viatra-model-transformation-system"
+    },
+    {
+      "title": "A Benchmark Evaluation of Incremental Pattern Matching in Graph Transformation",
+      "authors": [
+        "Bergmann G",
+        "Horváth Á",
+        "Ráth I",
+        "Varró D"
+      ],
+      "year": "2008",
+      "filename": "A_Benchmark_Evaluation_of_Incremental_Pattern_Matching_in_Graph_Transformation.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/icgt2008.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/benchmark-evaluation-incremental-pattern-matching-graph-transformation"
+    },
+    {
+      "title": "Incremental graph pattern matching and applications",
+      "authors": [
+        "Bergmann G"
+      ],
+      "year": "2008",
+      "filename": "Incremental_graph_pattern_matching_and_applications.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/bergmann_diploma_2008.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/incremental-graph-pattern-matching-and-applications"
+    },
+    {
+      "title": "Automating Model Transformation by Example Using Inductive Logic Programming",
+      "authors": [
+        "Varró D",
+        "Balogh Z"
+      ],
+      "year": "2007",
+      "filename": "Automating_Model_Transformation_by_Example_Using_Inductive_Logic_Programming.pdf",
+      "pdf_url": "http://www.mit.bme.hu/ varro/publication/2007/sac2007-vb.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/automating-model-transformation-example-using-inductive-logic-programming"
+    },
+    {
+      "title": "Recursive Graph Pattern Matching: With Magic Sets and Global Search Plans",
+      "authors": [
+        "Varró G",
+        "Horváth Á",
+        "Varró D"
+      ],
+      "year": "2007",
+      "filename": "Recursive_Graph_Pattern_Matching__With_Magic_Sets_and_Global_Search_Plans.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/AGTIVE2007_78.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/recursive-graph-pattern-matching-magic-sets-and-global-search-plans"
+    },
+    {
+      "title": "Generation of Sierpinski Triangles: A Case Study for Graph Transformation Tools",
+      "authors": [
+        "Geiss R",
+        "Taentzer G",
+        "Biermann E",
+        "Bisztray D",
+        "Bohnet B",
+        "Boneva I"
+      ],
+      "year": "2007",
+      "filename": "Generation_of_Sierpinski_Triangles__A_Case_Study_for_Graph_Transformation_Tools.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/agitve_tool_contest_HK.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/generation-sierpinski-triangles-case-study-graph-transformation-tools"
+    },
+    {
+      "title": "Generic Search Plans for Matching Advanced Graph Patterns",
+      "authors": [
+        "Horváth Á",
+        "Varró D",
+        "Varró G"
+      ],
+      "year": "2007",
+      "filename": "Generic_Search_Plans_for_Matching_Advanced_Graph_Patterns.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/49-215-1-PB.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/generic-search-plans-matching-advanced-graph-patterns"
+    },
+    {
+      "title": "Pattern Composition in Graph Transformation Rules",
+      "authors": [
+        "Balogh A",
+        "Varró D"
+      ],
+      "year": "2006",
+      "filename": "Pattern_Composition_in_Graph_Transformation_Rules.pdf",
+      "pdf_url": "http://www.mit.bme.hu/ varro/publication/2006/cmt2006_bv.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/pattern-composition-graph-transformation-rules"
+    },
+    {
+      "title": "Advanced Model Transformation Language Constructs in the {VIATRA2} Framework",
+      "authors": [
+        "Balogh A",
+        "Varró D"
+      ],
+      "year": "2006",
+      "filename": "Advanced_Model_Transformation_Language_Constructs_in_the__VIATRA2__Framework.pdf",
+      "pdf_url": "http://www.inf.mit.bme.hu/FTSRG/Publications/varro/2006/sac2006_vtcl.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/advanced-model-transformation-language-constructs-viatra2-framework"
+    },
+    {
+      "title": "Benchmarking for Graph Transformation",
+      "authors": [
+        "Varró G",
+        "Schürr A",
+        "Varró D"
+      ],
+      "year": "2005",
+      "filename": "Benchmarking_for_Graph_Transformation.pdf",
+      "pdf_url": "http://www.cs.bme.hu/~gervarro/publication/vlhcc05_vsv.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/benchmarking-graph-transformation-0"
+    },
+    {
+      "title": "The Train Benchmark: Cross-Technology Performance Evaluation of Continuous Model Queries",
+      "authors": [
+        "Szárnyas G",
+        "Izsó B",
+        "Ráth I",
+        "Varró D"
+      ],
+      "year": "2018",
+      "filename": "The_Train_Benchmark__Cross-Technology_Performance_Evaluation_of_Continuous_Model.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/sosym-trainbenchmark.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/train-benchmark-cross-technology-performance-evaluation-continuous-model-queri"
+    },
+    {
+      "title": "Effects of Graph Transformation Rules to Design Space Exploration Problems",
+      "authors": [
+        "Nagy A",
+        "Varró D"
+      ],
+      "year": "2017",
+      "filename": "Effects_of_Graph_Transformation_Rules_to_Design_Space_Exploration_Problems.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/minisy17-nasz-v3.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/effects-graph-transformation-rules-design-space-exploration-problems"
+    },
+    {
+      "title": "Local search-based pattern matching features in EMF-IncQuery",
+      "authors": [
+        "Búr M",
+        "Ujhelyi Z",
+        "Horváth Á",
+        "Varró D"
+      ],
+      "year": "2015",
+      "filename": "Local_search-based_pattern_matching_features_in_EMF-IncQuery.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/icgt15-ls-tooldemo.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/local-search-based-pattern-matching-features-emf-incquery"
+    },
+    {
+      "title": "Viatra 3 : A Reactive Model Transformation Platform",
+      "authors": [
+        "Bergmann G",
+        "Dávid I",
+        "Hegedüs Á",
+        "Horváth Á",
+        "Ráth I",
+        "Ujhelyi Z"
+      ],
+      "year": "2015",
+      "filename": "Viatra_3___A_Reactive_Model_Transformation_Platform.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/icmt15-viatra3-submitted.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/viatra-3-reactive-model-transformation-platform"
+    },
+    {
+      "title": "EMF-IncQuery: An Integrated Development Environment for Live Model Queries",
+      "authors": [
+        "Ujhelyi Z",
+        "Bergmann G",
+        "Hegedüs Á",
+        "Horváth Á",
+        "Izsó B",
+        "Ráth I"
+      ],
+      "year": "2015",
+      "filename": "EMF-IncQuery__An_Integrated_Development_Environment_for_Live_Model_Queries.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/scp2012-incquery.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/emf-incquery-integrated-development-environment-live-model-queries"
+    },
+    {
+      "title": "Performance Comparison of Query-based Techniques for Anti-Pattern Detection",
+      "authors": [
+        "Ujhelyi Z",
+        "Szőke G",
+        "Horváth Á",
+        "Csiszár N",
+        "Vidács L",
+        "Varró D"
+      ],
+      "year": "2015",
+      "filename": "Performance_Comparison_of_Query-based_Techniques_for_Anti-Pattern_Detection.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/csmr14-its-main.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/performance-comparison-query-based-techniques-anti-pattern-detection"
+    },
+    {
+      "title": "A model-driven framework for guided design space exploration",
+      "authors": [
+        "Hegedüs Á",
+        "Horváth Á",
+        "Varró D"
+      ],
+      "year": "2015",
+      "filename": "A_model-driven_framework_for_guided_design_space_exploration.pdf",
+      "pdf_url": "https://inf.mit.bme.hu/sites/default/files/publications/ase-journal13.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/model-driven-framework-guided-design-space-exploration-1"
+    }
+  ],
+  "failed_list": [
+    {
+      "title": "Incremental graph pattern matching and applications",
+      "authors": [
+        "Bergmann G"
+      ],
+      "year": "2008",
+      "pdf_url": "http://home.mit.bme.hu/ bergmann/publications/diploma_bergmann.pdf",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/incremental-graph-pattern-matching-and-applications",
+      "reason": "download_failed"
+    }
+  ],
+  "no_pdf_list": [
+    {
+      "title": "Incremental Queries and Transformations: From Concepts to Industrial Applications",
+      "authors": [
+        "Varró D"
+      ],
+      "year": "2016",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/incremental-queries-and-transformations-concepts-industrial-applications",
+      "reason": "no_pdf_links_found"
+    },
+    {
+      "title": "Rete Network Slicing for Model Queries",
+      "authors": [
+        "Ujhelyi Z",
+        "Bergmann G",
+        "Varró D"
+      ],
+      "year": "2016",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/rete-network-slicing-model-queries",
+      "reason": "no_pdf_links_found"
+    },
+    {
+      "title": "Road to a reactive and incremental model transformation platform: three generations of the VIATRA framework",
+      "authors": [
+        "Varró D",
+        "Bergmann G",
+        "Hegedüs Á",
+        "Horváth Á",
+        "Ráth I",
+        "Ujhelyi Z"
+      ],
+      "year": "2016",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/road-reactive-and-incremental-model-transformation-platform-three-generations-",
+      "reason": "no_pdf_links_found"
+    },
+    {
+      "title": "Streaming Model Transformations By Complex Event Processing",
+      "authors": [
+        "Dávid I",
+        "Ráth I",
+        "Varró D"
+      ],
+      "year": "2014",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/streaming-model-transformations-complex-event-processing",
+      "reason": "no_pdf_links_found"
+    },
+    {
+      "title": "Developing and Visualizing Live Model Queries",
+      "authors": [
+        "Ujhelyi Z",
+        "Szabó T",
+        "Ráth I",
+        "Varró D"
+      ],
+      "year": "2012",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/developing-and-visualizing-live-model-queries",
+      "reason": "no_pdf_links_found"
+    },
+    {
+      "title": "Change-driven model transformations. Change (in) the rule to rule the change.",
+      "authors": [
+        "Bergmann G",
+        "Ráth I",
+        "Varró G",
+        "Varró D"
+      ],
+      "year": "2012",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/change-driven-model-transformations-change-rule-rule-change",
+      "reason": "no_pdf_links_found"
+    },
+    {
+      "title": "Új formalizmus eseményvezérelt gráftranszformációhoz",
+      "authors": [
+        "Bergmann G"
+      ],
+      "year": "2010",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/%C3%BAj-formalizmus-esem%C3%A9nyvez%C3%A9relt-gr%C3%A1ftranszform%C3%A1ci%C3%B3hoz",
+      "reason": "no_pdf_links_found"
+    },
+    {
+      "title": "Új formalizmus eseményvezérelt gráftranszformációhoz",
+      "authors": [
+        "Bergmann G"
+      ],
+      "year": "2010",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/%C3%BAj-formalizmus-esem%C3%A9nyvez%C3%A9relt-gr%C3%A1ftranszform%C3%A1ci%C3%B3hoz",
+      "reason": "no_pdf_links_found"
+    },
+    {
+      "title": "Stochastic Simulation of Graph Transformation Systems",
+      "authors": [
+        "Torrini P",
+        "Heckel R",
+        "Ráth I"
+      ],
+      "year": "2010",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/stochastic-simulation-graph-transformation-systems",
+      "reason": "no_pdf_links_found"
+    },
+    {
+      "title": "Synchronization of abstract and concrete syntax in domain-specific modeling languages",
+      "authors": [
+        "Ráth I",
+        "Ökrös A",
+        "Varró D"
+      ],
+      "year": "2010",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/synchronization-abstract-and-concrete-syntax-domain-specific-modeling-language",
+      "reason": "no_pdf_links_found"
+    },
+    {
+      "title": "Change-Driven Model Transformations",
+      "authors": [
+        "Ráth I",
+        "Varró G",
+        "Varró D"
+      ],
+      "year": "2009",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/change-driven-model-transformations",
+      "reason": "no_pdf_links_found"
+    },
+    {
+      "title": "Graph Transformation Based Constraint Solving",
+      "authors": [
+        "Horváth Á"
+      ],
+      "year": "2009",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/graph-transformation-based-constraint-solving",
+      "reason": "no_pdf_links_found"
+    },
+    {
+      "title": "Change-Driven Model Transformations",
+      "authors": [
+        "Ráth I",
+        "Varró G",
+        "Varró D"
+      ],
+      "year": "2009",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/change-driven-model-transformations",
+      "reason": "no_pdf_links_found"
+    },
+    {
+      "title": "Parallelization of Graph Transformation Based on Incremental Pattern Matching",
+      "authors": [
+        "Bergmann G",
+        "Ráth I",
+        "Varró D"
+      ],
+      "year": "2009",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/parallelization-graph-transformation-based-incremental-pattern-matching-0",
+      "reason": "no_pdf_links_found"
+    },
+    {
+      "title": "Model Transformation by Example Using Inductive Logic Programming",
+      "authors": [
+        "Balogh Z",
+        "Varró D"
+      ],
+      "year": "2009",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/model-transformation-example-using-inductive-logic-programming",
+      "reason": "no_pdf_links_found"
+    },
+    {
+      "title": "Design-time simulation of domain-specific models by incremental pattern matching",
+      "authors": [
+        "Ráth I",
+        "Vágó D",
+        "Varró D"
+      ],
+      "year": "2008",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/design-time-simulation-domain-specific-models-incremental-pattern-matching",
+      "reason": "no_pdf_links_found"
+    },
+    {
+      "title": "Transformation of UML Models to CSP: A Case Study for Graph Transformation Tools",
+      "authors": [
+        "Varró D",
+        "Asztalos M",
+        "Bisztray D",
+        "Boronat A",
+        "Dang D-",
+        "Geiss R"
+      ],
+      "year": "2007",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/transformation-uml-models-csp-case-study-graph-transformation-tools",
+      "reason": "no_pdf_links_found"
+    },
+    {
+      "title": "Live Model Transformations Driven by Incremental Pattern Matching",
+      "authors": [
+        "Ráth I",
+        "Bergmann G",
+        "Ökrös A",
+        "Varró D"
+      ],
+      "year": "2008",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/live-model-transformations-driven-incremental-pattern-matching",
+      "reason": "no_pdf_links_found"
+    },
+    {
+      "title": "The Model Transformation Language of the {VIATRA2} Framework",
+      "authors": [
+        "Varró D",
+        "Balogh A"
+      ],
+      "year": "2007",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/model-transformation-language-viatra2-framework",
+      "reason": "no_pdf_links_found"
+    },
+    {
+      "title": "Incremental Queries and Transformations: From Concepts to Industrial Applications",
+      "authors": [
+        "Varró D"
+      ],
+      "year": "2016",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/incremental-queries-and-transformations-concepts-industrial-applications",
+      "reason": "no_pdf_links_found"
+    },
+    {
+      "title": "Rete Network Slicing for Model Queries",
+      "authors": [
+        "Ujhelyi Z",
+        "Bergmann G",
+        "Varró D"
+      ],
+      "year": "2016",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/rete-network-slicing-model-queries",
+      "reason": "no_pdf_links_found"
+    },
+    {
+      "title": "Road to a reactive and incremental model transformation platform: three generations of the VIATRA framework",
+      "authors": [
+        "Varró D",
+        "Bergmann G",
+        "Hegedüs Á",
+        "Horváth Á",
+        "Ráth I",
+        "Ujhelyi Z"
+      ],
+      "year": "2016",
+      "detail_url": "https://inf.mit.bme.hu/en/research/publications/road-reactive-and-incremental-model-transformation-platform-three-generations-",
+      "reason": "no_pdf_links_found"
+    }
+  ]
+}
