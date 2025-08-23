@@ -57,7 +57,7 @@ This document contains a comprehensive list of publications related to VIATRA an
 **[Translating OCL to Graph Patterns](https://link.springer.com/chapter/10.1007/978-3-319-11653-2_41)** - Gábor Bergmann  
 *Model-Driven Engineering Languages and Systems (MODELS 2014)*, LNCS Vol. 8767, pp. 670-686, Springer, 2014
 
-**[Multi-Objective Optimization in Rule-Based Design Space Exploration](https://dl.acm.org/doi/10.1145/2642937.2643005)** - Hani Abdeen, Dániel Varró, Houari Sahraoui, András Nagy, Ábel Hegedüs, Ákos Horváth, Pierre Debreceni  
+**[Multi-Objective Optimization in Rule-Based Design Space Exploration](https://dl.acm.org/doi/10.1145/2642937.2643005)** - Hani Abdeen, Dániel Varró, Houari Sahraoui, András Nagy, Ábel Hegedüs, Ákos Horváth, Csaba Debreceni  
 *29th IEEE/ACM International Conference on Automated Software Engineering (ASE 2014)*, pp. 411-422, IEEE, 2014
 
 **[Query-driven incremental synchronization of view models](https://dl.acm.org/doi/10.1145/2631675.2631677)** - Csaba Debreceni, Ákos Horváth, Ábel Hegedüs, Zoltán Ujhelyi, István Ráth, Dániel Varró  
