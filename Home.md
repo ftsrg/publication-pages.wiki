@@ -160,6 +160,6 @@ Gábor Bergmann, Ákos Horváth, István Ráth, Dániel Varró
 Gábor Bergmann, Ákos Horváth, István Ráth, Dániel Varró  
 *Graph Transformations (ICGT 2008)*, LNCS Vol. 5214, pp. 396-410, 2008
 
-**[VarroMark: A Benchmark for Pattern Matching](http://gtvmt.tzi.de/proceedings/varro-mark-paper.pdf)**  
+**[Benchmarking for graph transformation](https://ieeexplore.ieee.org/document/1509491/)**  
 Gergely Varró, Andy Schürr, Dániel Varró  
-*Graph Transformation and Visual Modeling Techniques (GT-VMT 2005)*, pp. 79-94, 2005
+*2005 IEEE Symposium on Visual Languages and Human-Centric Computing (VL/HCC 2005)*, pp. 79-88, IEEE, 2005
