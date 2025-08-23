@@ -58,15 +58,13 @@ This repository contains supplementary materials and documentation for publicati
 
 ## Train Benchmark
 
-[[Benchmarking query technologies in EMF based model-validation scenarios]]
+[Benchmarking query technologies in EMF based model-validation scenarios](https://github.com/FTSRG/publication-pages/wiki/Benchmarking-query-technologies-in-EMF-based-model-validation-scenarios)
 
-[[A Benchmark Evaluation of Metrics for Graph Query Performance Prediction]]
+[A Benchmark Evaluation of Metrics for Graph Query Performance Prediction](https://github.com/FTSRG/publication-pages/wiki/A-Benchmark-Evaluation-of-Metrics-for-Graph-Query-Performance-Prediction)
 
-[[Efficient Instance-level Model Validation by Incremental Query Techniques]]
+[Efficient Instance-level Model Validation by Incremental Query Techniques](https://github.com/FTSRG/publication-pages/wiki/Efficient-Instance-level-Model-Validation-by-Incremental-Query-Techniques)
 
-[[IncQuery-D Incremental Graph Search in the Cloud]]
-
-[[Evaluation of EMF Diff/Merge and EMF Compare]]
+[IncQuery-D Incremental Graph Search in the Cloud](https://github.com/FTSRG/publication-pages/wiki/IncQuery-D-Incremental-Graph-Search-in-the-Cloud)
 
 [The Train Benchmark: cross-technology performance evaluation of continuous model queries](http://link.springer.com/article/10.1007/s10270-016-0571-8)
 
