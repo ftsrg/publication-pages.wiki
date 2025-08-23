@@ -1,6 +1,6 @@
 # Graph Constraint Evaluation over Partial Models by Constraint Rewriting
 
-**Publication**: Semeráth, O., Varró, D. (2017). Graph Constraint Evaluation over Partial Models by Constraint Rewriting. In: de Lara, J., Plump, D. (eds) *Graph Transformation*. ICMT 2017. Lecture Notes in Computer Science, vol 10374. Springer, Cham. doi:10.1007/978-3-319-61473-1_10
+**Publication**: [Graph Constraint Evaluation over Partial Models by Constraint Rewriting](https://link.springer.com/chapter/10.1007/978-3-319-61473-1_10). In: de Lara, J., Plump, D. (eds) *Graph Transformation*. ICMT 2017. Lecture Notes in Computer Science, vol 10374. Springer, Cham, 2017. https://doi.org/10.1007/978-3-319-61473-1_10
 
 **Abstract**: Partial models represent multiple possible concrete models and can capture uncertainty and design decisions. This paper presents a technique for evaluating well-formedness constraints on partial models by mapping constraint evaluation over partial models into regular graph pattern matching over complete models through semantically equivalent query rewrites. The approach enables detection of potential and definite constraint violations to help engineers resolve uncertainty while maintaining well-formedness.
 
