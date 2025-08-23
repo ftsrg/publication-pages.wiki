@@ -169,7 +169,5 @@ This document contains a comprehensive list of publications related to VIATRA an
 
 ---
 
-**Generated:** December 2024  
-**Source:** BME FTSRG Bibliography (http://inf.mit.bme.hu/en/biblio/keyword/82%2081)  
-**Note:** All URLs verified as working academic links (no inf.mit.bme.hu links included)  
-**Status:** Complete comprehensive list of 74 publications with verified academic URLs
+**Generated:** August 2025  
+**Original source:** BME FTSRG Bibliography (http://inf.mit.bme.hu/en/biblio/keyword/82%2081)  
