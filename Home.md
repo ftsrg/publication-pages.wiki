@@ -108,3 +108,10 @@ For foundational research and early evolution of the VIATRA2 framework, see:
 
 **[Historic Papers](https://github.com/FTSRG/publication-pages/wiki/Historic-Papers)**  
 Documents the early foundations and evolution of the VIATRA2 framework, including foundational work, transformation language development, pattern matching research, advanced techniques, and benchmarking studies from 2002-2009.
+
+## Complete Publication List
+
+For a comprehensive overview of all FTSRG VIATRA and IncQuery research publications, see:
+
+**[Comprehensive List of Publications](https://github.com/FTSRG/publication-pages/wiki/Comprehensive-list-of-publications)**  
+A complete, chronologically organized list of all 68 VIATRA and IncQuery publications (2005-2018) with verified academic URLs, local PDF links where available, and detailed citation information. Includes journal articles, conference papers, and workshop publications from the BME FTSRG research group.
