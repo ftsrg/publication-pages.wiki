@@ -112,7 +112,7 @@ The following papers document the early foundations and evolution of the VIATRA2
 György Csertán, Gábor Huszerl, István Majzik, Zsigmond Pap, András Pataricza, Dániel Varró  
 *17th IEEE International Conference on Automated Software Engineering (ASE 2002)*, pp. 267-270, 2002
 
-**[VPM: A visual, precise and multilevel metamodeling framework for describing mathematical domains and UML](http://www.springerlink.com/content/5ga7wtjnmwnje86d/)**  
+**[VPM: A visual, precise and multilevel metamodeling framework for describing mathematical domains and UML](https://link.springer.com/article/10.1007/s10270-003-0028-8)**  
 Dániel Varró, András Pataricza  
 *Software and Systems Modeling*, Vol. 2, No. 3, pp. 187-210, 2003
 
