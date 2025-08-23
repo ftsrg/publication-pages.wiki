@@ -75,3 +75,35 @@ This repository contains supplementary materials and documentation for publicati
 [Realtime gesture recognition with Jnect and Esper](https://github.com/FTSRG/publication-pages/wiki/Realtime-gesture-recognition-with-Jnect-and-Esper)
 
 [VIATRA CEP](https://github.com/FTSRG/publication-pages/wiki/VIATRA-CEP)
+
+## Important Publications Without Dedicated Pages
+
+The following are significant VIATRA and IncQuery publications that do not currently have corresponding markdown files in this repository:
+
+### Journal Articles
+
+**[Road to a reactive and incremental model transformation platform: three generations of the VIATRA framework](https://link.springer.com/article/10.1007/s10270-016-0530-4)**  
+Dániel Varró, Gábor Bergmann, Ábel Hegedüs, Ákos Horváth, István Ráth, Zoltán Ujhelyi  
+*Software and Systems Modeling*, Vol. 15, No. 3, pp. 609-629, 2016
+
+**[The Train Benchmark: cross-technology performance evaluation of continuous model queries](https://link.springer.com/article/10.1007/s10270-016-0571-8)**  
+Gábor Szárnyas, Benedek Izsó, István Ráth, Dániel Varró  
+*Software and Systems Modeling*, Vol. 17, No. 4, pp. 1365-1393, 2018
+
+**[Query-driven soft traceability links for models](https://link.springer.com/article/10.1007/s10270-014-0436-y)**  
+Ábel Hegedüs, Ákos Horváth, István Ráth, Rodrigo Rizzi Starr, Dániel Varró  
+*Software and Systems Modeling*, Vol. 15, No. 3, pp. 733-756, 2016
+
+**[Change-driven model transformations](https://link.springer.com/article/10.1007/s10270-011-0197-9)**  
+Gábor Bergmann, Ákos Horváth, István Ráth, Gergely Varró, Dániel Varró  
+*Software and Systems Modeling*, Vol. 11, No. 3, pp. 431-461, 2012
+
+### Conference Papers
+
+**[VIATRA 3: A Reactive Model Transformation Platform](https://link.springer.com/chapter/10.1007/978-3-319-21155-8_8)**  
+Gábor Bergmann, István Dávid, Ábel Hegedüs, Ákos Horváth, István Ráth, Zoltán Ujhelyi, Dániel Varró  
+*Theory and Practice of Model Transformations (ICMT 2015)*, LNCS Vol. 9152, pp. 101-110, 2015
+
+**[Integrating Efficient Model Queries in State-of-the-Art EMF Tools](https://link.springer.com/chapter/10.1007/978-3-642-30561-0_1)**  
+Gábor Bergmann, Ábel Hegedüs, Ákos Horváth, István Ráth, Zoltán Ujhelyi, Dániel Varró  
+*Objects, Models, Components, Patterns (TOOLS 2012)*, LNCS Vol. 7304, pp. 6-23, 2012
