@@ -86,10 +86,6 @@ The following are significant VIATRA and IncQuery publications that do not curre
 Dániel Varró, Gábor Bergmann, Ábel Hegedüs, Ákos Horváth, István Ráth, Zoltán Ujhelyi  
 *Software and Systems Modeling*, Vol. 15, No. 3, pp. 609-629, 2016
 
-**[The Train Benchmark: cross-technology performance evaluation of continuous model queries](https://link.springer.com/article/10.1007/s10270-016-0571-8)**  
-Gábor Szárnyas, Benedek Izsó, István Ráth, Dániel Varró  
-*Software and Systems Modeling*, Vol. 17, No. 4, pp. 1365-1393, 2018
-
 **[Query-driven soft traceability links for models](https://link.springer.com/article/10.1007/s10270-014-0436-y)**  
 Ábel Hegedüs, Ákos Horváth, István Ráth, Rodrigo Rizzi Starr, Dániel Varró  
 *Software and Systems Modeling*, Vol. 15, No. 3, pp. 733-756, 2016
