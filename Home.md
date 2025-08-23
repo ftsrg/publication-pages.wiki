@@ -128,7 +128,7 @@ Dániel Varró, András Balogh
 
 ### Pattern Matching Research
 
-**[Generic search plans for matching advanced graph patterns](https://journal.ub.tu-berlin.de/eceasst/article/view/49)**  
+**[Generic search plans for matching advanced graph patterns](https://doi.org/10.14279/tuj.eceasst.6.49)**  
 Ákos Horváth, Gergely Varró, Dániel Varró  
 *6th International Workshop on Graph Transformation and Visual Modeling Techniques (GT-VMT 2007)*, ECEASST Vol. 6, 2007
 
