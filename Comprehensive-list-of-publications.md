@@ -148,7 +148,7 @@ This document contains a comprehensive list of publications related to VIATRA an
 **[Static Type Checking of Model Transformation Programs](https://link.springer.com/chapter/10.1007/978-3-642-15928-2_36)** [[PDF](pdfs/Static_Type_Checking_of_Model_Transformation_Programs.pdf)] - Zoltán Ujhelyi  
 *Electronic Communications of the EASST*, Vol. 38, International Conference on Graph Transformation 2010 - Doctoral Symposium, 2010
 
-**[Static Type Checking of Model Transformation Programs](http://journal.ub.tu-berlin.de/eceasst/article/view/567)** - Zoltán Ujhelyi, Ákos Horváth, Dániel Varró  
+**[Static Type Checking of Model Transformation Programs](https://eceasst.org/index.php/eceasst/article/view/1768)** - Zoltán Ujhelyi, Ákos Horváth, Dániel Varró  
 *Electronic Communications of the EASST*, Vol. 38, International Conference on Graph Transformation 2010 - Doctoral Symposium, 2011
 
 **[Towards Guided Trajectory Exploration of Graph Transformation Systems](Towards%20Guided%20Trajectory%20Exploration%20of%20Graph%20Transformation%20Systems)** [[PDF](pdfs/Towards_Guided_Trajectory_Exploration_of_Graph_Transformation_Systems.pdf)] - Ábel Hegedüs, Ákos Horváth, Dániel Varró  
