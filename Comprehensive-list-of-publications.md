@@ -2,7 +2,7 @@
 
 This document contains a comprehensive list of publications related to VIATRA and IncQuery from the BME FTSRG research group, organized by year with academic URLs and local PDF links.
 
-**Total Publications:** 68
+**Total Publications:** 69
 
 ---
 
@@ -276,5 +276,5 @@ This document contains a comprehensive list of publications related to VIATRA an
 **📥 Download Source:** All PDFs were collected from the original BME FTSRG repository at inf.mit.bme.hu.  
 **Generated:** August 2025  
 **Original source:** BME FTSRG Bibliography (http://inf.mit.bme.hu/en/biblio/keyword/82%2081)  
-**PDF collection:** Successfully downloaded 43 out of 68 publications (63.2% availability)  
-**Note:** All 68 publications now have proper academic URLs or placeholder URLs  
+**PDF collection:** Successfully downloaded 43 out of 69 publications (62.3% availability)  
+**Note:** All 69 publications now have proper academic URLs or placeholder URLs  

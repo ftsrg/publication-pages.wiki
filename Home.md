@@ -42,7 +42,7 @@ Documents the early foundations and evolution of the VIATRA2 framework, includin
 For a comprehensive overview of all FTSRG VIATRA and IncQuery research publications, see:
 
 **[Comprehensive List of Publications](https://github.com/FTSRG/publication-pages/wiki/Comprehensive-list-of-publications)**  
-A complete, chronologically organized list of all 68 VIATRA and IncQuery publications (2005-2018) with verified academic URLs, local PDF links where available, and detailed citation information. Includes journal articles, conference papers, and workshop publications from the BME FTSRG research group.
+A complete, chronologically organized list of all 69 VIATRA and IncQuery publications (2005-2018) with verified academic URLs, local PDF links where available, and detailed citation information. Includes journal articles, conference papers, and workshop publications from the BME FTSRG research group.
 
 ## Auxiliary material for selected publications
 
