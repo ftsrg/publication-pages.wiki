@@ -39,11 +39,13 @@ Currently, GRaTS is available as a set of source projects that need to be checke
 
 ### Source Code
 
+> **📁 Code Archive Notice:** The stochastic graph transformation tools are archived at [github.com/ftsrg/viatra-svn-archive](https://github.com/ftsrg/viatra-svn-archive/tree/main/stochsim). This is research prototype code for historical reference.
+
 Check out the main system from:
-- [https://viatra.inf.mit.bme.hu/svn/stochsim/trunk/](https://viatra.inf.mit.bme.hu/svn/stochsim/trunk/)
+- [https://github.com/ftsrg/viatra-svn-archive/tree/main/stochsim/](https://github.com/ftsrg/viatra-svn-archive/tree/main/stochsim/)
 
 Simulation project samples can be obtained from:
-- [https://viatra.inf.mit.bme.hu/svn/transformations/collab/trunk/stochastic_gt](https://viatra.inf.mit.bme.hu/svn/transformations/collab/trunk/stochastic_gt)
+- [https://github.com/ftsrg/viatra-svn-archive/tree/main/transformations/collab/trunk/stochastic_gt](https://github.com/ftsrg/viatra-svn-archive/tree/main/transformations/collab/trunk/stochastic_gt)
 
 ## Documentation
 

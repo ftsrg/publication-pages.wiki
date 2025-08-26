@@ -38,13 +38,15 @@ Design space exploration (DSE) aims at searching through various models represen
 
 ## How to get it?
 
-The source code of the DSE framework is available for evaluation in the SVN repository of VIATRA2. If you have any questions, contact Ábel Hegedüs.
+> **📁 Code Archive Notice:** The DSE framework code is archived at [github.com/ftsrg/viatra-svn-archive](https://github.com/ftsrg/viatra-svn-archive/tree/main/dse). Current DSE development has moved to [github.com/eclipse-viatra/org.eclipse.viatra](https://github.com/eclipse-viatra/org.eclipse.viatra).
+
+The source code of the DSE framework is available for evaluation in the archived repository of VIATRA2. If you have any questions, contact Ábel Hegedüs.
 
 ### DSE core
 
 The common code base that defines the concepts of the DSE framework, such as the search tree, exploration strategy, solver environment, and the extensions for enabling DSE over VIATRA.
 
-* https://viatra.inf.mit.bme.hu/svn/dse/trunk
+* https://github.com/ftsrg/viatra-svn-archive/tree/main/dse
   * org.eclipse.viatra2.dse.core: includes framework independent code
     * requires org.eclipse.viatra2.gtasm.patternmatcher.incremental.rete
   * org.eclipse.viatra2.dse.viatra: includes VIATRA specific specifics
@@ -58,7 +60,7 @@ We have developed an extension for the DSE framework to generate quick fixes for
 
 * Requires STP BPMN from the Eclipse update site (SOA development, BPMN project feature)
 * Requires DSE core projects
-* Required additional projects (https://viatra.inf.mit.bme.hu/svn/experimental/trunk/dseExtensions/)
+* Required additional projects (https://github.com/ftsrg/viatra-svn-archive/tree/main/experimental/dseExtensions/)
   * org.eclipse.viatra2.dse.quickfix
   * org.eclipse.viatra2.dse.quickfix.bpmn
 * Optional (for invoking quick fixing from VIATRA UI)
@@ -70,7 +72,7 @@ We have developed an extension for the DSE framework to generate quick fixes for
 
 Since exhaustive exploration of the design space is infeasible for large models, the traversal is often guided by hints, derived by system analysis, to prioritize the next states to traverse (selection criteria) and to avoid searching unpromising states (cut-off criteria). In our ASE 2011 paper, we define an exploration approach where selection and cut-off criteria are defined using dependency analysis of transformation rules and an algebraic abstraction (details about the criteria and evaluation algorithm was published in our PNGT 2010 paper).
 
-* https://viatra.inf.mit.bme.hu/svn/experimental/trunk/dseExtensions/
+* https://github.com/ftsrg/viatra-svn-archive/tree/main/experimental/dseExtensions/
   * org.cs3.svf.bundle
     * includes Condor dependency analyzer
   * org.eclipse.viatra2.dse.guided.graph
@@ -88,7 +90,7 @@ Since exhaustive exploration of the design space is infeasible for large models,
 
 ### Example models
 
-You can find the case study examples that were used to evaluate the framework on the publicly accessible SVN in the following project: https://viatra.inf.mit.bme.hu/svn/experimental/trunk/dseExtensions/org.eclipse.viatra2.dse.examples
+You can find the case study examples that were used to evaluate the framework on the publicly accessible archive in the following project: https://github.com/ftsrg/viatra-svn-archive/tree/main/experimental/dseExtensions/org.eclipse.viatra2.dse.examples
 
 * Quick fix
   * List of errors: cases/bpmn/ms/Errors2.txt

@@ -108,24 +108,26 @@ The exact versions of the used software tools and parameters of the measurement 
 
 The benchmark procedure is implemented as Java applications (or Eclipse Application where necessary). The binaries are independent (i.e.: jar-s are not included which are not dependencies), and the tests are executed in different JVMs in a fully automated way.
 
+> **📁 Code Archive Notice:** The benchmark implementations are archived at [github.com/ftsrg/viatra-svn-archive](https://github.com/ftsrg/viatra-svn-archive/tree/main/incquery/trunk/examples/code/trainBenchmark). Modern Train Benchmark is available at [github.com/ftsrg/trainbenchmark](https://github.com/ftsrg/trainbenchmark).
+
 To reproduce our measurement please follow these steps:
 
 1. Setup the 64 bit Linux environment with Java and Eclipse Kepler
-2. Checkout the metamodel project into an Eclipse workspace from SVN:
-   * [hu.bme.mit.Train](https://viatra.inf.mit.bme.hu/svn/incquery/trunk/examples/code/trainBenchmark/trainBenchmark-4q/hu.bme.mit.Train/)
-3. In a runtime Eclipse (where the metamodel plug-in is loaded) checkout the benchmark projects from SVN:
-   * [hu.bme.mit.Train.common](https://viatra.inf.mit.bme.hu/svn/incquery/trunk/examples/code/trainBenchmark/trainBenchmark-4q/hu.bme.mit.Train.common/)
-   * [hu.bme.mit.Train.constraintCheck](https://viatra.inf.mit.bme.hu/svn/incquery/trunk/examples/code/trainBenchmark/trainBenchmark-4q/hu.bme.mit.Train.constraintCheck/)
+2. Checkout the metamodel project into an Eclipse workspace from the archive:
+   * [hu.bme.mit.Train](https://github.com/ftsrg/viatra-svn-archive/tree/main/incquery/trunk/examples/code/trainBenchmark/trainBenchmark-4q/hu.bme.mit.Train/)
+3. In a runtime Eclipse (where the metamodel plug-in is loaded) checkout the benchmark projects from the archive:
+   * [hu.bme.mit.Train.common](https://github.com/ftsrg/viatra-svn-archive/tree/main/incquery/trunk/examples/code/trainBenchmark/trainBenchmark-4q/hu.bme.mit.Train.common/)
+   * [hu.bme.mit.Train.constraintCheck](https://github.com/ftsrg/viatra-svn-archive/tree/main/incquery/trunk/examples/code/trainBenchmark/trainBenchmark-4q/hu.bme.mit.Train.constraintCheck/)
    * hu.bme.mit.Train.constraintCheck.eoclia
-   * [hu.bme.mit.Train.constraintCheck.incQuery.0.6](https://viatra.inf.mit.bme.hu/svn/incquery/trunk/examples/code/trainBenchmark/trainBenchmark-4q/hu.bme.mit.Train.constraintCheck.eoclia/)
-   * [hu.bme.mit.Train.constraintCheck.incQuery.0.6.patterns](https://viatra.inf.mit.bme.hu/svn/incquery/trunk/examples/code/trainBenchmark/trainBenchmark-4q/hu.bme.mit.Train.constraintCheck.incQuery.0.6.patterns/)
-   * [hu.bme.mit.Train.constraintCheck.mdtocl](https://viatra.inf.mit.bme.hu/svn/incquery/trunk/examples/code/trainBenchmark/trainBenchmark-4q/hu.bme.mit.Train.constraintCheck.mdtocl/)
-4. Checkout the instance model project holder from SVN:
-   * [hu.bme.mit.Train.InstanceModels](https://viatra.inf.mit.bme.hu/svn/incquery/trunk/examples/models/trainBenchmark/hu.bme.mit.Train.InstanceModels/)
+   * [hu.bme.mit.Train.constraintCheck.incQuery.0.6](https://github.com/ftsrg/viatra-svn-archive/tree/main/incquery/trunk/examples/code/trainBenchmark/trainBenchmark-4q/hu.bme.mit.Train.constraintCheck.eoclia/)
+   * [hu.bme.mit.Train.constraintCheck.incQuery.0.6.patterns](https://github.com/ftsrg/viatra-svn-archive/tree/main/incquery/trunk/examples/code/trainBenchmark/trainBenchmark-4q/hu.bme.mit.Train.constraintCheck.incQuery.0.6.patterns/)
+   * [hu.bme.mit.Train.constraintCheck.mdtocl](https://github.com/ftsrg/viatra-svn-archive/tree/main/incquery/trunk/examples/code/trainBenchmark/trainBenchmark-4q/hu.bme.mit.Train.constraintCheck.mdtocl/)
+4. Checkout the instance model project holder from the archive:
+   * [hu.bme.mit.Train.InstanceModels](https://github.com/ftsrg/viatra-svn-archive/tree/main/incquery/trunk/examples/models/trainBenchmark/hu.bme.mit.Train.InstanceModels/)
 5. In the RuntimeConstants.java file of the hu.bme.mit.Train.common project set workspacePath to point to the workspace containing the hu.bme.mit.Train.InstanceModel project.
-6. Instance models can be generated automatically with the [generator](https://viatra.inf.mit.bme.hu/svn/incquery/trunk/examples/code/trainBenchmark/hu.bme.mit.Train.generator/), but it is easier (and recommended) to simply download the [previously generated EMF instance models](http://trainbenchmark.inf.mit.bme.hu/models_concept.zip). After unzipping, there must be a file named e.g.: hu.bme.mit.Train.InstanceModels/models/testBig_XForm_1.concept.
+6. Instance models can be generated automatically with the [generator](https://github.com/ftsrg/viatra-svn-archive/tree/main/incquery/trunk/examples/code/trainBenchmark/hu.bme.mit.Train.generator/), but it is easier (and recommended) to simply download the [pre-generated models from the Train Benchmark repository](https://github.com/ftsrg/trainbenchmark#models) (available as tar.zst package via [SurfDrive](https://surfdrive.surf.nl/files/index.php/s/QBXOSE38sbSw1yX)). After extraction, there must be a file named e.g.: hu.bme.mit.Train.InstanceModels/models/testBig_XForm_1.concept.
 7. Testcases must be exported to runnable JAR files (Eclipse OCL and the Impact Analyser) or as Eclipse products (for EMF-IncQuery).
-8. The whole benchmark can be run automatically with the help of scripts in [hu.bme.mit.Train.tests.nativ](https://viatra.inf.mit.bme.hu/svn/incquery/trunk/examples/code/trainBenchmark/hu.bme.mit.Train.tests.nativ/). (scripts/runTestsSep.sh for the runnable JARs and runTestsSep.Prod.sh for Eclipse Applications.)
+8. The whole benchmark can be run automatically with the help of scripts in [hu.bme.mit.Train.tests.nativ](https://github.com/ftsrg/viatra-svn-archive/tree/main/incquery/trunk/examples/code/trainBenchmark/hu.bme.mit.Train.tests.nativ/). (scripts/runTestsSep.sh for the runnable JARs and runTestsSep.Prod.sh for Eclipse Applications.)
 
 ## Measurement Results
 

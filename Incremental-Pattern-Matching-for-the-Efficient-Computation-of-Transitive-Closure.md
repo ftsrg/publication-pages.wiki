@@ -25,12 +25,14 @@ Download an Eclipse Helios (3.6) Modeling product from http://www.eclipse.org.
 
 Obtain the VIATRA2 framework from the nightly update site: http://viatra.inf.mit.bme.hu/update/nightly/
 
+> **📁 Code Archive Notice:** The ITC implementations are archived at [github.com/ftsrg/viatra-svn-archive](https://github.com/ftsrg/viatra-svn-archive). Current VIATRA development is at [Eclipse VIATRA](https://eclipse.dev/viatra/).
+
 Download the following source plug-ins:
 
-* org.eclipse.viatra2.gtasm.patternmatcher.incremental and org.eclipse.viatra2.gtasm.patternmatcher.incremental.rete plug-ins from https://viatra.inf.mit.bme.hu/svn/core/branches/rete_tranzitivlezart/
-* org.eclipse.viatra2.emf.incquery.base.itc from https://viatra.inf.mit.bme.hu/svn/incquery/trunk/runtime/
-* org.eclipse.viatra2.gui.stochsim, org.eclipse.viatra2.gtasm.stochastic and org.eclipse.viatra2.console.stochsim plug-ins from https://viatra.inf.mit.bme.hu/svn/stochsim/trunk/
-* StructNet from https://viatra.inf.mit.bme.hu/svn/transformations/collab/trunk/stochasti.... This plug-in contains the demonstrating example for the case study which we used during the performance measurements.
+* org.eclipse.viatra2.gtasm.patternmatcher.incremental and org.eclipse.viatra2.gtasm.patternmatcher.incremental.rete plug-ins from https://github.com/ftsrg/viatra-svn-archive/tree/main/core/branches/rete_tranzitivlezart/
+* org.eclipse.viatra2.emf.incquery.base.itc from https://github.com/ftsrg/viatra-svn-archive/tree/main/incquery/trunk/runtime/
+* org.eclipse.viatra2.gui.stochsim, org.eclipse.viatra2.gtasm.stochastic and org.eclipse.viatra2.console.stochsim plug-ins from https://github.com/ftsrg/viatra-svn-archive/tree/main/stochsim/
+* StructNet from https://github.com/ftsrg/viatra-svn-archive/tree/main/transformations/collab/trunk/stochastic_gt. This plug-in contains the demonstrating example for the case study which we used during the performance measurements.
 
 
 ## Structure of the StructNet Project
